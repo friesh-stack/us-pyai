@@ -25,6 +25,30 @@
      "suche": "\"robot learning\" OR \"robotics software\" OR \"ROS 2\" OR LeRobot OR \"robot foundation model\""
     }
    ]
+  },
+  {
+   "datei": "news.de.json",
+   "hl": "de",
+   "gl": "DE",
+   "ceid": "DE:de",
+   "themen": [
+    {
+     "thema": "Python",
+     "suche": "\"Python\" (Programmiersprache OR programmieren OR Entwickler)"
+    },
+    {
+     "thema": "Offene Modelle",
+     "suche": "\"Open-Source-KI\" OR \"offenes KI-Modell\" OR \"Hugging Face\""
+    },
+    {
+     "thema": "Programmieren mit KI",
+     "suche": "\"KI-Agenten\" Entwickler OR \"Vibe Coding\" OR \"Programmieren mit KI\""
+    },
+    {
+     "thema": "Roboter-Software",
+     "suche": "Roboter (Software OR lernen OR \"ROS 2\" OR KI-Modell) Forschung"
+    }
+   ]
   }
  ],
  "max_pro_tag": 5
