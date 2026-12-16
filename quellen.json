@@ -9,24 +9,20 @@
    "ceid": "US:en",
    "themen": [
     {
-     "thema": "Robots",
-     "suche": "\"humanoid robot\" OR \"humanoid robots\" OR \"physical AI\" OR \"robot dog\""
+     "thema": "Python",
+     "suche": "\"Python\" programming (AI OR developers OR release)"
     },
     {
-     "thema": "Self-driving",
-     "suche": "robotaxi OR \"driverless truck\" OR \"autonomous truck\" OR Waymo"
+     "thema": "Open models",
+     "suche": "\"open-source AI\" OR \"open-weight model\" OR \"Hugging Face\""
     },
     {
-     "thema": "Data centers",
-     "suche": "\"AI data center\" megawatt OR \"AI data center\" gigawatt"
+     "thema": "Coding with AI",
+     "suche": "\"AI coding\" OR \"coding agent\" OR \"vibe coding\""
     },
     {
-     "thema": "Trade",
-     "suche": "\"chip export\" OR \"robot tariff\" OR Nvidia China export"
-    },
-    {
-     "thema": "Care and home",
-     "suche": "\"care robot\" OR \"home robot\" OR \"household robot\""
+     "thema": "Robot software",
+     "suche": "\"robot learning\" OR \"robotics software\" OR \"ROS 2\" OR LeRobot OR \"robot foundation model\""
     }
    ]
   }
