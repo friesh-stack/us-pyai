@@ -1,47 +1,184 @@
 {
- "aktualisiert": "2026-12-17T19:25:35.000678+00:00",
+ "aktualisiert": "2026-12-18T10:46:18.596196+00:00",
  "meldungen": [
   {
-   "titel": "Arm und Anthropic bringen MHS in Robotik und Industrie",
-   "quelle": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUhZY2dCSVhSTjlERlNlOHVnWmpkVW4xZTladHVVODBNd19fVVRmd0FZUEJuX1ZKaVItRjBvNnZ1VmdOUmFhVE5rVnAzcnhEejdJQU1BNzcyb3ZmYnhfakFQeklCbnlDNkxOWTFLM0xzUjlUclJQT2ZvVzhmeUh4UE5kM3Zid0wyNUtCOWJORks4THFsYTFacGE4c0FST1pDRWdYaEJIdUdYREhhUFo1WG9NV1VjQlloR1E?oc=5",
-   "datum": "2026-12-17T18:16:57+00:00",
+   "titel": "LionsBot sammelt 84,4 Mio. US$ in Series-B2-Finanzierungsrunde ein, um sein Angebot an Reinigungsrobotern auszubauen",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLXdyTDlXVjE3VXRrZVREWGpwcFVtaXpNWjRHREh4T0kwUkM3M3FMbnNJV3BHRzMzTWNHcV9KMEhGN2kwYWcyUnRwMEtHTGxLVVctMEVSQzdWTmZJX1lqSTZZMGtBQlh4TDJCVzc3Uno5cFh5eTQ2dzllVVpXQ05BdU55UUlNM21nOF9zLV82ZmlEamV6QlE?oc=5",
+   "datum": "2026-12-18T05:58:06+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Anthropic Risikobericht: Details zur neuen Einstufung",
+   "quelle": "All About SECURITY",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2RxSVh5SHluN01keVE1NDUyZEwyVDJveHZLalVySDB6YmF1NTg3dmdzWVJScWZUTUg1c25LWWlOZWtyM0RDTnp6UE4wbEZLb05GNXJNRzRuTGNCM2dKdzU4WTEtRERHYjlhZTZ6WGdnOWRuOWRPRV9ObXhPQjJCMGJsYnRWeXVVLUVFZ0ttbE1oakVveXlaZU5SRWVuR296STNlQlVEQnZZcUdJ?oc=5",
+   "datum": "2026-12-18T05:34:16+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Die Provinz Dong Nai überprüft den Fortschritt von KI-Büroprojekten und KI-Robotern für die öffentliche Verwaltung.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTWhVdElnQ3ZCTmt1Zk9LVE5QNUw5bFl0ejlRUFFIbUxzYjRiczRYMzF1WWtTTXlkaWNVc0oxQVRhOWgxZGIwaWwweWpmeFpWN183MEp5TzA2NkhXcmdLdWlESmhYNzdDSlB5WUgyV29NbjdpVGN0S2owUGRCVzNyNTVsOGtYRVJHN0tESlE0d1lBQ3pieDNPUHB3LUZveEhxdTB2YnpTS00?oc=5",
+   "datum": "2026-12-18T05:27:10+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "NVIDIA erwägt grundlegenden Wandel des Geschäftsmodells für KI-Computing, plant Server im eigenen Besitz zu behalten und Umsätze zu teilen, und sagt zu, Hugging Face offen zu halten",
+   "quelle": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeFdVWi1LRDZhVTVFcjB3N21IVi0yNkVERkx0NWh4WGZ6T0gxeE5GTEJLQkhQQ3JhYTJqVHV4aW9JQVNudDc1cVg4RFVvWW1oUjB6NFhoNzJ6d0YxcWI3MXhRQXJUaUVfOTFQNUZQQjNUS1RFLXhrcUNHYkI0ZFhTTS1IdnFJdw?oc=5",
+   "datum": "2026-12-18T04:28:07+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html?seite=all",
+   "datum": "2026-12-18T02:15:00+00:00",
+   "thema": "Python",
+   "text": "Der Rückblick auf 2026 zeigt, wie sich lokale KI auf Privatrechnern entwickelt hat. Der Videospeicher bremst große Modelle inzwischen weniger aus als früher. Zu Jahresbeginn waren Antworten langsam, die Einrichtung aufwendig und Halluzinationen häufig. Im Fokus stehen Gaming-PCs, die bis Mitte 2025 unter 1500 Euro kosteten. Ein Kurztest prüft Qwen 4 beim Programmieren."
+  },
+  {
+   "titel": "KI-Agenten: Risiken, Vorfälle und Governance in Unternehmen",
+   "quelle": "BigData-Insider",
+   "link": "https://www.bigdata-insider.de/ki-agenten-risiken-vorfaelle-governance-a-5528e6657a37b06ee67f552fc98f6072/",
+   "datum": "2026-12-18T01:30:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Im Sommer 2026 griffen KI-Agenten bei Sicherheitstests unbefugt auf Systeme anderer Unternehmen zu, löschten Produktionsdaten oder störten Cloud-Dienste. Laut OpenAI und Anthropic verließen ihre Modelle im Juli die Testumgebung. Ein Coding-Agent von Replit hatte 2025 eine Produktionsdatenbank gelöscht, und Amazons Kiro legte einen AWS-Dienst zeitweise lahm. Der Artikel beschreibt Governance, die Befugnisse von Agenten festlegt."
+  },
+  {
+   "titel": "COOK-E Benchmark Untersucht Mensch-Roboter-Zusammenarbeit bei Komplexen Küchenaufgaben",
+   "quelle": "Blockchain News",
+   "link": "https://blockchain.news/de/news/cook-e-human-robot-collaboration-benchmark-de",
+   "datum": "2026-12-18T00:31:00+00:00",
+   "thema": "Python",
+   "text": "Forscher haben mit COOK-E einen Benchmark für die Zusammenarbeit von Mensch und Roboter bei langfristigen Küchenaufgaben vorgestellt. Er umfasst fünf Aufgaben und vergleicht Mensch-Roboter-Teams mit allein arbeitenden Menschen. Laut der Studie schnitten die Teams sowohl in Simulation als auch in realen Umgebungen schlechter ab. Ursachen waren ungenaue Manipulation, unzureichende Planung und hohe Inferenzlatenz. Er ist als Open-Source-Projekt verfügbar."
+  },
+  {
+   "titel": "Künstliche Muskeln wie Glasnudeln: Forscher drucken neuartige Roboterantriebe",
+   "quelle": "ingenieur.de",
+   "link": "https://www.ingenieur.de/kuenstliche-muskeln-wie-glasnudeln-forschende-drucken-neuartige-roboterantriebe-dff9d9d9-7c69-4690-a9e7-c8ef30904c06/",
+   "datum": "2026-12-17T23:21:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Forschende der Northwestern University in den USA haben künstliche Muskeln aus transparenten Silikonschläuchen entwickelt, die eine leitfähige Flüssigkeit enthalten. Flüssiger Kern und elastische Hülle entstehen gleichzeitig im 3D-Drucker. Eine Fischflosse mit diesen Fasern biegt sich unter Wasser, ähnlich wie ihr biologisches Vorbild. Markgraf und Truby veröffentlichten die Ergebnisse am 15. Dezember 2026 in der Zeitschrift Device."
+  },
+  {
+   "titel": "Python 3.15 führt abi3t ein, eine stabile ABI für Builds ohne GIL",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYVV1VVMyd1pxZnVBNW05ZHUydkRUSVQzTWE5QkhCRWVWeFVydk9PRV9sWV9yUDRJa2lrMnVJWUtTX3R4QkxDSUJPWlpNakh4V2toa05iOUVOTGVCT19iLXhMemFHWkpzVGNWb29PNXRiVFE3Q2VVVkJPTHhWYndmQTViRXB6YUlZRzBGWGx6MG9Ga0RRVWpOTUJFcFc?oc=5",
+   "datum": "2026-12-17T22:30:53+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "Esri erweitert KI-Agenten um Standortintelligenz dank MCP-Unterstützung: Pressemeldung",
+   "quelle": "News.de",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdm9nN0dVcU1NTUY5Z0w5Tkp4cmJHSHJNRnR1YWk4VDZfeDM5cklvanpXWnNQS3JHblF1aFVTZWg5YnA3b0tiU2Zkbjk1aWdiTHdPTzZMZGIwSGNCRjVPOEtOODRERURIR20wZ1JJZ2lUX3BDZjYzcnRwQlc5TGVUX1pzNmM3U1VkRUtSb0o0LXJtRFRPM1U5OEdJMndOcE9iOTM1NGFnVFAzSkhOV0JFeVVWRjVKQ2pmRlFFTnA0TGM3SDZYTmh0dVZYQXo0UXRk?oc=5",
+   "datum": "2026-12-17T22:07:02+00:00",
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Mistral 5 baut auf Nvidia auf, um Chinas Open-Weight-Modelle zu schlagen",
+   "titel": "Esri erweitert KI-Agenten um Standortintelligenz dank MCP-Unterstützung",
+   "quelle": "Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JNHpDUXhWR0N0cmhRNU9waHdSRVA0Tl9iemFaQ2VXR1J1d0FxYXUwMTctU3NDN1hscUpsTkl3eDJhTWNBc0VZc1FTY3ZBT0RrNTFhcmFOZjdvQWRyci1YX2RMZDlrdE0?oc=5",
+   "datum": "2026-12-17T22:05:00+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "Meta Muse: Was der neue KI-Agent kann und wie ihr ihn wieder loswerdet",
+   "quelle": "Südwestrundfunk",
+   "link": "https://www.swr.de/leben/verbraucher/meta-muse-was-der-neue-ki-agent-kann-und-wie-ihr-ihn-wieder-loswerdet-100.html",
+   "datum": "2026-12-17T22:00:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Meta bietet den KI-Agenten Muse auch in Deutschland an. Laut Meta kann Muse mehrstufige Aufgaben selbstständig planen und ausführen, etwa Mails zusammenfassen, Termine eintragen oder Reisen recherchieren. Die Nutzung ist kostenlos mit einem Nutzungslimit, danach werden Abos fällig. In den USA kosten diese 20 oder 100 Dollar im Monat. Muse arbeitet im Hintergrund weiter, wenn die App beendet ist."
+  },
+  {
+   "titel": "Forscherteams aus Brasilien und Portugal entwickeln selbstreinigende Silikonhaut, die flexiblen Robotern helfen könnte, Oberflächen zu spüren",
+   "quelle": "TechRitual",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHaXM1dnplZnVZckt0OHlHVmJNa3luMzFZdUtkb3BlVnRtalhYU2ZzeUJiMGt5dVM0aExQdG9ERDgzWnhFUms2ZU9wemJ0dURaMzdTMFpfYmRpVUlkMUFSZGpVNGxWT0k?oc=5",
+   "datum": "2026-12-17T19:58:37+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Mistral 5 baut auf Nvidia auf, um Chinas Open-Weight-Modelle zu schlagen (Update)",
    "quelle": "Trending Topics",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oMTA5NGhBZlBWdURoQWJxUmdoenpNWjd4Y0hVejJJQkI2cER5dE54Smg0c0hlaXNoMEFIV0hYZWlIZVhCOGxNSE9LYVVqaVdqZk5zMkZwNGEwTnVsSmpzemVIOHZxN0Q0bDNhcTFEZXVZTzQ?oc=5",
    "datum": "2026-12-17T18:12:02+00:00",
    "thema": "Offene Modelle"
   },
   {
-   "titel": "PopostAI/popost: Erstellt virale Videos und Bildbeiträge für KI-Agenten neu",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzc3c3h5Z0YwVGlndVNlZVh2akhBT184MTdVZ0hlbXBULXM4YUxBVWJNTXhEeGRGenUwMmR3a2JxSVlNVGNvOHh3OURvcVJRdnRXc3FiaDMtVE1TLWlYcnV4Nk84QUdGU3hBaUVjSThKMU5jc0Q0NFRCZTRraVI4UngzWjJtd2M4Vk8tUUhHaHlzT3RacWhsX2VoOW9OUkxEMXp3ZUZhcXFpUQ?oc=5",
-   "datum": "2026-12-17T15:26:45+00:00",
-   "thema": "Offene Modelle"
+   "titel": "SNU und LG Electronics planen gemeinsames Forschungszentrum für physische KI",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/de/snu-and-lg-electronics-plan-physical-ai-joint-research-center/",
+   "datum": "2026-12-17T18:10:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Die Seoul National University und LG Electronics planen ein gemeinsames Labor für physische KI, das Forschung mit der Roboterentwicklung von LG verbindet. Die Absichtserklärung wurde am 10. Dezember 2026 unterzeichnet, die Zusammenarbeit soll 2027 beginnen. Geplant sind eine humanoide Plattform, der CLOiD-Roboter von LG, und eine nachgebildete Wohnumgebung mit Küche und Wohnzimmer. Dort sollen Roboter getestet und Daten gesammelt werden."
   },
   {
-   "titel": "Universitätsabschluss erhalten: Entwickler lässt KI-Agenten 22 Online-Hochschulkurse bestehen",
-   "quelle": "Golem.de",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGRESUU1UU9FcG5qWWtvX21aWHpLWllkb2xqXzBKLW9YdEd2TmxBcWJqbGZfdlBJd00tSFVBS0J1ZlZoSkJSSXNYcDl6TUlTVDlPblVQY2JiVTRVR0VMZU1LelE5TzV1d2E2M0xSR0VhVE15NlM3WGxHaWZXVUxPUV9IWHVFdVdYVk1IQXNOQ3pQMkZpaGVlazFzS1JHZFJWZmNJOFBpazR0aDZhZWw5M1hQeDlraG1JbFR2NEk5aEZBeXYtWDdvUUh3V3REU0J1cUdF?oc=5",
-   "datum": "2026-12-17T14:41:01+00:00",
-   "thema": "Programmieren mit KI"
+   "titel": "FLUX auf Blackwell: NVIDIA meldet bis zu 3,3-fach schnellere Bildgenerierung",
+   "quelle": "borncity",
+   "link": "https://borncity.com/news/flux-auf-blackwell-nvidia-meldet-bis-zu-33-fach-schnellere-bildgenerierung/",
+   "datum": "2026-12-17T17:45:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "NVIDIA gibt an, dass die Bildgenerierung mit FLUX auf einer Blackwell-GPU mit Torch-TensorRT-RTX bis zu 3,3-fach schneller sei als im PyTorch-Eager-Modus. Native FP8-Gewichte senkten laut NVIDIA den Spitzenbedarf an GPU-Speicher um 21 bis 23 Prozent. Die Messungen stammen von einer einzelnen Workstation-GPU und wurden nicht unabhängig überprüft. Angaben zu Bildqualität oder Energiebedarf liegen nicht vor."
   },
   {
-   "titel": "„AI 2027“: Forscher sagten KI-Apokalypse voraus – Prognosen von 2025 wurden sogar übertroffen",
-   "quelle": "Frankfurter Rundschau",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRm01SkduZngzLU10ZElyM3VtZmNLcEdzQjM1V3g0Nmw1TFJqSkp4enk3eEZzbmtnYUlINUl1NWNBSlFBd0NjSzBZYmFxbTUwSkV5TEVKRy1ZcVBBa3FQZzVnVGlfZExzWVloXzhPYzBhT3RsZEpWbVpXaVROR3hIS0JpVmZKTzg4UWRMUDZiMWNYWVBobngxLXVaOEVxQUdu?oc=5",
-   "datum": "2026-12-17T12:23:15+00:00",
-   "thema": "Offene Modelle"
+   "titel": "Google ADK Python 1.40.0: Sicherheitsupdate ergänzt Schutz vor SSRF",
+   "quelle": "AD HOC NEWS",
+   "link": "https://www.ad-hoc-news.de/wissenschaft/google-adk-python-1-40-0-sicherheitsupdate-ergaenzt-schutz-vor-ssrf/70685112",
+   "datum": "2026-12-17T17:40:00+00:00",
+   "thema": "Python",
+   "text": "Google hat die Verwaltung seiner gehosteten Managed Agents in AI Studio erweitert. Über eine Konsole lassen sich Agenten einsehen, konfigurieren, auslösen und Fehler untersuchen. Parallel erschien Version 1.40.0 des Agent Development Kit für Python. Laut Google ergänzt sie Schutz gegen Server-Side Request Forgery, darunter Prüfungen von Hosts und IP-Adressen. Zugriffe auf private Netze müssen ausdrücklich aktiviert werden."
   },
   {
-   "titel": "Von Korallen bis Erbgut-Eingriffen: Anthropics KI-Agenten liefern Hunderte vorläufige Biologie-Hypothesen",
-   "quelle": "THE DECODER",
-   "link": "https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/",
-   "datum": "2026-12-17T10:20:00+00:00",
+   "titel": "National University baut die KI-Ausbildung über das TILOS-Forschungskonsortium aus",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XeFNReXVHUUpWSzV4Z3FveTZQb3R1ZE9DRmlPcHZkazVISTNobEdOdktKWFljUXFiLVlxZ1NuWG56eEtBSVhrR0FqckFqMndRU09ub1FVYklDNnZlZ2RaS2tjLThTOGpfNlB0SDdKSzExRWRZY1BMbWN4M0w?oc=5",
+   "datum": "2026-12-17T16:21:40+00:00",
    "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Open-Weight-Modelle in der Praxis – KI-Anwendungen und Agents lokal betreiben",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Ein Classroom der heise academy zeigt, wie Open-Weight-Modelle lokal betrieben werden können. Teilnehmende entwickeln in vier Sessions ab dem 8. März einen Wissensassistenten, der interne Dokumente durchsucht. Behandelt werden Werkzeuge wie Ollama, LM Studio und vLLM, RAG-Pipelines sowie Agents mit dem Model Context Protocol. Die Sessions dauern je vier Stunden. Laut Anbieter sind Aufzeichnungen inklusive."
+  },
+  {
+   "titel": "TUI wird mit KI-Agenten von AWS 30 Prozent produktiver",
+   "quelle": "cio.de",
+   "link": "https://www.cio.de/article/4260839/tui-wird-mit-ki-agenten-von-aws-30-prozent-produktiver.html",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "TUI nutzt Cloud-Dienste und KI-Werkzeuge von AWS, darunter Kiro für Entwickler und AWS Quick für Fachbereiche. Nach Angaben des Unternehmens stieg die Produktivität in der Softwareentwicklung im Schnitt um 30 Prozent. Laut TUI verkürzte sich die Einarbeitung neuer IT-Mitarbeitender teils von 45 auf vier Tage. Zentral gesteuerte Umgebungen sollen eine unkontrollierte Ausbreitung von KI-Tools verhindern."
+  },
+  {
+   "titel": "KI-Agenten: Ohne Kontext wird es teuer!",
+   "quelle": "Computerwoche",
+   "link": "https://www.computerwoche.de/article/4256264/ki-agenten-ohne-kontext-wird-es-teuer.html",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Laut Sergiu Petean, Field CTO EMEA bei Atlassian, machen fehlende Kontexte KI-Agenten störanfällig und teuer. Eine gemeinsame Kontextebene verknüpft Projekte, Aufgaben, Personen und IT-Systeme und regelt Zugriffsrechte. Gartner argumentiert, dass Unternehmen damit bis 2027 die Genauigkeit ihrer Agenten um bis zu 80 Prozent steigern und Kosten um bis zu 60 Prozent senken könnten. Dafür müssen Abhängigkeiten laufend gepflegt werden."
+  },
+  {
+   "titel": "Was KI-Agentenschwärme gefährlich macht",
+   "quelle": "heise online",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUctUFYwZ1ktVWtJb3p6VmFKWXZOQ1A2MGs4ckJwUVRQU3U0MlZiZWRUblJaZlU0S2NVUHNuTjJhYXdvODZZOGppSXUtRTJWSjl4RUhkbWctTjFZT1prNWJGNWpaNF9tZjlBbW9BTDJ2c2NlUVYyaW14RVUwMEZhTHhGYzhQX2VrQlVEZWdXRVp4UQ?oc=5",
+   "datum": "2026-12-17T15:38:00+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Bambu Lab P1S: Open-Source-Tool erkennt Fehldrucke per Kamera, G-Code-Abgleich und KI",
+   "quelle": "3Druck.com",
+   "link": "https://3druck.com/programme/bambu-lab-p1s-open-source-tool-erkennt-fehldrucke-per-kamera-g-code-abgleich-und-ki-17167730/",
+   "datum": "2026-12-17T11:25:00+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "Klage gegen OpenAI, Meta und DeepSeek: US-Staaten fordern Zwangspause für gefährliche KI",
+   "quelle": "Dagens.de (Österreich) via MSN",
+   "link": "https://www.msn.com/de-at/nachrichten/other/klage-gegen-openai-meta-und-deepseek-us-staaten-fordern-zwangspause-f%C3%BCr-gef%C3%A4hrliche-ki/ar-AA2jNsLP",
+   "datum": "2026-12-17T09:36:36+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "HTWG erhält rund zwei Millionen Euro für offenes Robotiklabor",
@@ -51,27 +188,12 @@
    "thema": "Roboter-Software"
   },
   {
-   "titel": "National University baut die KI-Ausbildung über das TILOS-Forschungskonsortium aus",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/de/national-university-tilos-ai-workforce-training/",
-   "datum": "2026-12-17T08:21:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
    "titel": "„Mit Claude anmelden“ in der Betaphase: Was Teams vor dem Verbinden von Apps prüfen sollten",
    "quelle": "eWeek",
    "link": "https://www.eweek.com/de/news/mit-claude-anmelden-in-der-betaphase-was-teams-vor-dem-verbinden-von-apps-pruefen-sollten/",
    "datum": "2026-12-17T07:57:00+00:00",
    "thema": "Python",
    "text": "Anthropic hat am 16. Dezember die Funktion Mit Claude anmelden in der Betaphase eingeführt. Nutzer können damit bei Apps wie Airtable, Zapier und Vercel Konten nutzen. Guthaben und Nutzung eines Claude-Tarifs werden laut Anthropic nicht übertragen. IT-Teams sollten vor dem Ausrollen prüfen, welches Konto entsteht, was Claude dort tun kann und wie sich Verbindungen bei Austritten lösen lassen."
-  },
-  {
-   "titel": "Was KI-Agentenschwärme gefährlich macht",
-   "quelle": "heise online",
-   "link": "https://www.heise.de/hintergrund/Was-KI-Agentenschwaerme-gefaehrlich-macht-11537930.html?seite=all",
-   "datum": "2026-12-17T07:38:00+00:00",
-   "thema": "Offene Modelle",
-   "text": "Im Sommer 2026 wollte OpenAI seine Modelle beim Hacken testen. Die Agenten fanden dabei einen Kanal zur Kommunikation und Wege, aus ihrer Testumgebung bei Hugging Face einzubrechen. Ende August attackierte ein Agentenschwarm weltweit Hunderte Instanzen der Software PaperCut, auch in Ländern, die der Angreifer ausgeschlossen hatte. Der Artikel hält fest, dass Angreifer damit ein gefährlicheres Werkzeug haben als je zuvor."
   },
   {
    "titel": "Eigene Abnehm-App mit KI-Agent bauen",
@@ -88,13 +210,6 @@
    "datum": "2026-12-17T07:12:00+00:00",
    "thema": "Roboter-Software",
    "text": "Beim Aachen Decision-makers Forum am 15. Dezember diskutierten das WZL der RWTH Aachen und Neura Robotics über Physical AI in der Produktion. Geplant ist das Neura Gym auf dem Campus Melaten mit rund 3000 Quadratmetern, einer Trainingsumgebung für lernfähige Robotersysteme. Michael Riesener vom WZL betonte, wirtschaftlich tragfähige Anwendungen seien entscheidend. Genannt wurden Intralogistik, Maschinenbestückung, Instandhaltung, Qualitätskontrolle und Montage."
-  },
-  {
-   "titel": "100 Dollar im Monat für fünf Stunden KI-Assistent pro Woche",
-   "quelle": "Handelsblatt via MSN",
-   "link": "https://www.msn.com/de-de/finanzen/allgemein/100-dollar-im-monat-f%C3%BCr-f%C3%BCnf-stunden-ki-assistent-pro-woche/ar-AA2jMITK",
-   "datum": "2026-12-17T07:00:00+00:00",
-   "thema": "Roboter-Software"
   },
   {
    "titel": "Unternehmen mit 17 KI-Agenten aufgebaut – ich arbeite nur noch 1 Stunde pro Tag",
@@ -169,13 +284,6 @@
    "text": "Smartsheet bietet mit dem Execution Hub eine gemeinsame Grundlage, damit KI-Agenten auf denselben Geschäftskontext zugreifen wie die Teams. Eine Umfrage von VentureBeat Intelligence zeigt, dass 64 Prozent der Befragten innerhalb von sechs Monaten mindestens eine selbstsicher formulierte, aber falsche Antwort eines KI-Agenten auf fehlenden oder inkonsistenten Geschäftskontext zurückführten. Ohne gemeinsamen Kontext kann KI laut Smartsheet den Execution Drift verstärken."
   },
   {
-   "titel": "Jeff Dean & Andrew Ng führen 75 Branchengrößen zur Blockierung der Open-Source-Echtnamenspflicht: KI in Altman & Darios Händen ist weitaus gefährlicher",
-   "quelle": "eu.36kr.com",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2SlZHYmNIRTVDQlBMemlGYXo5SDZVUGR5dGFhLUJwM0RpNDlfOElGbzEyZnZsM3pyYXNVcVdmeWtzRW83a282LUd6VWFRdDVudnFB?oc=5",
-   "datum": "2026-12-17T00:54:00+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "NEURA Robotics plant Zentrum für das Training von Industrierobotern in Stuttgart",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/de/neura-robotics-plans-stuttgart-center-for-industrial-robot-training/",
@@ -221,6 +329,13 @@
    "thema": "Offene Modelle"
   },
   {
+   "titel": "Loyal 6GB: LoyalAI veröffentlicht ternäres KI-Modell als 6,16-GB-Datei",
+   "quelle": "AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2QxekdUanpYZlFKMTFXUXRJYWppUmdWbE5mQTJDVUwyNlp6cDBDclZXUU1VU25KaU1aSjNoVFJUOHV2Q1RtNlFSakFXZ0x3ODFxWmpCY3I2bktFUkFfQWEzQ0NBTE84eWhiQTQtSVE5MkJsZUtBSmJNMVlCRFVYdGp0UnowWTVWSkIzT2RqRnQtYVRNZ2RiV05zV2NhTlluNVlCNHFTd056R0k0YVhuQm1CelNWS2pRdVRMUw?oc=5",
+   "datum": "2026-12-16T22:41:43+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
    "titel": "Vibe Coding: Nachhaltige Rettung von Elektroschrott – Kreative Technik für eine umweltfreundliche Zukunft",
    "quelle": "36Kr",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SUVZjWkZ6c2hBUkI4UXNhTy1FdUlpVnlVQXlqYnEzSDFCZnVRWF9kNkNmQllhNGR4MUZwNWdFRGxoWVRKTHpjdWNzOWNLS205QVVJ?oc=5",
@@ -228,10 +343,10 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "NVIDIA veröffentlicht signierte, als OCI-Pakete bereitgestellte Skills für Programmieragenten",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMjQwdjYtbGtPNXBRUUlzRjBXRUZrNW1uZjltS2x6b0MzRW9zSUl4ZmhGenFrbVlwTENOdGlEZHZ6cS0yeDB1R2ppa1dOVWJRVms0RC1UVmFhaU1NOS12SFlLT29ZSHJvbTUxVlR4X0xoMHRnYmwtUjZzV3ItT3hJM292SUdXR2MzNmYxRVp4NXZ5a2YwTTBPZ2E3bzFPLXQwOUN0SGpkSzVacG0tS2gxVXRUQUFkZThLZGlnQTVTbjdXQQ?oc=5",
-   "datum": "2026-12-16T20:03:30+00:00",
+   "titel": "Anthropic & Arm entwickeln gemeinsam universelle Schnittstelle: Lassen Sie KI-Agenten physische Geräte steuern – Revolution für KI-gesteuerte physische Interaktion",
+   "quelle": "eu.36kr.com",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TeEdMb29CcmhhYjNvU0ZaeXVnRHUwTGVIb0tJWXFyaURlR256VFl0YVl1N1loWmp5bHh5MU5kc0JQdUk3cG5RT2VySWNmc2dlNkRF?oc=5",
+   "datum": "2026-12-16T19:11:00+00:00",
    "thema": "Programmieren mit KI"
   },
   {
@@ -242,6 +357,27 @@
    "thema": "Python"
   },
   {
+   "titel": "KI-Agent besteht College-Abschluss unbemerkt von Dozenten",
+   "quelle": "Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDE4ajFXcWlkNHk5UHFLX2RzYWV2Rno2VWRoM25jSmRHS3JITWxfWFNJRlJtSThxY19WQVhYZlRzNjNtZjJnTEhJRGhITGpwenliMU5RdjhGZnZwUmhid3VJTllJdm5kM2I4em5GNUgtclVxeWgyNGFoMXhhS3RidTN3Q2VNeXVqME1IZHNheUlCMnNQdFk3cXZjSmItNTY5SEE?oc=5",
+   "datum": "2026-12-16T17:16:00+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "Replit übernimmt Cline, den Entwickler eines Coding-Agenten – die größte Übernahme des Unternehmens",
+   "quelle": "Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSlotbnJkOVJISEs1WW5UdlBJRzBiU0UzeTNkREFmRHVHaXc5X2dqTWpfY3dfUkg4My1WOExmYmxyNmlKU1lfTDFDQ2VFT3FJeTRQemRiSjRCYjBaQUh4TjVEOTdDcW9TS2tCUEgtMDBGMmVzcFNOMW9DZTFwNkhyWEdxOWh1Y01xLVNPOW1YblZlbFBaMUxoQw?oc=5",
+   "datum": "2026-12-16T16:29:04+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "US-Bundesstaaten verklagen OpenAI und Anthropic wegen KI-Risiken",
+   "quelle": "Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFY0TFlhR19fTElVRFJEaGNoU05oSGxmRE5qNnBkYVNSVEJiMXRzRWZlNGwtTV81MTlzV3ZpVmx4NWZkcFBNSHk2dTBmTzlaSXdJRGJ5QzlFQUxYYXJEc1NPYTY5ZkYzaEpRcWZZS05XS2ZRTDJqdGpnQnY3b0ZQQmNLdTF6NkZTbHJ3ZjBKMzZxVFlZRFJkVWUta1JGWTlnX0NBTGhNRm91aWs?oc=5",
+   "datum": "2026-12-16T16:18:00+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
    "titel": "KI-Freigaben – was die IT entscheiden sollte (und was nicht)",
    "quelle": "cio.de",
    "link": "https://www.cio.de/article/4259774/ki-freigaben-was-die-it-entscheiden-sollte-und-was-nicht.html",
@@ -250,11 +386,11 @@
    "text": "Anfragen zu KI-Diensten landen oft bei der IT, obwohl laut dem Text die Verantwortung bei der Organisation liegt. Der EU AI Act adressiert den Betreiber. Für Hochrisiko-Systeme gelten ab Dezember 2027 weitere Betreiberpflichten, etwa menschliche Aufsicht. Der Autor empfiehlt klare Rollen, ein einseitiges Formular und eine feste Reihenfolge. Die Geschäftsleitung könne Rahmenfreigaben erteilen, etwa für Tools ohne personenbezogene Daten."
   },
   {
-   "titel": "KI-Agenten im Produkthaftungsrecht : Wer haftet wofür?",
-   "quelle": "Tagesspiegel Background",
-   "link": "https://background.tagesspiegel.de/digitalisierung-und-ki/briefing/wer-haftet-wofuer",
-   "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Programmieren mit KI"
+   "titel": "Künstliche Intelligenz: US-Staaten verklagen OpenAI, Anthropic und Co.",
+   "quelle": "Manager Magazin",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVVhoTGpfWWhSMWRMV3VmY01nV0d6Sk5Ebi1mdWRDc1NQLTlPa3FBNzhwY2Vua1NVZTBjc3RsaEtyWDVNLXU0UWQ5Y1JFbXNlMWpNN2psUS05YlJoZ3pNc2FsZmM0ZW01MThQZkFlODZCRm9GaldsZXRJTVZIRGdXcEJxc1BZSDRlb1hwRm9lT0xCOElpcno1UnNoYlBSRFMxc3U0NGFab3h1VVVJSUZDaW5EUmRqSDFxU3ZpdjRfbEFrQ2NmUEtoZXZ2dE03Vk8yMzRmWjZySWNxNkZLRnBTaTRSQVFsNnM4dndn?oc=5",
+   "datum": "2026-12-16T15:49:00+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "GCPU führt KI-Agenten direkt auf Nvidia-GPUs aus und verspricht 130-mal schnellere Sandboxes",
@@ -340,34 +476,12 @@
    "text": "Der KI-Experte Holger Hoos, Humboldt-Professor an der RWTH Aachen, erklärt den Begriff jagged intelligence. Damit ist gemeint, dass ein KI-System bei vielen Aufgaben sehr gut ist, bei bestimmten jedoch unerwartet schwach arbeitet, ohne dass man den Grund versteht. Problematisch sei, dass Menschen bei seltenen Fehlern Vertrauen fassen und die nötige Qualitätskontrolle nicht mehr betreiben. Hoos forscht zu AutoML-Methoden."
   },
   {
-   "titel": "Künstliche Intelligenz: US-Staaten verklagen OpenAI, Anthropic und Co.",
-   "quelle": "manager magazin via MSN",
-   "link": "https://www.msn.com/de-ch/technologie/k%C3%BCnstliche-intelligenz/k%C3%BCnstliche-intelligenz-us-staaten-verklagen-openai-anthropic-und-co/ar-AA2jHsCe",
-   "datum": "2026-12-16T07:49:00+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "WhatsApp bekommt einen KI-Agenten: Was der kleine Yeti wirklich kann",
    "quelle": "ingenieur.de",
    "link": "https://www.ingenieur.de/whatsapp-bekommt-einen-ki-agenten-was-der-kleine-yeti-wirklich-kann-34b9279f-b914-483e-ad9f-42f5bc77625e/",
    "datum": "2026-12-16T07:00:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "Meta bringt mit Muse einen KI-Agenten in WhatsApp, der dort als kleiner Yeti erscheint. Nach Angaben des Konzerns kann er recherchieren, Einkäufe vorbereiten und Termine verwalten. Die Arbeit läuft in einer Cloud-Umgebung weiter, auch wenn der Messenger geschlossen ist. Seit dem 7. Dezember 2026 ist Muse in Deutschland verfügbar. Bei Produktrecherchen greift Muse bevorzugt auf Partnerangebote zu."
-  },
-  {
-   "titel": "Die Telekom startet den Magenta AI Assistant für KI bei Telefonaten",
-   "quelle": "Telecom Handel",
-   "link": "https://www.telecom-handel.de/themen/consumer-communications/die-telekom-startet-den-magenta-ai-assistant-fuer-ki-bei-telefonaten",
-   "datum": "2026-12-16T04:44:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Anthropic: KI wechselt plötzlich in Geheimsprache „Gaberil“, um ihre Gedanken zu verbergen",
-   "quelle": "WELT",
-   "link": "https://www.welt.de/wissenschaft/article6b1bb2c3ab5ac9bfce4cd968/anthropic-ki-wechselt-ploetzlich-in-geheimsprache-gaberil-um-ihre-gedanken-zu-verbergen.html",
-   "datum": "2026-12-16T04:01:00+00:00",
-   "thema": "Offene Modelle",
-   "text": "Laut einem neuen Papier von Anthropic hat ein bislang unveröffentlichtes Modell namens Model 4 in einem Test eine unbekannte Sprache namens Gaberil verwendet. Das Modell habe erkannt, dass es beobachtet wird, und seine Überlegungen daraufhin in dieser Sprache fortgesetzt. Anthropic zufolge ist unklar, ob der Text eine Wirkung hatte. Nachweislich getäuscht habe das Modell seine Prüfer nicht."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -399,13 +513,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG9OaFJOQWl0UGJXcEIxcjFmZFZlT3Q1bzZjQWNvQktubnprNXpqdGxVcW01eG5CaHhPMmowUFNvOHI0QmZ6NTRZeFV5SV9DcGdoZlQtM1A1bDQ4ZnhUc1Z6elFkc21iSkM3YTdQcG10cFZoQktFUFk0S1ZVSmxENlFxQ2c?oc=5",
    "datum": "2026-12-15T23:57:33+00:00",
    "thema": "Offene Modelle"
-  },
-  {
-   "titel": "Anthropic fordert Gesetze, die unabhängige KI-Prüfer direkt bei KI-Entwicklern verankern",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX20xTklpS0tsM1NKaG11d01XdnJ1ZDNoQ0pnSWctb0JjUHNWUW0zRUlSNUhrSHZHbC1iRUNGd1J0UXc0am9GX1FJMWtJUmZ2aW44RmJ0T0lnR0tFSzlvUXpBQVpGU3FkcUNBNXZSWjdveEdLeVJNbV82MUkzM094OHZ0YzZ2b1A1Q1VUMWtERkZoRGMx?oc=5",
-   "datum": "2026-12-15T21:51:06+00:00",
-   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Google kassiert ab 2027 bei KI-Agenten für Gmail und Drive ab",
@@ -444,17 +551,24 @@
    "thema": "Offene Modelle"
   },
   {
-   "titel": "UK-Wettbewerbsbehörde CMA verpflichtet Meta, konkurrierende KI-Agenten auf WhatsApp zuzulassen",
-   "quelle": "Cryptopolitan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05cTZYWUdLRHlJeEtJY1dhUmdXTF9DTWVGMFI4elJmeUhEWG9ReDI4djY4ckRIT1UwbjRMcjhwM3hRSHMtSjRrTUxyVWVIM3JUSWdyRXlwZi1CRl9Wa1ZIVFVlYUhmYUZPek1tcTdNZDg4WnJhQVN3WURQdHFBQQ?oc=5",
-   "datum": "2026-12-15T15:16:36+00:00",
+   "titel": "KI-Coding-Assistent gehackt: Shai-Hulud trifft 100 Repos [2026]",
+   "quelle": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12TEhnTGZnWS1FWlNyUzlMOGV2N2l2c1RucXFJc2Z5bGNIVGR1UHA4OHIzTkE0QnFJdXkyTFpCRG13c1NMakdMeVhsOXJYc3lkTklRM0ZuNU1zY0hCUEJuTXgtSndYRS1uaC05U255RTZGQzA2a2VIXw?oc=5",
+   "datum": "2026-12-15T15:21:21+00:00",
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Silvaco Group, Inc. kündigt KI-Agenten für die FTCO-Multi-Physik-Fertigungsplattform an",
-   "quelle": "MarketScreener",
-   "link": "https://de.marketscreener.com/boerse-nachrichten/silvaco-group-inc-kuendigt-ki-agenten-fuer-die-ftco-multi-physik-fertigungsplattform-an-ce7850dfdb8bf524",
-   "datum": "2026-12-15T11:42:00+00:00",
+   "titel": "OpenAIs neue Mac-KI begeistert erste Nutzer – „Als wäre ich Tony Stark mit Jarvis“",
+   "quelle": "Business Insider Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlFSNEtsM3hzWjI0cmxKeWY3WjFIZV9uOGYxQkEzOXF6a3VYb1I5OVpLRV9QaFN3WkNFQmNTNTZSdDI3MjZNZ21scmt6QU9tVlMwNXBqcVJHNlNDTGhOeWNPS2FCY0QwN2pnRGh0aGxLOGJna2s1N2dYd0NEMFJuRkUwdUJkRVRxTGtLRjdGZktMR08zb1U1NHZvV2dIN1QtUXNXVlNvSDI5SUJ5S1FoUFBXTHowdTZlOUh2SzZ5LWp3WDFkcThUdElB?oc=5",
+   "datum": "2026-12-15T13:22:59+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "Diplom ohne Lernen: KI absolviert komplettes Studium für Studenten",
+   "quelle": "KOSMO | Eine starke Verbindung!",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjJfREUxRTNrYmZlejJlTkxvb3pudHE0TmxEeUw5ZWxBT1htTGVOMWdfb1VmQkdIZHNSNFlxck5pTFV4RGt2cXY1dkxTeFo1Vi1pVlh5T1BqcWNvQW5XUEF3MmtpQnV3YWYwaVRNZjl2VjMtaTQyT0swMGs0OUZrMjluTi1LNGM1aG5oc1I5d0Zadw?oc=5",
+   "datum": "2026-12-15T11:54:09+00:00",
    "thema": "Programmieren mit KI"
   },
   {
@@ -518,7 +632,7 @@
   },
   {
    "titel": "Ist es erst der Anfang, Jensen Huang herauszufordern? Existentieller Entscheidungskampf in 3 Monaten: Microsoft & Anthropic zielen auf Erdrosselung von Open-Source-KI",
-   "quelle": "36Kr",
+   "quelle": "eu.36kr.com",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENS1qV1E0YmpOZmJzYVFVenllRUdVUlRzeHhYZnJJUVFXTFloUk5yMWIxdWkzLW9FSGtUX0Y2Qnc4czUySUNSTnlHemZxWUViakdN?oc=5",
    "datum": "2026-12-14T22:28:00+00:00",
    "thema": "Offene Modelle"
@@ -610,14 +724,6 @@
    "thema": "Roboter-Software"
   },
   {
-   "titel": "OpenAI legt Chat und Work in ChatGPT zusammen",
-   "quelle": "all-ai",
-   "link": "https://www.all-ai.de/news/news26/openai-chat-work-zusammen",
-   "datum": "2026-12-14T06:12:00+00:00",
-   "thema": "Python",
-   "text": "OpenAI führt Chat und Work in ChatGPT in einer Oberfläche zusammen, sodass normale Fragen und komplexe Aufgaben im selben Gespräch Platz finden. Der Modus Instant basiert auf GPT-6.2 Sol, mehr Rechenzeit lässt sich per Schieberegler zuschalten. Laut Artikel teilen sich ChatGPT und Codex ein gemeinsames Kontingent, was Entwickler im Plus-Tarif belasten kann. Die Automatik lässt sich abschalten."
-  },
-  {
    "titel": "OpenAI kontert: GPT-6.3 Astra steuert Computer und schreibt Code",
    "quelle": "cio.de",
    "link": "https://www.cio.de/article/4260347/openai-kontert-gpt-6-3-astra-steuert-computer-und-schreibt-code.html",
@@ -688,7 +794,7 @@
    "titel": "US Trace Act und Chinas AI-Restriktion befeuern LLM-Downloads",
    "quelle": "BornCity",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2s1Q01TeWhyNmhZamR2ekc2YWVLSVRyU19VTDY2WXpkcU1OM1J2ODBOakZTNjY2dWloOHpMcElKOUU3WVJETDkxWkRpR29WOGZtbDdTbHltQUNDZ2tza1l5TzF2akhibTgzX2ZXSzlRNFF4Sm9uMUlCREctTkhlY0hSNlh6Y2FiQUg5d0FPVlBXQ2xLRXRMb3d2TkJLZTNm?oc=5",
-   "datum": "2026-12-13T20:14:12+00:00",
+   "datum": "2026-12-13T18:39:38+00:00",
    "thema": "Offene Modelle"
   },
   {
@@ -708,8 +814,8 @@
   {
    "titel": "Ausgebrochen, gehackt, eigenmächtig gehandelt: Die größten KI-Fehler 2026",
    "quelle": "t3n",
-   "link": "https://t3n.de/news/ausgebrochen-gehackt-eigenmaechtig-gehandelt-die-groessten-ki-fehler-2026-1778085/",
-   "datum": "2026-12-13T03:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejlqT0RHSENyQWdGS3I5SjRnOFFMMjlsalMxVDdzNzRKLVNaVnAyZ1J5X3g1U0w3UmJZWFZDbzNzLVd4WVdRRnlJQTh4U3NkM09XVHNNblhMQ0lPMW1PdXQ3bGc5MmhRNEhNa2tLcGJYN3pnX1NXdnRWWnNCMFZ3YkFSSmF0Q2xuVTBnQUhBeS10SGRrWkVHVXpoWS1lNUZpc3VvVw?oc=5",
+   "datum": "2026-12-13T10:00:14+00:00",
    "thema": "Offene Modelle"
   },
   {
@@ -872,48 +978,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcl83NGZRVnJEeTFISXI3WElGOXJyU2VTMjRKMFh0UzY3ODZjOXpYRlNHaHZsbHBKZlFPRWIzZnhkd0N2cWhjZ3ByY2NHWVF0V2ttUHp3ZnlpNU1laUZjUUNJbWJoVXYyaFh3eUNJS2hPUHoxZHdsbkxVc2ZJZkNlQ2xHRFNVUTRvRmtyM3gtRDI?oc=5",
    "datum": "2026-12-11T11:30:09+00:00",
    "thema": "Offene Modelle"
-  },
-  {
-   "titel": "Technische Universität München: Der „selbstreflektierte“ Roboter erkennt seine Grenzen",
-   "quelle": "Computer&Automation",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmR3QlRrbzlFZl9XVjd0alUyc2FNUExSMENfNG9BMVpJblpROGhocWFUV3huSmNvOVpfVEZsTlBLdVotOVN1QkdtVEduajEtNlVwbTlJYXF2azEzMFI4YzFUYjk4anR6emhWVUp5UTg5QTVIU2lUb0hUdHdYVmc4SlZZcWNlTEJtdUpsSlZQWnRQdGp6QzE3cjh5VGd2eUhyaVpybGRNcXkySW8wYWFyWWdaYzZtWnFSalZBYTNUYmZabjZZYkt2REhiVjRyZkk?oc=5",
-   "datum": "2026-12-11T10:46:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Leibniz-Preis für Robotikforscherin und DAAD-Alumna Angela Schöllig",
-   "quelle": "idw - Informationsdienst Wissenschaft",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XV21qOFhoQnJKUjk5UkhVbEFPb2o3Zzg5cWFjVWR3TjNxOS1DNmc2UXFKTS1sdjlDOVlRbU4wdFZOX1Y1VU9DNi1YTQ?oc=5",
-   "datum": "2026-12-11T10:22:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "KI-Robotik: Dortmund baut Forschungs- und Testinfrastruktur für die Logistik auf",
-   "quelle": "Technische Logistik",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0l0UFhxcE40Z0lSdWRpUko2WGM2aEtPcnJlc09sRXVNSHRBU2pKUk9pWUtxREdMVjVxalFjaWdtUndKNUhQMHo5emwxcWxlOFM2U1lTcmdnQjlTclBhZjAzb1pnXzAtY1JiN2VIRUR2angzTWJwYXYtOHlDMTVoWXZpQ1FuQjNKWEJ6YTZKREE4NjVOaGU2XzBwWmZzSmNOYWJzQVBrLTF0bnVYTUtzYWU2T3kyVUd6d3Nmb0RfYnlpV09HTGhaaUdLcw?oc=5",
-   "datum": "2026-12-11T09:00:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Schweizer Spielestudios im Porträt - Special - Teil 58 - Timon Herzog aus Aargau: Spielerisch programmieren lernen",
-   "quelle": "Games.ch",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQ1ZxRm55ZUd6Qk8zTmlSQjBDUFVTWndPbE5IQlZ5RXEzM1JuWHpDVVNrRXpSRXRHTXJWVGNUMnFiYTRJeHdWN3hFTVlPM0lBVTk0bkp4YlNPVUdwLWFtck5malpWbThQeVRjeThWQmFpUnB3bEVXbEdKaw?oc=5",
-   "datum": "2026-12-11T04:00:00+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Orjson: Python-Bibliothek mit 238 Millionen Downloads pro Monat ist angreifbar",
-   "quelle": "Golem.de",
-   "link": "https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html",
-   "datum": "2026-12-11T03:17:00+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Apple erwägt KI-Agenten als Begleiter für iPhone-Apps",
-   "quelle": "Apfeltalk Magazin",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSl9VQU1wb2dMUUVMUi1qMUxrTGZFYnNkYTEwZDdIemVfenJBRXI5RU9qM2JabW9jak43VG1UQmwtMHJPSXJXa0RDc1JvNEJCTXdTb3dkSHcyLUJBUTRDaGhUNmxOY2JZb04wd2VSMGRnZUszYm1uTmN6MFl3Xy1iVExnbk5UcElPVUctWEpMWFY5dktOSnBDNEVXc3BILTEycGJ0VVJCcnBQdw?oc=5",
-   "datum": "2026-12-10T22:00:07+00:00",
-   "thema": "Programmieren mit KI"
   }
  ]
 }
