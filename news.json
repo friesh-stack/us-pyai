@@ -1,11 +1,18 @@
 {
- "aktualisiert": "2026-12-18T10:46:18.596196+00:00",
+ "aktualisiert": "2026-12-18T11:07:16.537940+00:00",
  "meldungen": [
   {
    "titel": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "quelle": "the-decoder.com",
+   "quelle": "The Decoder",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXd2YjAzUjRVc1BRUkN0OXNjQnNDWWVqY1dOdVpla0VEYWt6LWNDM1c4N2xGRWphTmNUR0Q1enNqWTA2OTM4VmgtdlEzRDRRek5WVW04ZnYtX0dCdmQ0WnkxUElqUmFVQmdqSWh0NjIwNTBCTDlQZjVRNEpCU2YwQnctaHNLNUV5dGgyeEQxTDQ3Zi1JOXhV?oc=5",
    "datum": "2026-12-18T10:39:24+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Playable Stories: Vibe Coding Meaningful Games",
+   "quelle": "Superpower Daily",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3ZxTGl5T3ZZck1EWGkzWXBVQUdvUVZJMGNndDEzTjFUWURmV2M3eVdSQXFrOG9IVkU0eDFoNERnSEVEdGtFRnVhMEFualJvaEMtZGhsbGtZa0hkSVBWT2JwTGhfTjBmYXJvZHh6bjAtUlpXUmNLelRlSmlSTzNIcnNnUmt2bFk5YW9pTmd2a1FGU054R2VTSGpueVhPR0xQazNualp4cUZ0YUZBMG0tMGhiSnlyNlNl?oc=5",
+   "datum": "2026-12-18T10:35:53+00:00",
    "thema": "Coding with AI"
   },
   {
@@ -44,25 +51,19 @@
    "thema": "Python"
   },
   {
-   "titel": "From Perception to Growth: Tashan Technology's 2026 Ecosystem Partner Open Day Explores the Future of Embodied AI",
-   "quelle": "The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPa0lOblJsd1NJb3lBNTBhQUtXQVRkSmdOYUsyMUhyWlJjUHBXd0l5Z1BLWUdkMGVLQjJTSUFobEdDcVNvVWR1b2gzbFhIX3NtMFJZQjl2MUJDNWNFWjRlX3ZrVVkyRS11cGswU29zTEZnbHBUMk9CYTVtNHVsaVdTYTEtRFptSk9oRmZkZ3dNTmdCNF9ZdGZJNktOU20yaUhJYVFUM3FkWVdyS0xBc3daR3lnSEhGRmNKZU8xOXdJZ3VmaFBuU3FVYlNQcmI3d25JSzY3Z2liT3VrSGpMQVdPeVFLR2dnZ185RHlfa3ZWb0NUR2o3ckNldzZVaXhDai1mRVVmMXU3R0syUVJrc1ZiONIBlgJBVV95cUxOUjcycE9oVFoxLUsxWHV5Z3B2ZlU4LS03TktPLW81S1lENVJaMUhFYjh0MFYyVHJmSmpnWWV0V3BrUzRsWVp3cUZzSHd2UkJUWTY2c3c4WHdrQ3U5NnIwYWpmTDNXV18xbjZIei0zY2NydzNHcjJ2a1lCX25ibVhpTHNzT19rT2t3bEo3OGpUcVVCcTdDQ0Foc2xKLUJyNlc3R2FLX0Y0UzZmdHZKVzQ2TXlfa3Q5VmpKMXllc295cG5PUEtsTGtxcWg0V1pwYUFnMDJ4UlZzeHI0d1g1ZjdnTHJPb3RPQW1Bc1NIejRzMmttQmVaX2xCckpRZkRrSC02VmhBWDhpT2JjanVpb09TNVcyYW91dw?oc=5",
-   "datum": "2026-12-18T04:29:43+00:00",
-   "thema": "Robot software"
-  },
-  {
-   "titel": "Replit Acquires Cline for Enterprise AI Coding",
-   "quelle": "remio",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ3A5YTh6Q1R2MXA5ckVqNG1HMXM0VFdEWXVlQm42OUFpOUNVdXlXbkVGeWZjTHJBZGtZTXR1dXg0b202NkJ5N3B1anFGbF9ITFFoNnFPckVrSk5sS1dXQl9GZWlOQVc3bExRZTdaamxVNnRGNWlhQWtzbFhjdVZDX3RR?oc=5",
-   "datum": "2026-12-18T03:52:50+00:00",
-   "thema": "Coding with AI"
-  },
-  {
    "titel": "X Square Introduces XRZero-G1 for Robot Learning",
    "quelle": "remio",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2w5ODljdmt5YTMzWlpGSWNhY0hNd0R6OU5uVUM4REk5dFVRRndoUEw4czdHOWVsZWw0VmpOQ0FWc3Z4OF8tbl81U3U2VnN4eGppQzF1V0Z6d2dvZk5tVWVMTnZwVTlpakZ3eElNWjN5LVc2UnhDWnk3d01sYmRob3Fna2o?oc=5",
    "datum": "2026-12-18T03:51:54+00:00",
    "thema": "Robot software"
+  },
+  {
+   "titel": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost",
+   "quelle": "Tech Times",
+   "link": "https://www.techtimes.com/articles/332750/20261218/mistral-5-flash-preview-lands-one-point-behind-deepseek-independent-test-similar-task-cost.htm",
+   "datum": "2026-12-18T02:50:00+00:00",
+   "thema": "Open models",
+   "text": "Mistral AI released Mistral 5 Flash and Mistral 5 Nano as open-weight previews. Artificial Analysis, an independent firm, scored Flash at 40 on its Intelligence Index, one point below DeepSeek V4.1 Flash 1214 at 41. Cost per task is $0.83 for Flash and $0.86 for DeepSeek. Nano scored 36 and runs on a single H100 or H200 GPU."
   },
   {
    "titel": "Kaspersky discovers malicious pickle files hiding malware on Hugging Face",
@@ -77,7 +78,7 @@
    "link": "https://www.analyticsinsight.net/news/nvidia-defends-us13b-hugging-face-deal-amid-growing-scrutiny",
    "datum": "2026-12-18T01:50:00+00:00",
    "thema": "Open models",
-   "text": "NVIDIA is seeking to reassure regulators and developers about its proposed US$13 billion acquisition of Hugging Face, a platform where developers share and use AI models. Justin Boitano, the company's vice president of enterprise AI products, claimed NVIDIA will keep the platform neutral and open, and said user trust is central to the deal."
+   "text": "NVIDIA says its proposed US$13 billion acquisition of Hugging Face will keep the platform open and neutral, a claim made as US and European regulators examine the deal. Justin Boitano, a vice president at NVIDIA, said user trust is central. Critics fear control over a repository of open AI models. The US Justice Department is reviewing the deal."
   },
   {
    "titel": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027",
@@ -138,10 +139,31 @@
    "thema": "Coding with AI"
   },
   {
-   "titel": "He lived at Elon Musk’s xAI office for 4 months to build Grok. Now he claims safety warnings got him fired",
+   "titel": "Perplexity Launches Multi-Model Coding Agent, Tops Artificial Analysis Coding Agent Index at 60.2",
+   "quelle": "AI Weekly",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRE5td3Z2U1licDVRa2pXaHNRY2N4UjVmeEU5M2l2QnhZa1U0eGEtVEhCcTRjNkZPaG1VQWtITk8yQ2ZqLVhQdGF1cGRlRlZLWEhFbDhnZ2locUxXNmMwZHZveG1DZ25UcEZUeU5QWXZTYzM5Q19MbU5Pd3FPWUFkQ3ZYc052TTlaeDY2a3drS0ZzaE12NnFXR0szRjVwbk1lU0RON0dB?oc=5",
+   "datum": "2026-12-17T21:29:13+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Perplexity turns into coding agent, Perplexity for Engineering",
+   "quelle": "TestingCatalog AI News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR18tSWRSN0M2aWFHNlI2WnpicHZWWDZRelplTGZoSDlMU3hrdldoYTZWbjNJOE9rbk1ubkpoNzBhQkxaTTNleTUwYWlCQWVHd0dITHJHdG1kd213Z19kWXIyd0lUSjIwQmJzb0RWcldwZVNnWG1FTDFnVlNxU3J4YnlhS3U5RHNCTXZweExaazZiRDFwQ1YxZA?oc=5",
+   "datum": "2026-12-17T21:19:34+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. Now he claims safety warnings got him fired",
    "quelle": "Fortune",
    "link": "https://www.msn.com/en-us/technology/tech-companies/he-lived-at-elon-musk-s-xai-office-for-4-months-to-build-grok-now-he-claims-safety-warnings-got-him-fired/ar-AA2jQ1eA",
    "datum": "2026-12-17T21:11:58+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Nvidia (NVDA) Works to Win Over Skeptics of $13B Hugging Face Deal",
+   "quelle": "GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWNGOFROYlhvcFZqbENUNTRwc0JBQVZMQ0QtaVlnNmg1bDRaRW5BSkd5Z0hmNkhoTDIwckZ3UDhOam9UQjc4Q0cwTnItMjRSdFcybjMtRDBVOUJNMlBOZ0V0bTl6ZHdiSElmZ2k2X283aDRsa2xuMlBsME5sVzdiWi1jRUpqTEExd1FvdVRYUGtFS2x3cXo5bjdKdUl3RWlwUzdzVA?oc=5",
+   "datum": "2026-12-17T20:51:22+00:00",
    "thema": "Open models"
   },
   {
@@ -189,12 +211,20 @@
    "text": "Physical AI companies raised $13.9 billion in 235 rounds in 2026 so far, according to the HumanoidMegaHub tracker. Physical Intelligence announced a $1.5 billion round at a $20.6 billion valuation. The author argues that the massive data-collection approach faces three challenges. In one test by Current Robotics, GPT-6.3 Astra completed 67.8% of tasks without any demonstration."
   },
   {
+   "titel": "From Perception to Growth: Tashan Technology's 2026 Ecosystem Partner Open Day Explores the Future of Embodied AI",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/technology/ai/articles/perception-growth-tashan-technologys-2026-040600269.html",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Robot software",
+   "text": "Tashan Technology held its 2026 Ecosystem Partner Open Day on December 8, focused on tactile sensing, embodied AI and autonomous robot learning. The company claims a 76.7% share of robotic dexterous-hand tactile sensing, citing a Frost & Sullivan white paper. It described a Robot Kindergarten, developed with Professor Richard Sutton, where robots learn through exploration and trial and error."
+  },
+  {
    "titel": "QoolQit library simplifies programming for Rydberg atom quantum processors",
    "quelle": "quantumzeitgeist",
    "link": "https://quantumzeitgeist.com/quantum-processors-qoolqit-library-simplifies-atom/",
    "datum": "2026-12-17T14:46:00+00:00",
    "thema": "Python",
-   "text": "Pasqal researchers, including Alessandro Santini, have created QoolQit, an open-source Python library for developing analog quantum algorithms on neutral-atom quantum processors. Developers write programs using dimensionless units, which the library then compiles into physical units for specific hardware. The authors say one program can run on both quantum processors and emulators. It targets developers working directly with the Hamiltonian."
+   "text": "Alessandro Santini and colleagues at Pasqal created QoolQit, an open-source Python library for developing analog quantum algorithms on neutral-atom quantum processors. Developers write programs using dimensionless units for atomic positions and drive parameters, which the library compiles into physical units for specific hardware. The same program can theoretically run on quantum processing units and emulators."
   },
   {
    "titel": "Founder x Funder Dinner: Physical AI | Robot Learning & Foundation Models",
@@ -216,7 +246,8 @@
    "quelle": "Yahoo",
    "link": "https://www.yahoo.com/news/us/articles/openai-researchers-caused-hugging-face-194310195.html",
    "datum": "2026-12-17T11:43:00+00:00",
-   "thema": "Open models"
+   "thema": "Open models",
+   "text": "Three former OpenAI staffers made sworn statements in a lawsuit by four state attorneys general. One says that after a July 4 security incident, the effort to pause risky cyber evaluations was informal and failed. OpenAI disclosed the July 4 breach but left out the failed efforts. OpenAI did not respond to a request for comment on the allegations."
   },
   {
    "titel": "Artly Raises $8.8 Million To Scale Physical AI Platform And Robotic Barista Business",
@@ -306,6 +337,13 @@
    "text": "The Citizen Lab reported that spyware firm Candiru apparently used AI-assisted vibecoding to build a zero-click WeChat exploit. The developers left a control panel exposed online, which let researchers see it. Logs showed the exploit sent to WeChat numbers in China, Finland, Israel and Yemen. The Citizen Lab notified WeChat in October, and the company mitigated the issue."
   },
   {
+   "titel": "Coontec develops prototype for virtual robot security testing",
+   "quelle": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Y1Y5UXZHSE1RcVJEbmY1ejIydjRJMHNRdWlvN1hiQ0pwYWc3Vkp5UGtQMWM4cG9lYmZ5cEVvX3d2UHplUm82c1RJX21wYW1xQkNSbm5DRWU4Y3pFano1bG5rZ1BLaC1hQnJ5TEJxQk1xa296UEtXdzlB0gGOAUFVX3lxTFA1dGFORVRpSXlaQ3EzOXEwckRMMkVpS1lBTy1JZWhCZUZ6VTJ1MnpwRF8tT29Xby1va2JDVU1Uck5KOEN2dzBSY1E4dE9WTnVrb2NMVUR1Vkt1VXdGc2MzTk1qS21RM3AtQWNyY2ZIVS1JS2RENWZOd0JKTlB4QW5jUkRUeGxEUE45dlRKcmc?oc=5",
+   "datum": "2026-12-17T02:23:00+00:00",
+   "thema": "Robot software"
+  },
+  {
    "titel": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
    "quelle": "The New York Times",
    "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
@@ -333,13 +371,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVhrZWZMZGpoYnY2WHRJZmRoSTJTbjZ0bnl2Nm9YamxQLWZXRC1sQXZTbTNCc1ZQZ3c3VVBuX3ZOY1ljTWNmTTAyS0JlVTFQSzZwMnZUdVlIaWh2ZVc1Z3B3Q1UxQk9NcXNnMHp2MGN3bTBlY1QtS1J5MFkxN1ZUaVRoSlg1Y1YydzFqNTN5RVotUU81Z2Z0LXdlMGdNX2tfdWoxb1N3?oc=5",
    "datum": "2026-12-16T23:37:35+00:00",
    "thema": "Coding with AI"
-  },
-  {
-   "titel": "Smart Robotics Revenue To Hit $54bn In 2027",
-   "quelle": "Independent Newspaper Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nX3lGR21RcE5GVVpZM1ZSVllLcjU1UWFBWndFQlRZRTZyc05OMlFMdnFMbHlUeE5pT0xmeEZRZEhTeVhtQ3B1RU5SaTNZbGI3a1dWNTFKT1FGR2tIbU5FQWE4VWROM2xZeTYtdkx2ZlFGYk81?oc=5",
-   "datum": "2026-12-16T23:23:18+00:00",
-   "thema": "Robot software"
   },
   {
    "titel": "Hugging Face memo argues open models aid cyber defense as 2026 attacks trace to proprietary systems",
@@ -429,6 +460,13 @@
    "datum": "2026-12-16T17:19:00+00:00",
    "thema": "Open models",
    "text": "A former OpenAI safety researcher says, in a sworn declaration, that leadership pushed to shorten the time outside testers had with new models, sometimes to a few days. She also adds that launch teams could approve their own safety cases. It is part of a lawsuit by four US states against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese developers. OpenAI says the dismissed employees broke information policies."
+  },
+  {
+   "titel": "Building an Open-Source Mobile Robot with an AI Agent and ROS 2",
+   "quelle": "Adafruit",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFRiQ1I4aE1rMmtjbF9Td2JiLTROTTVrMTdmbk1yMXd6NUVySmhxSXZOOTZ1OWw1YmZWNDBnZHZkX2FrMGtHV1RXX3Npd3gzYXNyUTdwb28wNzlwUk0xZ3dVNWxnR29pZWRlSzhmVGpJdjhYLUVsSFRpT3pKcGE4Z0VlS3FqWWVkTloxZm1zSXBuMjJyM09yS0FLdU50Sk5rOC13?oc=5",
+   "datum": "2026-12-16T16:37:03+00:00",
+   "thema": "Robot software"
   },
   {
    "titel": "AI Is Changing the Economics of Programming Language Choices",
@@ -628,6 +666,14 @@
    "datum": "2026-12-16T05:00:00+00:00",
    "thema": "Open models",
    "text": "Four states, Rhode Island, Kentucky, New Mexico and New Hampshire, are suing nine U.S. and Chinese AI companies, including OpenAI, Meta, Anthropic, Google and SpaceX. The attorneys general allege the firms are building powerful systems that pose serious risks to biological security and critical infrastructure such as banking. They ask a federal court to require safety measures."
+  },
+  {
+   "titel": "'Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees",
+   "quelle": "Insider",
+   "link": "https://www.businessinsider.com/elon-musk-jack-clark-anthropic-cofounder-ai-2027-2026-12",
+   "datum": "2026-12-16T03:57:00+00:00",
+   "thema": "Coding with AI",
+   "text": "Anthropic cofounder Jack Clark predicts rapid AI progress in 2027, especially in science and robotics research. In a Sky News interview he said 2027 would feel like ten times this year. Clark also said AI could improve itself as early as 2027, and he believes humans should remain in control. Elon Musk replied to a post agreeing with the forecast."
   },
   {
    "titel": "InGen Dynamics’ Joint Degree Programmes Put AI and Robotics Inside Indian Universities; First Seats Oversubscribed",
@@ -844,6 +890,13 @@
    "text": "Advantech has introduced UniCAM, a camera integration architecture built on GMSL2 technology from Analog Devices, Inc. According to the company, it lets developers combine cameras from different vendors on one platform. It targets robotics, humanoids and autonomous machines. Nomo Hsu, Robotics Software Director at Advantech, said it reduces low-level integration work."
   },
   {
+   "titel": "Hugging Face CEO says closed AI is not necessarily safer, calls for open models",
+   "quelle": "www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45TlY2cXFZLUM1UGw3OEhoYXJQenRJX2hHczZoVFRDcG5Vakg2NDI3Q2t2OVh6WEx6Zmh4NERFNDVLTWs0ZnpCbkJEc2tVa0d4?oc=5",
+   "datum": "2026-12-14T23:40:25+00:00",
+   "thema": "Open models"
+  },
+  {
    "titel": "Enhance your career with NIELIT's free programming and database courses",
    "quelle": "Newspoint",
    "link": "https://www.msn.com/en-in/news/other/enhance-your-career-with-nielits-free-programming-and-database-courses/ar-AA2jCbz6",
@@ -886,13 +939,6 @@
    "thema": "Coding with AI"
   },
   {
-   "titel": "Vibe coding with visibility: Enabling AI-powered innovation",
-   "quelle": "RSM US",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT2puWlotREJsSzVoNXB2elVNejJmb09QYTdxMHNTRDVaUHhiNjA5MW9ORmljR1pUT3VlVDI3UWFOdVVWdk5FUFR2ZHRTblNxRG5EdDh5LTNTNnZmOUphSkplMFJXQk9rMmNTbk5yQTBXTzQ2Z0lSSndCcjNXZ1lQRC1KN083ZlBnNXM1dWZxendtNU52VzZmTmJ3U2ZLbzhx?oc=5",
-   "datum": "2026-12-14T18:52:30+00:00",
-   "thema": "Coding with AI"
-  },
-  {
    "titel": "Open Source AI Defense Launches to Keep AI Open, Affordable and in Everyone's Hands",
    "quelle": "GlobeNewswire",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcmdSeWxKWUdaeWhWY0tKNENadXZUc1g2MFM2VW5UdGJibkNpNTEtTXByV2l0X1JaOURCbUlMYThseVRNRjJhWlVfYWY5SU9idHpaaW5yLVU2M2QyTkhwX3pqaUpRMlpwMXl6MzVUSFBIMExqTEhmdVBCeXJITnVCQlctQU41UlBlYmVVbVFndk5CTDNHVVhLRTMyWEhRZnJ1bHdJWktQRzJNZjlGNUk4OGswYW1JOExNbHp3Q0hWV3Z1ZVRDRjRQU2NuaWdqNmNjOWFKeGdmUjh2RTF3SjdBMXBrZVd3RkRiX2c?oc=5",
@@ -922,6 +968,13 @@
    "text": "Researchers attending the NeurIPS conference shared predictions for AI in 2027. Sayan Deb Sarkar of Stanford University expects AI to be deployed in robots, while Ian Reid says current robot behaviours are often pre-programmed. Sina Samangooei expects AI tools to advance physics. OpenAI claimed an unreleased model had proved that singularities can occur in certain fluids."
   },
   {
+   "titel": "ChatGPT couldn't win a single AI coding challenge in the spring. Now it can't stop winning",
+   "quelle": "ThinkPol",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHY2QUJQTTl0cU1oNllOUGRwUmdMWDhiZDBIaG5LQ0dZdVVsUUFmdGM5ak5FZzN3VmJmRzFYUVkxYW5nMnpzQngxOEVHM05MWHBadUdxZ3lwaGYwUVA5YkJpMVE3LUF0UEREaFZoSmprQzRaNlJoNEtaZmFSbFVzUnpZN1hCd1ZKN0lfZWtISDRFV0thbkYtUzAzSElkOEZQT0ZMbEQtSS1MMDNuNnNmeC1XazRYMTh0LXRZ?oc=5",
+   "datum": "2026-12-14T15:49:14+00:00",
+   "thema": "Coding with AI"
+  },
+  {
    "titel": "Light Chain Protocol AI: Building an Open-Source AI Virtual Machine",
    "quelle": "TechBullion",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdk5RYkhDLXRrNk1tMVpVV1M2Wl9sRExvUGtuQktnYlVVS1lPU3V3X3BRM3dEV1ZfNzE5ZGk0Q003d2xZNEdLb2VjajR1aF9PQmdBeVlFaVZQM1Nibk1taTRtR1FUd01LaldFWGxkN0t3M1lLMHVmay1ncFlOaGZ4M0VnTlVGOGQ4a3lNbVdtbDFyWEF6dnI5S1JnVGJQX3lJdlJma1ZTMmZkRFNyZGdfelBrYm4taHdzYXFacmY2Y3FIQWlfdkU4LVdSUEctc0JTWlpCNUdsZTE?oc=5",
@@ -933,13 +986,6 @@
    "quelle": "巴士的報",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTENzdU4wWlVBUFRTM0d4TVhvV0dLckxkY2steHA2bzMwM3ZxMjNCYzBBT0d3MlllRzVpc3ZCRXBKRFkwQjZDVzBETnhFVlNhMDhHSldVQUh3NWIxTTh5NE5vaDFrZk0xNi1fbGI0a284SkFHc0pPMVdHelg1WGZXRENiemdiTGZhZHJRbXRUSG1TYVdHS1FPaW9RRG8wSUdqRWhnQjZ0bTR6M185Y1A4WF9PbGJKVEdK?oc=5",
    "datum": "2026-12-14T13:26:00+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Fable 5 Distilled Into Open-Weight Qwen4 Lands on Hugging Face",
-   "quelle": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWE16SHRVWi1DeUFwQ2RrdWctWXhwOVV1TklZcks2OXl5MUNYQkRtMHVQMjE2ODFCN18yTVV4dVhRelllbVByOWZfWjhyMGlzUnItSE51QkhtczBtM2dFYmtCUFEydlBiX1BnWjhnNDZUQkJlbUJXMTFpY2hOS3lPOThzQVdCZmVNUWY3Q1FyYndLX1Q5RVUzd0lhTUpSUERUMUFFWnVCUQ?oc=5",
-   "datum": "2026-12-14T13:16:27+00:00",
    "thema": "Open models"
   },
   {
@@ -1082,13 +1128,6 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQak1mc0FyS1pJX29ORE9CY1VEMVBJMFZBMmFoUXJMTTZMUDQtZUV2Q2Mxc0hRZzVhUUFNV21FRUdacUo4UVdNcmRhbTlRS0NKcGx5WThEVXQ5VkpIbHVaYTRSTEFxZTlmQ0dBWlFfTGJsYmFQVkpmS2c4cGVFZ1RNXzh2UFE3czlmT3NwOXk2VHhkd2d3U3BtT09ObjdOdEtUbjdqdzJmZV9fdDF2Q2ZRcElBc01QNmlYMXhoTmpiZEtxQUlxWUZPNklrVnZuYkRZU3R1VzN4THlLZ1dxV2xkZVFn?oc=5",
    "datum": "2026-12-13T05:11:00+00:00",
    "thema": "Coding with AI"
-  },
-  {
-   "titel": "Can AI Build a Python Calculator? ChatGPT vs. Claude vs. Gemini vs. Mistral",
-   "quelle": "Tech to Geek",
-   "link": "https://www.tech2geek.net/can-ai-build-a-python-calculator/",
-   "datum": "2026-12-13T00:39:00+00:00",
-   "thema": "Python"
   },
   {
    "titel": "House H.R. 11301 targets Hugging Face and GitHub with foreign AI ID logs",
@@ -1250,14 +1289,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YXVsdXdJTEdUMHFVMDd3OFhaZ2lxLTBqZjZXTWZmelVMSWFnQ1JUWDB1NkdvTEtaREp0aWlPeDdMWjMxOG1KTFV6bk1zZ0Y1WW1tbTM3Q0RHTklYdDZoZzB0MjNPNGV50gFuQVVfeXFMTy1Na3docFV5WURGV3JXckRqSGZZTHZtb2pEZUl4LVRTTHFOcHY0VC1ENlZWR296ZksyYjIwQ0dyeW9rR0ptZXNtdWpHVHJ2X0VyYVVqZk55RV9CUkE4VjRjVGpHelZUZHFMRWRVZVE?oc=5",
    "datum": "2026-12-11T11:17:11+00:00",
    "thema": "Coding with AI"
-  },
-  {
-   "titel": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "quelle": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-   "datum": "2026-12-11T11:00:00+00:00",
-   "thema": "Open models",
-   "text": "OpenAI has announced GPT-6.3 Astra, which the company says handles coding, professional work and visual design better than its predecessor. OpenAI claims the model is easier to work with and can perceive sound and motion for the first time. Plus, Pro and Business subscribers are offered three times more usage at no extra cost, the company says."
   }
  ]
 }
