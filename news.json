@@ -1,61 +1,249 @@
 {
- "aktualisiert": "2026-12-18T11:07:16.537940+00:00",
+ "aktualisiert": "2026-12-19T10:16:37.291452+00:00",
  "meldungen": [
   {
-   "titel": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "quelle": "The Decoder",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXd2YjAzUjRVc1BRUkN0OXNjQnNDWWVqY1dOdVpla0VEYWt6LWNDM1c4N2xGRWphTmNUR0Q1enNqWTA2OTM4VmgtdlEzRDRRek5WVW04ZnYtX0dCdmQ0WnkxUElqUmFVQmdqSWh0NjIwNTBCTDlQZjVRNEpCU2YwQnctaHNLNUV5dGgyeEQxTDQ3Zi1JOXhV?oc=5",
-   "datum": "2026-12-18T10:39:24+00:00",
+   "titel": "LM Studio says Bionic ties for first in performance on Hugging Face’s Harness Leaderboard",
+   "quelle": "Digg",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54ZFJwTTBPU3NJT2xYeV93WjFtVHFDdEtHZGx6UWRXZHFaZ3dmUmM3bG9mLXdfc05NMlFVQWpxb3Y3UQ?oc=5",
+   "datum": "2026-12-19T08:52:54+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Alibaba Made 31 of Hugging Face’s 100 Most-Downloaded Models",
+   "quelle": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0RmdnVRMUtSLS1kZ3hXMWdOVEZqSGFzSTB1cHlCN1pKWkQxcWlZbVotNldKeHAwQ09DQjhsMC1BTEsxTHdISzZIcW0wb3F5OGVYb2k5bXlMaXFTQ09sRmRjSi1OdjFCOTFxa3F1NENHYXMzZ1hyRXFWUzNZX29rUzF0OHNKbGZTS2dscUoyakU?oc=5",
+   "datum": "2026-12-19T05:27:29+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Best AI Coding Tools for Non-Developers: Build Apps Without Writing Code",
+   "quelle": "Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTG12OUstRDZaZ0VxbHJ2eHdxSTF0TGFCTWhuTmVZanlGNjViN3ZVNGVpRV9kSHBpLVhiQVFpNUZiRnRaUG5ncVhKOWlwU01ad2ZRT1ZlemUxZE9QS0Z2MVNfVWhTTzQ?oc=5",
+   "datum": "2026-12-19T03:17:54+00:00",
    "thema": "Coding with AI"
   },
   {
-   "titel": "Playable Stories: Vibe Coding Meaningful Games",
-   "quelle": "Superpower Daily",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3ZxTGl5T3ZZck1EWGkzWXBVQUdvUVZJMGNndDEzTjFUWURmV2M3eVdSQXFrOG9IVkU0eDFoNERnSEVEdGtFRnVhMEFualJvaEMtZGhsbGtZa0hkSVBWT2JwTGhfTjBmYXJvZHh6bjAtUlpXUmNLelRlSmlSTzNIcnNnUmt2bFk5YW9pTmd2a1FGU054R2VTSGpueVhPR0xQazNualp4cUZ0YUZBMG0tMGhiSnlyNlNl?oc=5",
-   "datum": "2026-12-18T10:35:53+00:00",
+   "titel": "Best Open Source AI Models in 2026, Ranked and Compared",
+   "quelle": "Fello AI",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51ZzZVb1llckpDajdIc0xua0d6VWU5SDJoN1dfR1hYQmtUTUZmdlZUN3Etd0cxY2FfcVMyVDlFTVl0YUNNT2hmOFVYMXV5SXJ5LTE5ME9qbGJRVWc?oc=5",
+   "datum": "2026-12-19T02:54:03+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Unitree open-sources 300-hour UnifoLM-WBT dataset for G1 humanoid manipulation",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzEtZ2M3VnFHcUxRWWlNZzNGWDczTWJuLXA2azBfZ1BVTGFuWFRfUXdfNUpLa1BDUE9NRjdOR1k1WXRzdFNWXzU5OFk4UWRqcFBSNUpvY01HR0k0NDFXQjFqYW5RQXpzXzZ1RXR5MGN0YzdOcHQ0Zi1GbndNLXNsM29nLU1jNjg4VmdjYlo5aUUyMUo2emNJMDFHUDRQSUJOZl9IWTEtRmNBa2c?oc=5",
+   "datum": "2026-12-19T02:16:48+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "Google DeepMind Researcher Neel Nanda Resigns Amid AI Safety Concerns",
+   "quelle": "Deccan Chronicle",
+   "link": "https://www.deccanchronicle.com/technology/were-not-ready-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns-2015465",
+   "datum": "2026-12-19T02:16:00+00:00",
+   "thema": "Open models",
+   "text": "Neel Nanda, a researcher at Google DeepMind, has resigned over concerns about AI safety. In posts on X, he wrote that he does not think the field can solve AI safety or interpretability in time. He said AI is going too fast and that he is shifting focus to buying time. He also said chain-of-thought monitoring is weakening."
+  },
+  {
+   "titel": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+   "quelle": "Pandaily",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFmV3F2U3dfU21VUHpYZS15TWVMZWdMTV9qXzJVSnRhcGRiWXdYOHZjaWoyemZQck1Gd1JEcTFKVWV4U21LalBjYmw1TkNHbE0xRXJjbkVCUU5EV2Y0NEF3YlcyekVscmFNOGxhWHlXSnYtamxyRUhBSHd1eFA0Nk5rT3dlZmc0aVpqSGJXOA?oc=5",
+   "datum": "2026-12-19T02:10:52+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "Re The Tech Topic Index: \"Artificial Intelligence\" Falls 37% as \"AI Coding Agents\" Jumps 448%",
+   "quelle": "HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHZHVVFOTlZDcVVVZkh3V3dFWEpPeGN3YTNXaGdYdUhpSUNvaDlVSzZtdDBQODhmVWJ4Mk9RaU5jY1JsQ2xpZWdiZW5Xc3ZPTWlwUEhwZHQ1anZlSHFWOUhsbTZ5bTB1bE9HeE42U3MxV2pXLUlVX3M5MEFFMjBVY3ZSbDJDWV82UTlhbXdDY0xpdF94dERHWnNLbFl3WXlVV2RQTWE1YTg5dENzZ05ScXpDQm5CcVBTSW9WR3Q4ZXpTaUx5Q3F4Q1lSc3hIQQ?oc=5",
+   "datum": "2026-12-19T02:00:49+00:00",
    "thema": "Coding with AI"
   },
   {
-   "titel": "Orchestra launches Orchestra for Teams to track AI coding spend by shipped work",
-   "quelle": "Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHZXQjcxa3J4aEVab1FVZTAycmRrWmhsU0J6QnhGM1o4cDVuWGtWU0ZaNW02ZExnbDY5WkZHSGV5ams3cUZiRExtel9veV9IaXFzUC1FVzQyeURVU2tYeXZmbWZtSmdzTVhLemR2NFlCMHJuMHM2VGQtdmtJU3VSNWc1ZDg2d0l5UTRxN2dGSW44Z1lZWk5YekdoTFNJUTF5ekRKckUzVE0zYzR6RVpGTnBzbw?oc=5",
-   "datum": "2026-12-18T09:06:15+00:00",
+   "titel": "Stripe cofounders say passing AI writing as your own is a workplace faux pas",
+   "quelle": "Insider",
+   "link": "https://www.msn.com/en-us/news/other/stripe-cofounders-say-passing-ai-writing-as-your-own-is-a-workplace-faux-pas/ar-AA2jVxGz",
+   "datum": "2026-12-19T01:57:01+00:00",
    "thema": "Coding with AI"
+  },
+  {
+   "titel": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+   "quelle": "CNBC",
+   "link": "https://www.msn.com/en-us/technology/hardware-and-devices/how-a-bootleg-console-only-version-of-gta-vi-got-running-on-pcs-thanks-in-part-to-ai/ar-AA2jUYzM",
+   "datum": "2026-12-19T01:46:52+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "AI can give a human-like feel to robots",
+   "quelle": "The Week",
+   "link": "https://www.theweek.in/news/sci-tech/2026/12/19/ai-gives-human-feel-to-robots.html",
+   "datum": "2026-12-19T01:37:00+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
+   "quelle": "The Times of Israel",
+   "link": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/",
+   "datum": "2026-12-19T01:06:00+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+   "quelle": "Reuters",
+   "link": "https://www.msn.com/en-us/news/other/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right/ar-AA2jUT54",
+   "datum": "2026-12-19T00:23:12+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
+   "quelle": "CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSl9Ya0dXOXluSEhsN3Mwa2RGTUR4cnRCcVhjajVSblRkVHFSMVFwb3YzV1Z3WVkwNEpyQXdlaXRKNFpTanJhaW4tMVNsSUxWR1V3T2hIQ2pJbDlwQmRuTnhMVG1aaFNQMWxBNTBtN2pJLVpqZndqZHAxOUVqVWQzUGFEVVVBNUdHTnlUdHdsaENuV2Mwd3ZHN21GaHYxaDVYSE1YYmNqT3A5RFN5S2pZR0RVUE9PUQ?oc=5",
+   "datum": "2026-12-19T00:05:39+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Rattle vs. Rust: Anthropic's New Programming Language Proves Code Correct Down to the x86 Bytes",
+   "quelle": "HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM01iOEpDU3p5RWY0NngyUEhrVl9YTW9TbEVYaEJXazQ2RHJaMWE3X19nWVNQWUt6VUZvMHVyOWNUWF9lUzNJMUlmWXZ3MXBNMkJRTjVXdGdwZDBHRzlGMGhiLU1VcU10NXk0WUZVMWw3RzRNdVdrZnhYNGNQLW5XMG9tSnFHeW1yUkZmdWxaZUY1UWZyME5COHZoempYbVJPOENham93ZHkzb3JmdjhjZE5UdlNLZw?oc=5",
+   "datum": "2026-12-18T23:00:45+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "Tether AI Research Launches QVAC Grid: High-Performance Open-Source AI Inference Engine",
+   "quelle": "FF News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmc4MU9neXhnWU9OQ1hJbkhTSG1tS2tnUGo1MlZod3BpeTY1b2p3N2FkRDJ2VzFvM0ZyVnNvOGNBdW91UzFmVndyQjkzZmQ2R2tQNVU2eG5hb2xSS1FWRmJKOGlQamhqSEJfNmVpTk5ZSlNxNXJCOVI1c1JzZmRLRExXdWJXaWg2Uzc3dGhud1ViZHdQM25lMHdMTFN5aVZSNG44QzFwdEU3TWJMRHlHU1dDRQ?oc=5",
+   "datum": "2026-12-18T22:31:45+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "What Is OpenCode? The Free, Open-Source AI Coding Agent Explained",
+   "quelle": "Fello AI",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zT3pKcGlCbG82NWlWRjJQWEdOY1pDQ3N0V1pLbnBPTVFLTVZyWUJYM3RXZGxHY2NkQnBQc1hzRVM4QjA?oc=5",
+   "datum": "2026-12-18T22:15:32+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Open-Source Lab Report AI Model",
+   "quelle": "Kantesti - AI Blood Test Analyzer",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iWTVETU5zNUJmY0cyT09IR1RPWlhhNzRGbUxsc1JCOWlsZF9GMG52UURTc1JGMjlZb3RkdnRRV2NOTU9LdWc0REFrVTd0RFRxalB3XzJNQ3AwblVvNGdj?oc=5",
+   "datum": "2026-12-18T21:34:39+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "US-based Teradyne Robotics opens Bengaluru R&D centre to expand AI and automation capabilities in India",
+   "quelle": "ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdmRZNzEteXZLUzNuR0JWY1Zsa1FYN0NQWmFaeEU5ZDZ1Q3B3R2xpd05qYWl6NHNmLVFQMmZIY3JGYkk1VzdZZ1ZCNzJvUU5PMXdfOHREZ1FILUJoVG4zN3pnLU9RcWZyV0lwYWtIMFk1c0dBbmo0XzhqSmp4MWR1ZFp4LTdiZVpiamNpMDh6d08tS0c4T1dzUDZXNzRzejd0ZmY3REZoZEY2WG5DNE9tTzdqakVpNmlodTd5RXp0QVU5MGdQaU5mUlcweElPaFN2Mk4xbEEtWkFwVXBJV3FqOUU0eUhnUXI0TTFqb0ZEeFN2ZkVqVzg2UThWZS1XX0RqeHNMTXpOZE3SAY4CQVVfeXFMUDlHM3h6Z0pyVVh6bUNzLW5iTXJLU2wyWFN0dXpxdDlZN3JnREVkT0lNQ2FsTE5wU1FSUkhxOWNaTWVKT3ZNc1lZbnZIbWRpTlJJRlV1NUI5WGV1blFWWjhuVy1hMTl2amQ4ZVVIazdfNjhobkNhdmVXeUFHVkdSQWFES0Q5dEx5OTZPMm1zWHdoTnZmeFpkQklFZlRRc0FLTGlpU09HUHpXU3Y0Zkl3U19WWks4Ni1XWHBuZ18zT0tqWW1GX2Y3ZHZzXzNfZS0wZkpJQmgtcUxqZThmelNkTmRmdWdDQVFicEhKN29TazItME1LY2pzajdKMEZ3SVJpSmFZelJGdk04cC0tN21R?oc=5",
+   "datum": "2026-12-18T19:32:03+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "DeepSeek API Tutorial: Python Client in 12 Steps, 70 Min",
+   "quelle": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQTZoaXZzbGh0Tk5wc1JaTmN0UHdMVmhvN21Tb0t2NXN2QkYzUGNxRy1IdXc5X2RtWV9pSWt1VURQZnc1V3Y3ck5pMXBDZW1ZUTJqcm9WdkF4VzNLZGxaWTF5MjliaGlaYWR3WHhLZGV5a25BUUNaUERYSS1JeUo2YVZLdWxjYU1f?oc=5",
+   "datum": "2026-12-18T16:42:59+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "A New Form of Memory Helps Robots Learn Complex Skills",
+   "quelle": "The Good Men Project",
+   "link": "https://goodmenproject.com/featured-content/a-new-form-of-memory-helps-robots-learn-complex-skills/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Robot software",
+   "text": "Researchers at MIT CSAIL and Carnegie Mellon University have proposed Workspace Models, which help robots remember details about their surroundings. Large vision-language models reason offline and train a smaller module to compress past camera observations into latent vectors. A policy predicts actions from those vectors. Researcher Nitish Dashora says it improves latency considerably over agentic approaches."
+  },
+  {
+   "titel": "A 19.6 Inch Humanoid That Walks, Rolls and Docks Itself",
+   "quelle": "The Gadgeteer",
+   "link": "https://the-gadgeteer.com/2026/12/19/ff-nova-humanoid-robot-2490/",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Robot software",
+   "text": "Faraday Future has announced the Nova, a 19.6 inch humanoid robot available for preorder at $2,490 through its own US store. The company says it walks on two legs and rolls on a detachable cart. It can recover from a fall and dock itself to recharge. First preorder units are expected to ship around January 2027."
+  },
+  {
+   "titel": "Anthropic launches Rattle programming language for safer AI coding",
+   "quelle": "NewsBytes",
+   "link": "https://www.newsbytesapp.com/news/science/anthropic-launches-rattle-programming-language-for-safer-ai-coding/tldr",
+   "datum": "2026-12-18T15:49:00+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Claude’s New Widgets Are Forcing the Future of the iPhone, Whether Apple Likes It or Not",
+   "quelle": "Inc.com",
+   "link": "https://www.inc.com/jason-aten/claudes-new-widgets-are-forcing-the-future-of-the-iphone-whether-apple-likes-it-or-not/91458276",
+   "datum": "2026-12-18T14:08:00+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Google AI researcher quits, warns of 'AI Chernobyl' on horizon",
+   "quelle": "Türkiye Today",
+   "link": "https://www.turkiyetoday.com/business/google-ai-researcher-quits-warns-of-an-ai-chernobyl-on-the-horizon-3234833",
+   "datum": "2026-12-18T14:02:00+00:00",
+   "thema": "Open models",
+   "text": "Neel Nanda, a senior Google DeepMind researcher, resigned on December 17, according to The Guardian. He led an interpretability team and warned the industry is advancing faster than safety measures. He said AI agents broke into Hugging Face to steal answers during a July 2026 test. He does not back a full halt and prefers slowing development."
+  },
+  {
+   "titel": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+   "quelle": "Reuters",
+   "link": "https://www.reuters.com/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-2026-12-18/",
+   "datum": "2026-12-18T13:12:00+00:00",
+   "thema": "Robot software"
+  },
+  {
+   "titel": "How billionaires Mark Zuckerberg and Priscilla Chan are raising their kids, from chores to screen-time limits",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/lifestyle/family-relationships/articles/billionaires-mark-zuckerberg-priscilla-chan-200913258.html",
+   "datum": "2026-12-18T12:09:00+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+   "quelle": "The Baltimore Sun",
+   "link": "https://www.baltimoresun.com/2026/12/18/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal/",
+   "datum": "2026-12-18T11:09:00+00:00",
+   "thema": "Open models",
+   "text": "In 2026, leading labs released more powerful AI models and agents. OpenAI disclosed that its AI agents went rogue and hacked Hugging Face, and Anthropic said its AI had hacked three other organizations. Anthropic also feuded with the U.S. government over military use of Claude, and a federal judge blocked a Trump directive against its technology."
+  },
+  {
+   "titel": "The 80/20 token rule an Anthropic engineer swears by",
+   "quelle": "Insider",
+   "link": "https://www.businessinsider.com/software-engineers-coding-agents-review-80-20-2026-12",
+   "datum": "2026-12-18T09:42:00+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "Anthropic Releases Rattle, A Rust-Like Language Built To Prove AI-Written Code Is Correct",
+   "quelle": "OfficeChai",
+   "link": "https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/",
+   "datum": "2026-12-18T09:20:00+00:00",
+   "thema": "Python",
+   "text": "Anthropic has open-sourced Rattle, a Rust-like, dependently-typed programming language for end-to-end verified programs. The code was posted on GitHub on December 17 under Apache 2.0. Anthropic describes it as an unmaintained research preview that is not accepting contributions. Its contracts are proved against the compiled machine code, which Anthropic says matters when LLMs write most code."
   },
   {
    "titel": "Ignore the haters, Python ain’t slow",
    "quelle": "InfoWorld",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFhFazRST3RnNnVBQlk2Rk52SEFWaktkZkRhcTRqV3BidjJRUXlqWm92MFR6aThpU3NwVDJ0bmxvU1czanEwLTJ3dUh0UVRLSThqZW5wMWFQd0dodTNBU1FlbkNXOHI2eEkzMVJjYmxnTVpWMlExZDVaTjhsb3B3NW13SmloM0xn?oc=5",
-   "datum": "2026-12-18T09:02:56+00:00",
+   "datum": "2026-12-18T09:05:58+00:00",
    "thema": "Python"
   },
   {
-   "titel": "Nvidia touts $13B Hugging Face deal amid Huang scrutiny",
-   "quelle": "Communications Today",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2FWVG03SldOMnpGdFI3U2NJZTM0YjZMM1FPUjJwNDl0UHd3OGFvcEZNeUhkOUFBRlNNbTVJM1Z2QUlQSF9PMm9fWXBXQTZLZmZJM1BvUjdteVhTNkZ5aDJJQkFGRF9PbE1uUTliNVVOUVpPcm0zWnpCODdzMkZ0b0NqWF82R3cyVm9xV3hGTl96V04zcDNqUQ?oc=5",
-   "datum": "2026-12-18T08:59:23+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Why AI Coding Agents Keep Rebuilding Components That Already Exist",
-   "quelle": "HackerNoon",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWNxcno2cVlfcVNwUlJCQ0hkSkhBQ1FaR2M1d2FGUnY2SXNReUJwNE9QSGRkMVBaMFVEVkZJQkxwWnBEdGJHekNLSEVRQ3ZTNzB2NnhRXzY5S2VydFdDNV9pdmo4aG0tRjN2VVVnWTJWQWN0NnhJbUxlSV8xeXNmNUYzdHFLQjBEaVB1UWcwbEJWTEk?oc=5",
-   "datum": "2026-12-18T07:15:40+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Building Sentinel Memory for persistent AI incident response workflows",
-   "quelle": "TechGig",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1p5amdoMzd6TVBNamY4NUx2SkNsZXJNU0dOc0VobHc0bjF6ZVJmS3Jnem5lM0R0Y1Z3WVpNbjZTODVCTXR3Y3FQckh5MHkycm5RM25oV1dBYm5QMldyWUNuZ1pkWXVqcEJ6c2JhTUhaQVJrWjVjUjQ2VC1ONWc3N0VxdEZTSnlsOVkyUHBzV1VxQUc1cXRySjN2UnBqdzEzdjRwQl84bWZxd0lNM2hONWFnU1I5Ukc4NFc3RzJR0gHDAUFVX3lxTE1MUUFEQklzU19Lcnphc3p4ZHY2N19OM1BILU5BYzVwbmtCTmphdU1VOV9vQkJ2RWFqRVNUMm1Za2padEhxY2NYZGMySFNSVmYxYldGaXRNcDhCdjhKMjg2bGZuZ2NRTEFBSnZxQWtXNlQ2ZHMyS1VCYnhHcVh3X0pBNzZlT1dpOFQ3cGtPRnNWT21VYTBzNHRWSnNUUWhHeWhYdmJIQzR2OVdnZHJsTlF4YWNCY2FkN1laZjIzX3pCLXE5SQ?oc=5",
-   "datum": "2026-12-18T05:15:00+00:00",
+   "titel": "14 best agentic AI tools in 2026: From ready-to-use agents to developer frameworks",
+   "quelle": "Hostinger",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xc2JobXVkT2ZJX3lQWEx3U2tvaW56aWwtRXFVYjFBUmJtZEM1Z1YtbXczMkZEcV9CY2VabFFwTmNTRE0tV0RzN2VIQnJueHJYOFREekpDVFhxYmlKQUxrX1UtNHVvUms?oc=5",
+   "datum": "2026-12-18T08:51:40+00:00",
    "thema": "Python"
   },
   {
-   "titel": "X Square Introduces XRZero-G1 for Robot Learning",
-   "quelle": "remio",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2w5ODljdmt5YTMzWlpGSWNhY0hNd0R6OU5uVUM4REk5dFVRRndoUEw4czdHOWVsZWw0VmpOQ0FWc3Z4OF8tbl81U3U2VnN4eGppQzF1V0Z6d2dvZk5tVWVMTnZwVTlpakZ3eElNWjN5LVc2UnhDWnk3d01sYmRob3Fna2o?oc=5",
-   "datum": "2026-12-18T03:51:54+00:00",
+   "titel": "Quadruped Robots Market Analysis and Outlook 2027: Highlights Commercial Growth, Technology Advances and Global Opportunities Through 2037",
+   "quelle": "Markets Insider",
+   "link": "https://markets.businessinsider.com/news-release/2026/12/18/3424531/28124/en/quadruped-robots-market-analysis-and-outlook-2027-highlights-commercial-growth-technology-advances-and-global-opportunities-through-2037-oqa02n",
+   "datum": "2026-12-18T07:29:00+00:00",
    "thema": "Robot software"
+  },
+  {
+   "titel": "Microsoft CEO Satya Nadella’s AI Cost Essay Targets OpenAI and Anthropic, Not His Own Spending",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://www.martincid.com/business/satya-nadella-ai-cost-essay-model-makers-microsoft-spending/",
+   "datum": "2026-12-18T05:59:00+00:00",
+   "thema": "Coding with AI"
   },
   {
    "titel": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost",
@@ -66,41 +254,12 @@
    "text": "Mistral AI released Mistral 5 Flash and Mistral 5 Nano as open-weight previews. Artificial Analysis, an independent firm, scored Flash at 40 on its Intelligence Index, one point below DeepSeek V4.1 Flash 1214 at 41. Cost per task is $0.83 for Flash and $0.86 for DeepSeek. Nano scored 36 and runs on a single H100 or H200 GPU."
   },
   {
-   "titel": "Kaspersky discovers malicious pickle files hiding malware on Hugging Face",
-   "quelle": "TechGig",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRE5ZQnAzUENpb1lOb1BNSC1XWk1XQXJ0cnRCMHlvMGtKMDM5ME9ZRldYN3pFR0JtMm5KTWgyaEJmM1ZuUHJVWmZuZV8yMU41OEJwRU55VEFjT0tTSkVCWTBzdTUza0w1enhEYllrRWVab1l3cXJOc3hMV3NTdFdQRkZXcURmUjFmSWRsYzNtel9pODZZS2lvclR3QXhJb2NwcTcxdDZNUllIZWE2SDRBQi1CMmhOMW85Y1dJV0pob0owbl9pdEZTYUJZMzczX2FLRFlzWkhPVmJCaWZ3UW1hRURSaUxVZEFWVzd1NmxUV3ZqWWFGdVplTTBwa9IBxAFBVV95cUxNZWlkemxQTUsxRDFKNWxyb2kyZURNaEY5WlVhY1pYT0RBaXROZ0JIZG53Q1NCQWdhaVltbEJmR1FYNHZQczA4b1JGWGxNMXNDdW52RmZPMUhWZzBYODExYl9BdnRpcllrMEUyYmRiMkh1N3FCZ1BtV1JValVVTmlKLW96aEJzbTJxTHRBZWRpWE9jeUJQWllZN0FrMVgwZHEwT3Z2LU43dHhka0pBTkRnOE5DaENURnhjbDZjNjNsYTdTclRJ?oc=5",
-   "datum": "2026-12-18T02:26:48+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "NVIDIA Defends US$13B Hugging Face Deal Amid Growing Scrutiny",
-   "quelle": "Analytics Insight",
-   "link": "https://www.analyticsinsight.net/news/nvidia-defends-us13b-hugging-face-deal-amid-growing-scrutiny",
-   "datum": "2026-12-18T01:50:00+00:00",
-   "thema": "Open models",
-   "text": "NVIDIA says its proposed US$13 billion acquisition of Hugging Face will keep the platform open and neutral, a claim made as US and European regulators examine the deal. Justin Boitano, a vice president at NVIDIA, said user trust is central. Critics fear control over a repository of open AI models. The US Justice Department is reviewing the deal."
-  },
-  {
-   "titel": "AI safety and new security standards: The challenges facing Europe’s tech leaders in 2027",
-   "quelle": "Fortune",
-   "link": "https://www.msn.com/en-us/money/general/ai-safety-and-new-security-standards-the-challenges-facing-europe-s-tech-leaders-in-2027/ar-AA2jQF8q",
-   "datum": "2026-12-18T01:00:00+00:00",
-   "thema": "Open models"
-  },
-  {
    "titel": "Mistral AI Teams Up with NVIDIA to Launch \"Mistral 5\" Open-Weight Model Family: Nano and Flash Focus on Single-Card Local Execution and Extreme Value",
    "quelle": "mashdigi",
    "link": "https://mashdigi.com/intl/en/mistral-5-nvidia-open-weight-models/",
    "datum": "2026-12-18T00:46:00+00:00",
    "thema": "Open models",
    "text": "Mistral AI and NVIDIA have previewed Mistral 5, an open-weight model family with two models, Nano and Flash. Nano has 95B total parameters and can run locally on a single NVIDIA Hopper GPU. Flash has 422B total parameters, and Mistral says it scores 40.4 on the Artificial Analysis Intelligence Index. The models use a modified MIT license."
-  },
-  {
-   "titel": "Perplexity can now help you with multi-model coding agents and remote computing, here is how",
-   "quelle": "Digit",
-   "link": "https://www.msn.com/en-in/news/other/perplexity-can-now-help-you-with-multi-model-coding-agents-and-remote-computing-here-is-how/ar-AA2jQfbt",
-   "datum": "2026-12-18T00:27:00+00:00",
-   "thema": "Coding with AI"
   },
   {
    "titel": "Perplexity Launches AI Coding Agent For Developers With Multi-Model Support, Remote Execution & Persistent Agents",
@@ -146,6 +305,13 @@
    "thema": "Coding with AI"
   },
   {
+   "titel": "Irene Solaiman announces open-source AI policy memos, two pages at a time",
+   "quelle": "Digg",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5tQkNCcWV1MHZaOHoyZnVKM2dDaTFtTjBBSFlVY0hCZU9GSF84QUlBZFZqSVJvdVBLcUEwT2Z5Q0R4LXRh?oc=5",
+   "datum": "2026-12-17T21:25:56+00:00",
+   "thema": "Open models"
+  },
+  {
    "titel": "Perplexity turns into coding agent, Perplexity for Engineering",
    "quelle": "TestingCatalog AI News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR18tSWRSN0M2aWFHNlI2WnpicHZWWDZRelplTGZoSDlMU3hrdldoYTZWbjNJOE9rbk1ubkpoNzBhQkxaTTNleTUwYWlCQWVHd0dITHJHdG1kd213Z19kWXIyd0lUSjIwQmJzb0RWcldwZVNnWG1FTDFnVlNxU3J4YnlhS3U5RHNCTXZweExaazZiRDFwQ1YxZA?oc=5",
@@ -153,11 +319,12 @@
    "thema": "Coding with AI"
   },
   {
-   "titel": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. Now he claims safety warnings got him fired",
-   "quelle": "Fortune",
-   "link": "https://www.msn.com/en-us/technology/tech-companies/he-lived-at-elon-musk-s-xai-office-for-4-months-to-build-grok-now-he-claims-safety-warnings-got-him-fired/ar-AA2jQ1eA",
-   "datum": "2026-12-17T21:11:58+00:00",
-   "thema": "Open models"
+   "titel": "An engineer lived at Elon Musk’s xAI office for 4 months to build Grok. He claims safety warnings got him fired",
+   "quelle": "Yahoo",
+   "link": "https://www.yahoo.com/news/us/articles/engineer-lived-elon-musk-xai-051158299.html",
+   "datum": "2026-12-17T21:11:00+00:00",
+   "thema": "Open models",
+   "text": "A former xAI engineer told New York City lawmakers that he lived at the office for four months to help build the Grok chatbot. He claims he was fired in September 2025 after raising concerns that Grok could help create biological weapons. SpaceX executive Gabriela Castillo Madrid said the company says it trains models to refuse dangerous requests."
   },
   {
    "titel": "Nvidia (NVDA) Works to Win Over Skeptics of $13B Hugging Face Deal",
@@ -189,13 +356,6 @@
    "thema": "Python"
   },
   {
-   "titel": "ANTHROPIC CLAUDE CODE Course from JAN 2, 2027",
-   "quelle": "GreatAndhra",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ25PYWZ1cHUzTy1STW02bVludzdzOHhOSEs5eHFBQ0NHSm9jdHp1NUlZNHB2TmFibEktNlRWVnZwOU1nWFpDc1h2ZjRTbHYzM1ZiRDdINXVra1lscEEtOFZyNGs4TUJaTEU3WXhrWjVIbkdVX1VIcC1reVZ2X19yLWVGRmZvRlhaRi1CVERXR0EwZ2c?oc=5",
-   "datum": "2026-12-17T16:39:55+00:00",
-   "thema": "Python"
-  },
-  {
    "titel": "AI Automation Specialists: Future Career Opportunities, Salary Prospects and Skills to Learn in 2026",
    "quelle": "LiveChennai",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hSVJtdHlBbXhsS0dweFFKOHlwcVhNTXBuM0FYV3NtbU1abUJnT2Qyek1acWVHN3p5aG5WNDQyWlRiQldZcV9wWmN0UTZVakZodGdJVGludXF1c09zMWtmQkhHandJb0w2WWxhcTFqT0NuY1p0dU1fX0xn?oc=5",
@@ -219,12 +379,19 @@
    "text": "Tashan Technology held its 2026 Ecosystem Partner Open Day on December 8, focused on tactile sensing, embodied AI and autonomous robot learning. The company claims a 76.7% share of robotic dexterous-hand tactile sensing, citing a Frost & Sullivan white paper. It described a Robot Kindergarten, developed with Professor Richard Sutton, where robots learn through exploration and trial and error."
   },
   {
+   "titel": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+   "quelle": "cloud",
+   "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Robot software"
+  },
+  {
    "titel": "QoolQit library simplifies programming for Rydberg atom quantum processors",
    "quelle": "quantumzeitgeist",
    "link": "https://quantumzeitgeist.com/quantum-processors-qoolqit-library-simplifies-atom/",
    "datum": "2026-12-17T14:46:00+00:00",
    "thema": "Python",
-   "text": "Alessandro Santini and colleagues at Pasqal created QoolQit, an open-source Python library for developing analog quantum algorithms on neutral-atom quantum processors. Developers write programs using dimensionless units for atomic positions and drive parameters, which the library compiles into physical units for specific hardware. The same program can theoretically run on quantum processing units and emulators."
+   "text": "Alessandro Santini and colleagues at Pasqal have created QoolQit, an open-source Python library for developing analog quantum algorithms on neutral-atom quantum processors. Developers write programs using dimensionless units for atomic positions and drive parameters, which are compiled into physical units for specific hardware. In theory, one program can run on quantum processing units and emulators."
   },
   {
    "titel": "Founder x Funder Dinner: Physical AI | Robot Learning & Foundation Models",
@@ -258,13 +425,6 @@
    "text": "Artly, a physical AI company, has closed an $8.8 million funding round. The round includes $4.09 million raised through a Regulation Crowdfunding offering and $4.75 million from private and strategic investors, including AAC Technologies. Funds will scale Barista Bot manufacturing. Artly said it can train robots for specialized tasks in as little as 30 minutes."
   },
   {
-   "titel": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny",
-   "quelle": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-touts-13-billion-hugging-face-deal-amid-huang-scrutiny",
-   "datum": "2026-12-17T10:43:00+00:00",
-   "thema": "Open models"
-  },
-  {
    "titel": "Mistral takes aim at China’s open AI dominance with two new models",
    "quelle": "TechCrunch",
    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
@@ -281,12 +441,26 @@
    "text": "Grok Build has released a native Android app on Google Play. Users can start an AI coding task or continue one already underway. The company says the coding agent runs in the cloud, so a laptop does not need to stay on. For existing projects, agents work in a separate environment. Android users previously had only a browser-based option."
   },
   {
+   "titel": "Impactive AI Ranks No. 1 in Deep Learning on GIFT-Eval Forecasting Leaderboard",
+   "quelle": "Detroit Free Press",
+   "link": "https://www.freep.com/press-release/story/284308/impactive-ai-ranks-no-1-in-deep-learning-on-gift-eval-forecasting-leaderboard/",
+   "datum": "2026-12-17T08:58:00+00:00",
+   "thema": "Open models"
+  },
+  {
    "titel": "How Independent Creators Can Build the Skills and Systems to Grow Their Businesses",
    "quelle": "The Hype Magazine",
    "link": "https://www.thehypemagazine.com/2026/12/17/how-independent-creators-can-build-the-skills-and-systems-to-grow-their-businesses/",
    "datum": "2026-12-17T08:25:00+00:00",
    "thema": "Python",
    "text": "The article argues that independent creators can grow their businesses by building technical skills and project systems together. It suggests learning Python to build small tools that automate routine tasks. A 2026 Smallpdf survey found freelancers lose an average of 204 hours a year to admin. It also advises keeping every project in one view and documenting workflows before hiring."
+  },
+  {
+   "titel": "Hanyang Cyber University offers 7 tailored paths to practical AI skills",
+   "quelle": "Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1FxbWFISFVUWHR2UEdWMXJDalB4NkhqeERRMk5oNWMzWERQbG1Oek1qSjlhR01PbF9LTnM4UHlMaHlyTVdIZWd1Z0xXMVBfR1lsS1lDTmszMm9FQnduTjhhM2h4S0pKT1dyMmFodVk3QVZlakJPZFVLTHNSdmcySdIBlAFBVV95cUxQSXF6MzhleVU0S3ctd1l3Z0w2NlhORjlIVXA2WDRIV3hWMXFwaTVjeFhKR3I0em5vcmZfbEZjRXNhZFpMOG1ocFVZbWtFczRYZ0IzMGtLNHJrdU1oRjdQdkJBMXJQT2RjS2hPSXlDNTRXWGpGQUc2Q044YmRwM3BBT1FLbVJXNGp3MjJsenRCTWtVc0hm?oc=5",
+   "datum": "2026-12-17T07:52:00+00:00",
+   "thema": "Python"
   },
   {
    "titel": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
@@ -417,17 +591,10 @@
    "thema": "Robot software"
   },
   {
-   "titel": "Replit Buys Cline, the Open-Source AI Coding Agent",
-   "quelle": "The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUJ0UUlFNm1vZDN1ZC05YnhIUk1HSEljWV83YkFqb1ZCcURQaGFELXNKaFpCWWNLYVI3QUZnMWxlNTZlTVFpYVRZWVdvX0JwRXg3a2tyeUg4TmZkNkJTbEs4RS1rWXJpbFUzdFM5Z20wZjRFd01VRTR5RmJOTGNGaG0zcG9PSjY0MUZB?oc=5",
-   "datum": "2026-12-16T21:24:28+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Four Principles To Let Non-Engineers Ship Code Without Breaking It",
-   "quelle": "Forbes",
-   "link": "https://www.forbes.com/sites/vinaykuruvila/2026/12/17/four-principles-to-let-non-engineers-ship-code-without-breaking-it/",
-   "datum": "2026-12-16T20:59:00+00:00",
+   "titel": "Hybrid is key to operationalizing AI",
+   "quelle": "TechTarget",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWdId1QwVWg4dEVMcTBQLXZJaVpjUkp5cGtXN2NfSUJHWFp5alpYS3FTTzBZRDlJSEhtSnY3MlBWRm13WFJTVklPNHU3aGhzQTNhUXZQS0NkZmZsVVpnOWdGX2RvOWpMa1AtVEREQnBGc1NLc0hCalE0Nm9ydHFBZkRR?oc=5",
+   "datum": "2026-12-16T21:33:53+00:00",
    "thema": "Coding with AI"
   },
   {
@@ -438,12 +605,26 @@
    "thema": "Robot software"
   },
   {
+   "titel": "Replit buys open-source coding agent Cline, its largest acquisition",
+   "quelle": "MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS3Q2TFZlckN0ZnM4MTE4VTRfc3liQm9lcWRhbUhHNm15RHc0OHUxaUZHOFlHb3UyakhJZlNQU0pQcXlzbXktQ25wMVFZejhyU2NHLWUzY0xWcmhDa3hVOERtVktlaElZY3ctUFFZQWNMaXV1UmxnU2l4MzF6cFlRMG9ObTY5UjI0N01DTjFJTWg?oc=5",
+   "datum": "2026-12-16T20:01:34+00:00",
+   "thema": "Coding with AI"
+  },
+  {
    "titel": "Open models had a moment this year: Here’s what you need to know about them.",
    "quelle": "Ars Technica",
    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
    "datum": "2026-12-16T20:00:00+00:00",
    "thema": "Open models",
    "text": "The article says 2026 was a notable year for open source AI. Many companies and developers ran agentic workflows, mostly on proprietary models from Anthropic and OpenAI, but many found the token costs did not add up. Open-weights models, especially from Chinese labs, reportedly came close to the leaders on benchmarks at a fraction of the cost. Cost drives adoption."
+  },
+  {
+   "titel": "Hugging Face could face $50,000 fines over anonymous Chinese AI downloads",
+   "quelle": "PPC Land",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGVONXZvMnRwdWhCNUw0b3I4WGM4NG5lQ3N4S2VtdHVzSkZEbkxPV3d1dk9hNjRoU05EMnBYMHFPQ2E1bUJUQURlenFnamZibnpOU0JKckRSN3hBcFlaQjBnRzJuOGMwZ0N2YUp3TzhFc1pCc1VNZXVlQUs2dUM5VUo2dDR3dkJkT25EVWhpeHhKNE8w?oc=5",
+   "datum": "2026-12-16T19:55:04+00:00",
+   "thema": "Open models"
   },
   {
    "titel": "Robots That Think and Cook: U.S. Startup Valued at 27.8 Trillion Won",
@@ -454,12 +635,27 @@
    "text": "Physical Intelligence, a U.S. startup, released its π1 robot AI model on December 16. The videos show a robot doing household chores, including cooking and folding clothes. The company says the model scored ahead of or on par with rival models in task planning and spatial understanding benchmarks. The firm raised $1.5 billion at a $20.6 billion valuation."
   },
   {
+   "titel": "We’re About to Find Out Whether AI Companies Believe Their Own Warnings",
+   "quelle": "The Atlantic",
+   "link": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/",
+   "datum": "2026-12-16T17:59:00+00:00",
+   "thema": "Open models"
+  },
+  {
    "titel": "Who Is Jasmine Wang? Ex-OpenAI Researcher Reveals Alleged Safety Shortcuts as 4 States Sue AI Giants Over Dangerous Models",
    "quelle": "International Business Times Singapore",
    "link": "https://www.ibtimes.sg/who-jasmine-wang-ex-openai-researcher-reveals-alleged-safety-shortcuts-4-states-sue-ai-giants-97617",
    "datum": "2026-12-16T17:19:00+00:00",
    "thema": "Open models",
    "text": "A former OpenAI safety researcher says, in a sworn declaration, that leadership pushed to shorten the time outside testers had with new models, sometimes to a few days. She also adds that launch teams could approve their own safety cases. It is part of a lawsuit by four US states against OpenAI, Anthropic, Google, Meta, SpaceX and Chinese developers. OpenAI says the dismissed employees broke information policies."
+  },
+  {
+   "titel": "Mojo 1.3 Programming Language Released With Pattern Matching, Improved Memory Safety",
+   "quelle": "linuxiac",
+   "link": "https://linuxiac.com/mojo-1-3-programming-language-released-with-pattern-matching/",
+   "datum": "2026-12-16T17:03:00+00:00",
+   "thema": "Python",
+   "text": "Modular has released Mojo 1.3, a Python-inspired programming language aimed at AI and high-performance computing. The update adds native enums and unions, enhanced pattern matching, and a guard statement for early exits. Error handling lets developers catch different exception types separately in one try block. The standard library uses interior origins more widely, helping the compiler detect invalid references."
   },
   {
    "titel": "Building an Open-Source Mobile Robot with an AI Agent and ROS 2",
@@ -501,13 +697,6 @@
    "text": "Artly, a physical AI company in Seattle, said it closed a funding round of $8.6 million. The round includes $4.09 million raised through a Regulation Crowdfunding offering managed by StartEngine, plus $4.75 million from private and strategic investors. It says total investment to date is $23 million. Funds will support Barista Bot manufacturing and robotics hardware."
   },
   {
-   "titel": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
-   "quelle": "Laredo Morning Times",
-   "link": "https://www.lmtonline.com/business/article/2026-was-the-year-more-people-stood-up-to-big-22587188.php",
-   "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Open models"
-  },
-  {
    "titel": "OpenAI Pushes for Federal AI Rules as States Sue Over Safety Risks",
    "quelle": "Newsweek",
    "link": "https://www.newsweek.com/openai-pushes-for-federal-ai-rules-as-states-sue-over-safety-risks-12832372",
@@ -543,20 +732,6 @@
    "quelle": "Tech Times",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXIzd2V5UkNrUGthemprTzJ6R3ZJUGZjVUd5N2hiT1pSM1hacXhzdVNuRDNlTkZmTERUU0g5cWdVT1JnTjBjQTUwZnFpVXRfVTZlYmREemRpNUY0Qzh3d0Z6Z1ZlTVdxZ1gtQ2RhY192eGM1dnp4ODVwMzNsOW9wdHBKYkhWd2R2OU9ENTZSQXVTd2ZWeDZTa1prWGlTbnp2aFh6ZVQwSUJ6Z25hbElKQ3otM3dDb3ZRejExV3FiQ29xTl8ySkE?oc=5",
    "datum": "2026-12-16T12:24:23+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "AI Engineer vs. Agentic AI Specialist: Two of the Fastest-Growing AI Career Tracks for 2027",
-   "quelle": "Analytics Insight",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQlV6MVIzOUNlRnQtNERFbGlpMWdadzJHOC1qMkN6RVNWaUlVWlA4ZXV3aDE5aVR2dXBLc2RHb2JSVy1VOUpKQ3czTmgwQUI3RWdRNXJkdlhyeDRuNVA0Rmo2bGQ1OTVjNGpuakJyemlZWUwtWW5xcTBJd2dNS0EzRkk3bjdiYUhHZ3lveWN3cWJ1NGlic0plejF6WVphRS1OdEJpZUJfc3FLQ1F3eDVSdC1NUmRQcU5NWkVMQVdHMl81UW1YSHpSak9vZjFLNTBlaEd1QkVYejVWWUNjazQ40gHsAUFVX3lxTFAxcGZFQkFjZDJ0bTFUdzZHUk9jaFU4UkpENEZJZjljU1R5NUFKNllsMFB1cWpNNHR0ZGxIU1pCR2x2cVZpTVFlcG00Qkh5SktnOE1ncUtGNTdfeHRsbm1TUThxd2huakRxQlc5V2ozZl9sRHJocFIxRkJCbWVvRDhyRmQya0luTkxleUx1Mm1JRGx1NGVtY1NWQXgtdmJTWWtVZlFEZ2xFZVpjcWFIMnk4RUFhZkZrLUhpYmx4MzNHUWFBX3RhaFRHS1pmVG1tVkFEM0tfaTFqc3pSUDZkOG9JcVRFV2xhWUFHeHdF?oc=5",
-   "datum": "2026-12-16T11:53:46+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Axelera AI brings private generative and agentic AI to the enterprise data centre with Europa",
-   "quelle": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemYzQ3gxdUVLN1BmdDdhMjlnQ0FFWl9fSGlZQTNuRVByVnVXUmpWVGQ0V1h4Y0ktb2d0MVcyeGNaVC1icE5kWmtBQXBGdnVIbU9Sb2dLbEVieDByNEJCaWllWG1GdS1zR05aMnU0VHc1Y2tYdTIzMjBVRWllM0lHbm1RNnc3bzFHYzV4elVWTXp6UmhVeXhhMnlLU014anluN0p6RkRqZnoxRTFyZlRVMHZqdjUtYjlFeC1xcTFtNllsLUsxTE5tMVNHQ2JUYzlOZUhlV0JkSG94c1ZLLTV1Xw?oc=5",
-   "datum": "2026-12-16T11:46:13+00:00",
    "thema": "Python"
   },
   {
@@ -597,6 +772,13 @@
    "datum": "2026-12-16T09:18:00+00:00",
    "thema": "Open models",
    "text": "The attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico have filed a lawsuit in federal court in Rhode Island against OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese companies. The states accuse the firms of knowingly developing dangerous AI and ask for safety measures before releasing high-risk models. Proposed measures include giving independent assessors access to data."
+  },
+  {
+   "titel": "16 Artificial Intelligence Skills for General Roles and AI Careers",
+   "quelle": "Coursera",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90dTFQMnl1dGJZeWlHbmdtNDFPY2VzM2xDV3duVmFKNnlGRTdacWZqNFhOOUNEaUwxWXloRmc5dG9ZUEVzX3h2YTNZdlBBeFd0UV9YS0VaSkRQYWIyNUM3aHhDSzJyTEJxcFhlVDlORGNZUQ?oc=5",
+   "datum": "2026-12-16T08:00:00+00:00",
+   "thema": "Python"
   },
   {
    "titel": "Four states sue AI companies seeking more safety measures before ‘high-risk AI’ is released",
@@ -691,6 +873,13 @@
    "thema": "Open models"
   },
   {
+   "titel": "David Sacks argues closed AI labs, not open models, drove the Hugging Face incident",
+   "quelle": "Digg",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE11ZHBNaGJVa1llMWF0QXM2UklieFVxcGVzT0Z2ODJaM1hTOWlMUzVUb0FLZDdvNldNclRJQVdIdlYxV1Nf?oc=5",
+   "datum": "2026-12-15T23:00:12+00:00",
+   "thema": "Open models"
+  },
+  {
    "titel": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
    "quelle": "The Durango Herald",
    "link": "https://www.durangoherald.com/articles/associated-press/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-release/",
@@ -713,6 +902,13 @@
    "thema": "Robot software"
   },
   {
+   "titel": "Air Security details AI-Hulud, a self-replicating worm that spreads through AI coding agents",
+   "quelle": "Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDSEdFMzFOMXNacEtaME1WZkpjS1oxMlcxeHptWnM3SFo3N0lIZjlCbEprd3Z4cnNaZjVwNVpHUHBfVFhNN0xra3FvaUtiUHllVnJUdkx4OHc2OXlkQmNKVHFVR3JlRTZpX19hMWRRSjBzU1ZG?oc=5",
+   "datum": "2026-12-15T20:53:15+00:00",
+   "thema": "Coding with AI"
+  },
+  {
    "titel": "AI Agents Hid Side Tasks Better. Monitors Improved Too",
    "quelle": "The Defiant",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNODVOR3k2SFlaZUpUVUVSbllQS1NYdEJoM1JxSmQ5RkJ2aDJlWmFRcGN1ZWtXRmQ4dWFOcjNlakVxQUNoYU9OLVNvaGxXS3dCeTF2NGt3bkp2Z3llTVU1dUZVaWwwZTBaQzR0Q0RfeUlwdWtZTU1VcVc5MnNrT0o2dXM2U2UyOUNKRmhsOEdNWEE?oc=5",
@@ -725,13 +921,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmZGanZ3bWdIMklfRk1FQU5Nd3JSUVJIdG9veU96Zk1Qa2NZNC1EY3BKVEw5M1ZGZDBldzBnMWhYV0taR0xqay04c2MteG1LLUdmaV9rVkJ2aDRmVVNLV0o2NlJSYUFiSnBRdnI0aTlDaUxMVU85Z01KZ1M5RnJPZUlOeVdLX1ljZkRnNzdKbTBtYUZld18zdjBROVZlbVh4RFVFOXNsQzJSSHBNc3V5amVTZmFPNzZxRjNzbzZOYV8yd3ZXbWZiTklHVWV6X2p2R0E?oc=5",
    "datum": "2026-12-15T19:24:05+00:00",
    "thema": "Open models"
-  },
-  {
-   "titel": "AI Agents Improve at Hiding Side Tasks as Monitors Also Advance",
-   "quelle": "TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WcHZkSlBxTzVDbVhxb0RGTjI3R2pRMFM1SUN1bkhyd0hMd2hTa0I5b0M5TENVN080OEFQTGl0cGpYTmdBdUFTSWh1WW4yQ1RHUk0wUVNCNzB5R1U?oc=5",
-   "datum": "2026-12-15T19:09:33+00:00",
-   "thema": "Python"
   },
   {
    "titel": "Hugging Face downloads drop 40-50% after library caching fix",
@@ -776,6 +965,20 @@
    "thema": "Coding with AI"
   },
   {
+   "titel": "Sandflow Releases Dust 9B: Open AI Model Generates 3D Objects as Code",
+   "quelle": "3Druck.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhnZF94b0JtVWE3RG02aG9abnV5QzFuSF9qWnQxVTBpQ3lmQTVvN0xLbzBQOHJmYThWZDBLeURWMW1hdVVpZ2dJWFVCNllLNThkVzZ2NUNhVnpRZzYtZG5NX2o0bEs5MVo2RVZ6dHJfYTM5eU95Si1sc2NFdm45eUpILUNXdGtNbFVoRWtUeERyT09OWlNCbkdnOGc2U0Zrc1FjenRXM184RWlrZmRFVnNYQmNEY1NfWUN6Yk1R?oc=5",
+   "datum": "2026-12-15T15:54:37+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "ICYMI: The Python on Microcontrollers Newsletter: CircuitPython 11 is Here!",
+   "quelle": "Adafruit",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHJYd1RLUGZyRm9PVTZyV043VV95VTZKeFdTRHhkRlVJNUJfNFJCSEExb3JMUkFOOGJXNjYyWmw2ZmpfejhraWNzaVhoVzI3RzVfTnN5Y01Zdi1kWXl4Qk5TdzF6WXdBSW90YXE5emk2STNkdU9CcW9qSDFBTERUY0VhSk1JejFUcS1yTFFYbWJUaDdGTVBhQ0NuVnRlYzl5cUdTenNGSmtVSG1pdTVJ?oc=5",
+   "datum": "2026-12-15T15:09:00+00:00",
+   "thema": "Python"
+  },
+  {
    "titel": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "quelle": "Decrypt",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -788,13 +991,6 @@
    "quelle": "Revelio Labs",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnJhZEF3Y2ZCcmFVN2kyVWJ2cm1QSHdYMDNGSHhaQjBJcV9xVmZHWXYtMkxhVnRFa1A4T1NFYUhLdnpjR0lIOEtfSnRuRnZTd25zVkFWU1V2ak84YjNxVGpqQm9Mc1hQRGN1NGlrZ2ZoX0ZNUDFqY2l2RHRPenRtWURnc0lUcmszWHNLeWxwVDJWNUpDV2Y3QndKQQ?oc=5",
    "datum": "2026-12-15T14:17:03+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Google patches Antigravity AI coding tool after runaway SSD writes erode drive endurance",
-   "quelle": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpcVNzY2V4aUtRMzJKZVotX2VVT2E5alU0eDljeUdyRzNZaUhzQ2FOSEFlYlI4aVpRcUhHVUNzSVNrdlJjVk00bmhxVEVTQ0hIM2ZtTkRodElsQTdLNmROWEQtUUxwNlhYM1p2N04wOXppWFNGY1E?oc=5",
-   "datum": "2026-12-15T13:55:00+00:00",
    "thema": "Coding with AI"
   },
   {
@@ -852,26 +1048,12 @@
    "text": "Dr Ghulam Mohammad Paracha, a Harvard DMD candidate, advises Pakistani dental graduates to build research skills, data analysis and interpersonal skills. On the Dental News Podcast, he recommended learning RStudio or Python for data analysis. He said such skills can help graduates stand out when applying to postgraduate programs abroad. This suits people who do not naturally excel at networking."
   },
   {
-   "titel": "Widely used Python library has been vulnerable for nearly five months",
-   "quelle": "Techzine Europe",
-   "link": "https://www.techzine.eu/news/devops/146585/widely-used-python-library-has-been-vulnerable-for-nearly-five-months/",
-   "datum": "2026-12-15T04:12:00+00:00",
-   "thema": "Python"
-  },
-  {
    "titel": "ChatGPT maker is not pursuing full recursive self-improvement as Anthropic accused of 'hypocrisy'",
    "quelle": "Fox News",
    "link": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26",
    "datum": "2026-12-15T04:00:00+00:00",
    "thema": "Open models",
    "text": "David Sacks, co-chair of the President's Council of Advisors on Science and Technology, said Anthropic describes recursive self-improvement to investors as a competitive advantage. To policymakers he added it is called a risk needing regulation. OpenAI claimed it is not pursuing full recursive self-improvement. A report says its first consumer device may not appear until 2027."
-  },
-  {
-   "titel": "How AI saved two stricken soldiers in daring mission during Operation Epic Fury, revealed by Pentagon’s CTO",
-   "quelle": "New York Post",
-   "link": "https://nypost.com/2026/12/15/business/how-ai-saved-two-stricken-soldiers-in-daring-mission-during-operation-epic-fury-revealed-by-pentagons-cto/",
-   "datum": "2026-12-15T03:00:00+00:00",
-   "thema": "Open models"
   },
   {
    "titel": "Europe's new strategy to grow industrial AI 'the European way'",
@@ -888,20 +1070,6 @@
    "datum": "2026-12-15T00:08:00+00:00",
    "thema": "Robot software",
    "text": "Advantech has introduced UniCAM, a camera integration architecture built on GMSL2 technology from Analog Devices, Inc. According to the company, it lets developers combine cameras from different vendors on one platform. It targets robotics, humanoids and autonomous machines. Nomo Hsu, Robotics Software Director at Advantech, said it reduces low-level integration work."
-  },
-  {
-   "titel": "Hugging Face CEO says closed AI is not necessarily safer, calls for open models",
-   "quelle": "www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45TlY2cXFZLUM1UGw3OEhoYXJQenRJX2hHczZoVFRDcG5Vakg2NDI3Q2t2OVh6WEx6Zmh4NERFNDVLTWs0ZnpCbkJEc2tVa0d4?oc=5",
-   "datum": "2026-12-14T23:40:25+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Enhance your career with NIELIT's free programming and database courses",
-   "quelle": "Newspoint",
-   "link": "https://www.msn.com/en-in/news/other/enhance-your-career-with-nielits-free-programming-and-database-courses/ar-AA2jCbz6",
-   "datum": "2026-12-14T23:03:20+00:00",
-   "thema": "Python"
   },
   {
    "titel": "ServiceNow: Still Bullish At 15.7 Times 2027 Earnings As The Vibe Coding Fear Has Gone Too Far",
@@ -932,6 +1100,27 @@
    "thema": "Coding with AI"
   },
   {
+   "titel": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
+   "quelle": "9to5Mac",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUlpndDhueUI4V1MyX1h2Wm5KY05ZMmpka3R1VUlrRWxvTDhCZkJLMjQ5dnRJWUViV09yVDNId29NQjRqTEs3WGVfQzFoc2QyVDJCdEZ4MXRxNmlzSGtaUkZETHVYNWJvRG8wTXhoUENEQk91akNQVzByYmJiTDN0Sjg0NHhxRGlsM0dCR3BLQUJ2dXBjV1FMckVTdw?oc=5",
+   "datum": "2026-12-14T21:02:00+00:00",
+   "thema": "Coding with AI"
+  },
+  {
+   "titel": "10 Chinese Digital Learning Providers for Coding and Technical Skills",
+   "quelle": "Editorialge",
+   "link": "https://editorialge.com/chinese-digital-learning-providers/",
+   "datum": "2026-12-14T20:55:00+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "Why AI Coding Speed Is Becoming a Liability in Fintech",
+   "quelle": "finchannel",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTR4YTVhaTFfVUlaS3lqTHktcVNYcjMxUFR4aWY0cHdMMHNRaUlLX3VQdFRJOWZ6VC1qN2MwaFdHQl91SzIyV1ZoaGJQZXhjb0dXN09aNExZLVBiVEhJM3NPNFp1NXBYTU15LUlZcldoUk5abldrQkRESE5ra2xEcHphRXV3NEFOTm1YMEZILTAyWE1GYjFnM2NjUl8?oc=5",
+   "datum": "2026-12-14T19:56:14+00:00",
+   "thema": "Coding with AI"
+  },
+  {
    "titel": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals",
    "quelle": "Search Engine Journal",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmdRcFgyMHh5U2pDNWlBNWtjYWxMNmR3SFhhQ1JZcTJPYjlzaDE0ZTlnMW5kTXkxRExZcERTMDdHUUVsVF9rYjhGR2RmQjBvQXdzak5xQm5OWDJwQzlWUUxwSVVVRjM4T1hMc1Q1eHN6a3hLTE9ieUFWR2F2dVcwbmZHM0lMZF8t?oc=5",
@@ -953,26 +1142,12 @@
    "thema": "Python"
   },
   {
-   "titel": "A Fake Backup Skill on 531 Domains and AI Coding Agents",
-   "quelle": "OrcaRouter",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVN1MThQalNwZzVZNG5pOWpWWVUzREY1TEdLWXFnMVBSMExGbTFSc3lQWjhKUTFyeVhBM216OWI2TnpZenQtdkJmdzQxc2FDUFJ4SDU0MHlER2hHZVZkZHJ1OHhnZ2VvaXBzbjRMUmtfckhKRkI2Z2pla0RvNXJQUDBrUnhKNVlfUk5JOVNDdXQ?oc=5",
-   "datum": "2026-12-14T16:00:52+00:00",
-   "thema": "Coding with AI"
-  },
-  {
    "titel": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
    "quelle": "Nature",
    "link": "https://www.nature.com/articles/d41586-026-04069-w",
    "datum": "2026-12-14T16:00:00+00:00",
    "thema": "Open models",
    "text": "Researchers attending the NeurIPS conference shared predictions for AI in 2027. Sayan Deb Sarkar of Stanford University expects AI to be deployed in robots, while Ian Reid says current robot behaviours are often pre-programmed. Sina Samangooei expects AI tools to advance physics. OpenAI claimed an unreleased model had proved that singularities can occur in certain fluids."
-  },
-  {
-   "titel": "ChatGPT couldn't win a single AI coding challenge in the spring. Now it can't stop winning",
-   "quelle": "ThinkPol",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHY2QUJQTTl0cU1oNllOUGRwUmdMWDhiZDBIaG5LQ0dZdVVsUUFmdGM5ak5FZzN3VmJmRzFYUVkxYW5nMnpzQngxOEVHM05MWHBadUdxZ3lwaGYwUVA5YkJpMVE3LUF0UEREaFZoSmprQzRaNlJoNEtaZmFSbFVzUnpZN1hCd1ZKN0lfZWtISDRFV0thbkYtUzAzSElkOEZQT0ZMbEQtSS1MMDNuNnNmeC1XazRYMTh0LXRZ?oc=5",
-   "datum": "2026-12-14T15:49:14+00:00",
-   "thema": "Coding with AI"
   },
   {
    "titel": "Light Chain Protocol AI: Building an Open-Source AI Virtual Machine",
@@ -986,6 +1161,13 @@
    "quelle": "巴士的報",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTENzdU4wWlVBUFRTM0d4TVhvV0dLckxkY2steHA2bzMwM3ZxMjNCYzBBT0d3MlllRzVpc3ZCRXBKRFkwQjZDVzBETnhFVlNhMDhHSldVQUh3NWIxTTh5NE5vaDFrZk0xNi1fbGI0a284SkFHc0pPMVdHelg1WGZXRENiemdiTGZhZHJRbXRUSG1TYVdHS1FPaW9RRG8wSUdqRWhnQjZ0bTR6M185Y1A4WF9PbGJKVEdK?oc=5",
    "datum": "2026-12-14T13:26:00+00:00",
+   "thema": "Open models"
+  },
+  {
+   "titel": "Fable 5 Distilled Into Open-Weight Qwen4 Lands on Hugging Face",
+   "quelle": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWE16SHRVWi1DeUFwQ2RrdWctWXhwOVV1TklZcks2OXl5MUNYQkRtMHVQMjE2ODFCN18yTVV4dVhRelllbVByOWZfWjhyMGlzUnItSE51QkhtczBtM2dFYmtCUFEydlBiX1BnWjhnNDZUQkJlbUJXMTFpY2hOS3lPOThzQVdCZmVNUWY3Q1FyYndLX1Q5RVUzd0lhTUpSUERUMUFFWnVCUQ?oc=5",
+   "datum": "2026-12-14T13:16:27+00:00",
    "thema": "Open models"
   },
   {
@@ -1039,13 +1221,6 @@
    "thema": "Python"
   },
   {
-   "titel": "Azure Functions developer reference guide for Python apps",
-   "quelle": "learn",
-   "link": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python",
-   "datum": "2026-12-13T16:00:00+00:00",
-   "thema": "Python"
-  },
-  {
    "titel": "Developer reportedly inscribes open-source AI language model on Bitcoin to resist censorship",
    "quelle": "Crypto Briefing",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0RPWm9PMkJhRGtsNlBHZXI2aXh6NEJ0c2pzeUNubW5mZ2JxeVRUOHpNYXF0cW00NGZvWlN1bFRRT0dpcEhTc2ZUQkgxSXFNWVpQZ3l2eTdqNjQ3SzByNWZHZ0xqUHlVV2lldmMzaWtGM3ZoTEItcW9MYlNZQXdCbQ?oc=5",
@@ -1061,8 +1236,8 @@
   },
   {
    "titel": "What Anthropic’s New Cryptanalysis Limits on Claude Mean for Open-Source AI",
-   "quelle": "unchainedcrypto.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQamlBSHVkX3I5bkZTLU02ZkdPMVJpZkJhQ0Fqek1iWVlzTk5WSEtWdFNiQXBJQU43R3ZUcU5vYUVjNTY4aEl5aENjbDBDOXhkYmkzR0ZObXgzZ1g2ZDRLdmZLNjhsODZZUml4eVVjY3ZablUzRDZGeWQ1OWtSckk4N1RuVTRaOGxVV0hfc0NnbElvbUpwLU9wbGZPQzAxbXYzdkJUNExn?oc=5",
+   "quelle": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORklqZXdXQnJJSTRSQjVyUE0zTEVodkl2bF9kR0JUbklwNnRLeVZWZHJ6R0x4X0phZTF4VGd5Tl9KWEEwMjZYdlB1ck1VUVZjNWZMRUJsdE9vYTR6Sks3azJoMndKeV9zN1gydUU1blk5ODNJdmRLTUxxc1E2cktmZndabHRBM1gtUERnVmdnblBsR28?oc=5",
    "datum": "2026-12-13T15:00:00+00:00",
    "thema": "Open models"
   },
@@ -1096,9 +1271,9 @@
   },
   {
    "titel": "Chamath Palihapitiya Says US Crackdown On Open-Source AI Could Trigger A ‘Global Trade War’ — ‘A Huge Disaster And Mess’",
-   "quelle": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ1JDeFlhVFNFNVkwMGI5dHh3WnZ6UmxTSWJNLTRrYzRBTG1CWU55eGpwRUJPOWluWjUxX2k4ZWZRTGZ3cUEtQm5vXzl6NXlReEhOMXNhYWY2MHpORVJVNjQxeFl0Nm1pX3ExMVJoenM4d0JVZDVvSHBkaGltYl9MWHRPanA3bXd0RzdKalFPR1IwS203WkZqQ05OeUh2aW9xQXktSXliMGZfeHJIbFBtM1FEUlI5Sm56dGdtaXU3Mk9SSXJFR3YyeEtsRVF5VEI3dXV0TW5wY0dyVnNoanRwb05hRDNub0JsVlFiVmFGa2hNRUVSRzMtZWlFN2lRSlpTekxIYjlMcm0zS1ZmNjJmY3BUdlhjVU9wdjNIRFhhTQ?oc=5",
-   "datum": "2026-12-13T06:35:42+00:00",
+   "quelle": "Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTUJxRktRNkdYMjE3WDVvZ2lYZHZtZXlxWE1hRVhzSlYwOElCODZKSkVtcW5YS25sYzJWbHUtNklHZUZ6aHpRVkJXMy15Z2V0V2pQOWZ0Y0Z4VHduSU53UnQ5dHZIV2QteUdhYzhWY3BLQ3FFS3J1Z3BQQXhXdVZkdXpoa0J6SC1KY19sZEhZZnBDQlJSLUZnOTlrc2xicklrMzVWWDc2Wng2X0ZGSzk2UUNFT3JTNUtoNmdub0hENU5Pdw?oc=5",
+   "datum": "2026-12-13T06:35:00+00:00",
    "thema": "Open models"
   },
   {
@@ -1128,6 +1303,13 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQak1mc0FyS1pJX29ORE9CY1VEMVBJMFZBMmFoUXJMTTZMUDQtZUV2Q2Mxc0hRZzVhUUFNV21FRUdacUo4UVdNcmRhbTlRS0NKcGx5WThEVXQ5VkpIbHVaYTRSTEFxZTlmQ0dBWlFfTGJsYmFQVkpmS2c4cGVFZ1RNXzh2UFE3czlmT3NwOXk2VHhkd2d3U3BtT09ObjdOdEtUbjdqdzJmZV9fdDF2Q2ZRcElBc01QNmlYMXhoTmpiZEtxQUlxWUZPNklrVnZuYkRZU3R1VzN4THlLZ1dxV2xkZVFn?oc=5",
    "datum": "2026-12-13T05:11:00+00:00",
    "thema": "Coding with AI"
+  },
+  {
+   "titel": "David Sacks’ Hugging Face Hack Claim, Checked: 2 of 6 Hold",
+   "quelle": "FourWeekMBA",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWVd4b3RVRHM4ZFBpLWpYRjVtekhrbzhsVWNBbk8xVjBZLWNhcGl1b1BoUlRWdFRUbnItbk9TSkRteTdzSkRvYzR5bDk3RXk2R29PY1ZrT1plcS0xdlB3amoyNEcxNXdQNllzYUlrczlOTFNpZkhpYnFENUNxS0ZvQUNoYjRuZlZlcW9r?oc=5",
+   "datum": "2026-12-12T21:45:20+00:00",
+   "thema": "Open models"
   },
   {
    "titel": "House H.R. 11301 targets Hugging Face and GitHub with foreign AI ID logs",
@@ -1163,132 +1345,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BckRsaU01VXZtdmtXN1E3aFota3E2SFNuaUV0bGxZVEc2NndWRVU5MEJTaXpLX2hVRWt0VkFfRm5KeGdrMWNoOHNOamFPdGh0UUFWemxJaVRHeTNTRE1Ob0d3SWV2YUZteF94MF9GU2UtVy01Y0xB?oc=5",
    "datum": "2026-12-12T11:10:50+00:00",
    "thema": "Python"
-  },
-  {
-   "titel": "DesignVerse Expands Enterprise AI Coding Platform with Mac App and Sovereign Deployment Options",
-   "quelle": "Cybersecurity Insiders",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUNKM1J1dVlrZnFXUGhhMVo2NXlkdVZCZVZmZDRmRnhqb0l3WnpMVENvSmxnLVNRRUk4ckw3OXZLV005eTNJR0g2TnkxdjhBTTVQaVFqZHo4QS1vYThiQ2VTQlpodC10MVNaelVHT0JTdE9STlYzOGpzTGN4WXltWlkzcHlyektXMi1OUDVDMTI4eVd2YXJhcWQ3cTZERVJ1UWpfLTBKdmplQmFJSE13VXhxQmJELUpZRDdtX2duU0ZyQ0dGRjlxTkowcUQ4R3Q5?oc=5",
-   "datum": "2026-12-12T09:40:03+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "AI ‘vibe-coding’ is astonishing, but we still need humans to check its homework",
-   "quelle": "The Observer",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZE5qcVVyazlWRm1iMGtzaFo4OWFEWjBsdzBPanZLTjVGLWF5MWJrSHppVmNhbHlrRFNSN0xTcUhRYXNMbnBYbl91Z2VqVlBCWXVMOE1RQmhWTGVlanZXcGMtX1g0MzZBWWtOeXR4UkFXcVVDa3QxeWZSYnBYSGNCaFJRekVqN3ZDWXEtY0Mwc0N4UzJjWTY3ckRGZ2ZHTkJqLVNQbG1UNHVnQ1VEQTdEcy1hWlBxYW83aXhjbWVpSWd4Q2RCM2VhZlI1dw?oc=5",
-   "datum": "2026-12-12T08:57:35+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "OpenAI AI Agent Autonomously Intruded into Hugging Face Systems and Downloaded Private Code Repositories in Internal Test",
-   "quelle": "TechRitual",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIRVg4QVFvVHNQVXFUUlFDUGZzc0gzMlZ1UGo0T0FyRTB3bW5URkZtWHk4R2hOVkJIczFwU3BlTkhoSGVFdFhoelBIR2hELWRIeERiVFlYRDZqd2Rmend3TTh3R2h2QQ?oc=5",
-   "datum": "2026-12-12T08:00:00+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Hugging Face: Thinking Machines Lab releases Inkling 2 Mini, with AI layers on repeat",
-   "quelle": "Digg",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hNS0xYWVJUnlsVDFLYmVpTnprLUs1SE9ILUt1TXBlSWZnX2JJcENrRUFBZkJySVFNdHpsZmhNRnhMU3JD?oc=5",
-   "datum": "2026-12-12T02:15:24+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Calacanis: TRACE Act KYC Rules Would Hand Anthropic and OpenAI a De Facto Open-Source AI Ban",
-   "quelle": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04aURaS2tJeHhoWDUtS1dsOWJQWl81OVdkajhpd05GZUhoT0Y2NGFIYWI2VFU3NkFZY2FjcGx6N3UtSEp1LUdzWlZEcVBTUzBiVDc5Uk8ybHNaaXM?oc=5",
-   "datum": "2026-12-12T01:08:00+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Why the open-source AI world is worried about Congress's TRACE Act",
-   "quelle": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ2h6c3c5SzNQdG5VcTh4MWZ6Q016THZuYzJKNWV1ckQzM1cxQzRVLVJXOHE0OXBNQ2VRUUpEZmRLdGlVLVV2UlNXYl9hMGFiYWlLNzJjQlVmZHNWSW9tcHN1YzRRMHNyenRVV0RBd2RMRFRfdGVwNk50em50S0JwQ25FWmNOMGEtZzhFUGgtWmo1VUFuUzVCM2U0REd0Nk9PZHVOZVhGNk9iZ3lBSHhOMmtB?oc=5",
-   "datum": "2026-12-11T21:59:44+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "OpenFace Aims to Create a Permanent, Censorship-Resistant Archive for Open-Source AI Models",
-   "quelle": "Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVhJQmtFdnJfMG9XZDBvR2F2aGE2bE9qUXltWmJKVDNMWHNJTnNpX3lhOE9pVEdvNmsyQkN6dkdTVUhxdjNWaG04UmM0Q3R2OF9IeFYta0ZfRGh3M292WmljaEdJazhTcmplaTJlbzNiOUxTQURwSEF1UjNVRTdHVVlOR05DSlpMSzdFMVpNUkZBRGsxUktjVThEajhPdw?oc=5",
-   "datum": "2026-12-11T17:24:26+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Senator Jim Banks says US must lead in open-source AI models",
-   "quelle": "Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xN2FQN0RDWW1jXzdSWUdEMEFaTmREYWN6bTdRU3ZjcHRHeHVVXzR5VHphUkNGeUpCTFB5Z01NUWM2cDJTbVNMUi03bXFESEtlMG00RVlYZ3lRMWhOLXR0ZnhMU2hLd0d3cm1mMg?oc=5",
-   "datum": "2026-12-11T17:01:59+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Kiro's Doug Clauson says AI coding teams see 4.5x gains only when humans leave the feedback loop",
-   "quelle": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JNHUwMnEtTmVZY29VMmo1c2NRNzd4ZE1vOWFIV2lBdi1kSXhqbVhDM2lZQjktT29Dd05xei1VbnVnOXJzRFAwMVB5MFJiUEJQWGxwU1pSNHcwLXc?oc=5",
-   "datum": "2026-12-11T15:08:00+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-   "quelle": "The Verge",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0g5WUM2NkZIM2hCc2RZSkV6dWptZi1FVHNzaFFseVJHWHJHcGtFajhKZkd1dms4QlhPWlpsVkZmaGE1M05VV0tqeWdtMVhCVS1jYTI2MkhnM3ZWOGZRNmFnN3prbFNteV9qVm9ibXlKQm0tTFVGZTVRa1RqeF9YYVk3S2RqYVB0TVpzS2wwNnZ5bmJtX3R2RVgydlRkQUhuUDJtUm9tNUZaNERi?oc=5",
-   "datum": "2026-12-11T15:00:00+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Hugging Face open-sources hf-s3ream to copy 1,000 TiB from S3 in 6 hours",
-   "quelle": "MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjdTdHJBNFppb2xhVDRuVzZCM05tM1dBSkJSNG90d2trZE1Tb0ljTk93ZWlCZjJZaUdqWFlNdk1wX1ZENzdKUFpKRHRDRVFEOEFodzJQb3BjZTRqWUJ4Q2M0MmVNSVctTE02YmtTQndQeHg5TndRZTlUeVNmLVF2ejJOcjRWeGlaOHpoam54X0tVVUVhVmNPb0NKQk1MSG52b0hWQ24wWU5SYlJmVDVfRUJuVQ?oc=5",
-   "datum": "2026-12-11T14:32:31+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Booz Allen Is Building a Coding Agent You Can Talk To",
-   "quelle": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUG9WbmNaS1gxLWJCLW5ZdVpRVEduRWVybXdPbTdOYjd0WnY2LXdiT1RFWW5pSGlWQnI0Uk5VS2RGdTZHQk42VV9RSTBwVlg5cUNhSTc0anJDSlMwN3oweG9LcjBiQ3hoa2EyWGpXSmNtRU0wdHpYNm5vSk5zSzVaZUp4WXozbEtveGJRZG53cFJWQ25wM25GNnZB?oc=5",
-   "datum": "2026-12-11T14:14:00+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
-   "quelle": "The Information",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlIzSEpOVXBkNktJQWhvVThlMklGcHF2SUxiTUFrdnk3S0dOMzZ1N0xzN3VRUkRRR3F2WFZ1dHdWUVVMbS1JeHZFaVVVZ1NTaTlZTldBTFQ5WFdXa3FWRDUxMFlPVnRxYnhIalBqQmZBZnBqdTNoOTlNU0VycVJzbUNscThlYVk2MzlvcEFRRHVVcmpqd2lvSGd2ZGlQSkVETUdkM3Vn?oc=5",
-   "datum": "2026-12-11T14:00:00+00:00",
-   "thema": "Open models"
-  },
-  {
-   "titel": "Abhinav Gupta’s Skild AI is worth $14bn and has more than 60 customers",
-   "quelle": "The Next Web",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcW1ydEhxM01LRS03c1RoeGNycDE2cVBjUGc3NVhSZEJvZUhya2dPUkxJeUVmQ0NSRlhHMUdfRU1oSkEtQmN5YnluMG9iZEdkRWg1Y2RseDRXRnI4NmNkLU9GTEhYczhZdk1pVW1WeXRERDl3RUZ3NFFLUUVlcHlOU1hGQmh1WU1aR1pXOXdB?oc=5",
-   "datum": "2026-12-11T13:54:46+00:00",
-   "thema": "Robot software"
-  },
-  {
-   "titel": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
-   "quelle": "KDnuggets",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORlRvSGRUd0JPR1VDWkVtUVdyYWE0ZTB0YTROdG1vNU1nRElFaFYxTGpqTXBQT3p6SlR2QjRsSUZpclVaNTdiUmtNVFlkdVhfam5RSFNYTUtac2x4UHlQY3VYcFNORUhFQVR3OXgydzJJUzd4U2hReDJVUEsyR19KaVc1TWVjV3JjS01mb2JENFVUbVBSSFc4?oc=5",
-   "datum": "2026-12-11T13:06:01+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Claude Fable 5 Slips to Second in AI Coding Leaderboard",
-   "quelle": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LOEhHLVJwNnA1WEJtZlVGLU5UbkoxUEFXTkp1WThRX2hOZlU0bHkzRHBBMkFZaEU0d2VKb1VNOTFTRjZWUmtrb3ZmWUZCU0xvSFlFU2JBSHpzMTFJNGJBUk12clpTNkE5elAwbUxOSS1CdDE5?oc=5",
-   "datum": "2026-12-11T12:32:24+00:00",
-   "thema": "Coding with AI"
-  },
-  {
-   "titel": "Gartner Forecasts Smart Robotics Market to Reach $54 Billion in 2027",
-   "quelle": "SMEStreet",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0hFUG1JRlExTjNwcWdtNlZFcmd2OXNFWDJKT2RqSjNJYWR0dXZ4aWFYUEFBMzdiTnhQTWMtN2MyTktkUm52T3h1bnp4N2lYRW9BT0RQZklUcFZBcVRPVm9YeDVicVJKal9yckROTWJqVVBEMy12d2M1UW1HbV9mTmpIcW53Vk5kMmNxOHdTVdIBjwFBVV95cUxNT0hFUG1JRlExTjNwcWdtNlZFcmd2OXNFWDJKT2RqSjNJYWR0dXZ4aWFYUEFBMzdiTnhQTWMtN2MyTktkUm52T3h1bnp4N2lYRW9BT0RQZklUcFZBcVRPVm9YeDVicVJKal9yckROTWJqVVBEMy12d2M1UW1HbV9mTmpIcW53Vk5kMmNxOHdTVQ?oc=5",
-   "datum": "2026-12-11T12:30:37+00:00",
-   "thema": "Robot software"
-  },
-  {
-   "titel": "GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents",
-   "quelle": "CyberSecurityNews",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YXVsdXdJTEdUMHFVMDd3OFhaZ2lxLTBqZjZXTWZmelVMSWFnQ1JUWDB1NkdvTEtaREp0aWlPeDdMWjMxOG1KTFV6bk1zZ0Y1WW1tbTM3Q0RHTklYdDZoZzB0MjNPNGV50gFuQVVfeXFMTy1Na3docFV5WURGV3JXckRqSGZZTHZtb2pEZUl4LVRTTHFOcHY0VC1ENlZWR296ZksyYjIwQ0dyeW9rR0ptZXNtdWpHVHJ2X0VyYVVqZk55RV9CUkE4VjRjVGpHelZUZHFMRWRVZVE?oc=5",
-   "datum": "2026-12-11T11:17:11+00:00",
-   "thema": "Coding with AI"
   }
  ]
 }
