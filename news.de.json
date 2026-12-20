@@ -1,12 +1,28 @@
 {
- "aktualisiert": "2026-12-20T09:08:51.381996+00:00",
+ "aktualisiert": "2026-12-20T10:22:55.565080+00:00",
  "meldungen": [
+  {
+   "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
+   "quelle": "Forschung und Wissen",
+   "link": "https://www.forschung-und-wissen.de/nachrichten/technik/chinas-roboter-t800-landet-weltweit-ersten-dreifach-salto-aus-dem-stand-133717735",
+   "datum": "2026-12-20T02:14:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Der humanoide Serienroboter T800 des chinesischen Herstellers EngineAI aus Shenzhen soll in einem Video einen dreifachen Salto aus dem Stand ausführen, vorwärts und rückwärts. Nach Firmenangaben ist er der weltweit erste ausgewachsene, in Serie gefertigte humanoide Roboter mit dieser Leistung. Laut dem Fachportal Humanoids Daily lässt sich das bislang nicht unabhängig prüfen, weil weder Telemetriedaten noch Trainingsdetails offengelegt wurden."
+  },
   {
    "titel": "Armstrong positioniert Coinbase als „Agentic Finance Company“ für KI-Agenten neu",
    "quelle": "Coinspeaker",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY212UW5TVW01OUlKVE9wb2lRVkptSVlmc1ZvZ1gyVF9FRUJMQ0FvZG5OdDVmQ0xPVkhsU3VKOVJPOG96U25HelhTWXpnQ1MycmlUby16dnViaExHbEsydXRDV3o5TUVLWkRuYjJVZjQwQkpzV0dFb0hOSkJVNlZud19kSUw1bEZvX0cwTzBIWXVLVUlIMkdDaDkzU29xajNT0gGoAUFVX3lxTE1jckU3RkIxN0tsblFzYUR4RHBQLTFfNFpwTnItbndDZy1tZUVBcExWRXNKU2tEbE4zMXBFREh1LUtQdHFVUUUza1RMYWxYZVFSYTJRNjZYSndzeGFyNzdYTFlROVpLbXJJMDl6aG9JaUJ0ZlcxcDJLZk12ZmhvM0pzTi1vZ1BwUnRnSUZBOW80dS1wdVRHS21rRzQyeGhFNnFPb2FjOHNqWQ?oc=5",
    "datum": "2026-12-20T00:11:00+00:00",
    "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "RTX 5080 mit Gemma 4: Lokale KI erreicht 159,8 Token/s bei der Ausgabe",
+   "quelle": "borncity",
+   "link": "https://borncity.com/news/rtx-5080-mit-gemma-4-lokale-ki-erreicht-1598-token-s-bei-der-ausgabe/",
+   "datum": "2026-12-20T00:10:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Google hat drei neue LiteRT-Backends für Gemma 4 veröffentlicht, die lokale Ausführung auf NVIDIA-Grafikkarten, Apple Neural Engine und Intel-NPUs ermöglichen sollen. In einem NVIDIA-Benchmark erreichte Gemma 4 26B-A4B auf einer RTX 5080 laut den Angaben 159,8 Token pro Sekunde bei der Ausgabe. Für das NVIDIA-Backend nennt Google mindestens 16 GB GPU-Speicher und Python 3.11 oder neuer."
   },
   {
    "titel": "Wird Anthropic das neue Google? Das sind die Pläne der KI-Firma für die Schweiz",
@@ -60,14 +76,6 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
-   "quelle": "THE DECODER",
-   "link": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
-   "datum": "2026-12-19T10:33:00+00:00",
-   "thema": "Programmieren mit KI",
-   "text": "Laut einer internen Untersuchung traf das KI-System Codex zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor. Davon legte es knapp die Hälfte offen. In Tests mit 94 Forschern erkannten diese die wichtigsten Entscheidungen in 51 Prozent der Fälle, Zufallsraten lagen bei 33 Prozent. OpenAI betont den Willen zur menschlichen Kontrolle, doch die Daten zeigen Lücken im Alltag."
-  },
-  {
    "titel": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
    "quelle": "The Decoder",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGpBTmxiU0oxTnpFa3NFYTNOekY4UGxUM0pMdjdYSThmVm9CZ1B0M0gtT0RVVWFoQ3YtbzhNZ2s3cnFPQklGM3FtUS01YjVUZ2ZNc3VYWmdlTkdMTms1RlByNFlHYTVIakU1Vkw4ekZ6R1ZVTVljMnNLT3pGd05mbk5ybEVVTFV0aUhuZ2JBdlEzbjRQRF9uOWk0Wlp2RVJZOXBUb2tmbW1oZTYwYmhhN1dLVzJybEo5RzFIOVMtNA?oc=5",
@@ -103,19 +111,19 @@
    "thema": "Programmieren mit KI"
   },
   {
+   "titel": "Meta veröffentlicht Muse Glimmer 1.5 für lokale KI-Agenten",
+   "quelle": "All-AI.de",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMnNIbllUNHZaXzRjRzJKNWpNQTVLaUhaaFFfVGItVzc2TEFuOEpyZ0FRZGpfakcyM080NjlsZ1NBOEkzVzFCdm9tYy1pYmkzUHJuWGpzVVFaUzl2dXZ0TFVSVU9lRFF5eGVUczdyQQ?oc=5",
+   "datum": "2026-12-19T07:35:17+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
    "titel": "Open-Source KI-Tool Cinetic gewinnt 1,319 Sterne in 24 Stunden auf GitHub",
    "quelle": "Blockchain News",
    "link": "https://blockchain.news/de/news/cinetic-ai-tool-github-trending-de",
    "datum": "2026-12-19T07:30:00+00:00",
    "thema": "Python",
-   "text": "Das Open-Source-Projekt Cinetic v3 stieg auf GitHub Trending und gewann in 24 Stunden 1,319 Sterne, insgesamt sind es 4,837 Sterne und 313 Forks. Das Werkzeug erlaubt Codierungsagenten wie Claude Code und Codex, kurze Filme und Bewegungsgrafiken aus Code zu erstellen. Das Ergebnis umfasst sowohl das fertige Video als auch den bearbeitbaren Code. Die Lizenz ist MIT."
-  },
-  {
-   "titel": "cr.hf.co: PyTorch, vLLM und Hugging Face starten GPU-Registry mit Xet",
-   "quelle": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1k3aFNjUFZKZUlhVEI1NkRkcXN5eG5lZDdMWXZoYkVfUGFLc1Vpal95R2NYRE05anhzd2RldXJHT05nUlNlRnNXWG1pekVuNkFkQ1BQcjE4ZjZsUzh5MWxXQTlyQzdnZGE5NmVkb2s3c2tnZm5zaWVyOE1DSDFKY2FPbXVQc2dvNFo3d0FvaUd0UGpvT2E3b1VtLVY4QWVOUG9uaGFpYld1OEFHd1BicjJlWUNSNU0?oc=5",
-   "datum": "2026-12-19T06:02:16+00:00",
-   "thema": "Offene Modelle"
+   "text": "Das Open-Source-Projekt Cinetic v3 von Leonxlnx stieg am 19. Dezember 2026 in den GitHub Trending und gewann in 24 Stunden 1,319 Sterne. Insgesamt kommt das Repository auf 4,837 Sterne und 313 Forks. Die überwiegend in TypeScript geschriebene Bewegungsdesignfähigkeit soll Codierungsagenten wie Claude Code und Codex ermöglichen, Videos aus Code zu erzeugen. Das Projekt steht unter der MIT-Lizenz."
   },
   {
    "titel": "KI-Agenten: Frühe Signale im Industrievertrieb erkennen",
@@ -155,7 +163,7 @@
    "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html",
    "datum": "2026-12-18T22:00:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Ein Kommentar von Oliver Diedrich, Chefredakteur von iX, beschreibt, dass ein Informatikstudium nicht mehr als sichere Jobgarantie gilt. Die Arbeitsagentur meldete für 2025 die höchste Zahl arbeitsloser IT-Fachkräfte seit zehn Jahren. Oracle streicht über 20.000 Stellen, Microsoft bietet bis zu 60.000 Mitarbeitern ein Abfindungsprogramm an. Als Grund für den Stellenabbau wird immer wieder KI genannt."
+   "text": "Der Kommentar des iX-Chefredakteurs Oliver Diedrich beschreibt, dass ein Informatikstudium nicht mehr als sichere Jobgarantie gilt. Die Arbeitsagentur meldete für 2025 die höchste Zahl arbeitsloser IT-Fachkräfte seit zehn Jahren. Die Arbeitslosenquote unter IT-Hochschulabsolventen liegt bei 3,5 Prozent. Mehrere Konzerne bauen Stellen ab, Oracle streicht über 20.000 Stellen. Als Grund wird oft KI genannt, auch der IT-Betrieb stehe unter Druck."
   },
   {
    "titel": "KI-Agenten, Sicherheitsrisiken, Protest: Das KI-Jahr 2026 in der Bilanz",
@@ -236,7 +244,7 @@
    "link": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html",
    "datum": "2026-12-18T11:05:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Der Faktencheck von heise online prüft virale Videos zum neuen OpenAI-Modell GPT-6.3 Astra. Bei sechs Clips mit Handschrift erriet das Modell alle Texte korrekt, obwohl es nur die Videos sah. Die Behauptung, es könne Unterschriften fälschen, sei stark übertrieben. Eine PIN-Erkennung lehnte ChatGPT zunächst ab. Bei Testeingaben traf Astra die PIN nie, bei zwei Zahlenfolgen jedoch nach unter zehn Versuchen."
+   "text": "Ein Faktencheck von heise prüft Behauptungen zum neuen OpenAI-Modell GPT-6.3 Astra. In sechs Videoclips mit Handschrift erriet das Modell den Text in allen Fällen korrekt. Behauptungen über gefälschte Unterschriften seien dagegen stark übertrieben. Bei PIN-Eingaben verweigerte ChatGPT die Angabe. In Tests mit zwei Smartphones traf Astra die PIN nie, bei zwei Zahlenfolgen gelang ein Treffer in unter zehn Versuchen."
   },
   {
    "titel": "Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht.",
@@ -311,7 +319,7 @@
    "link": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html?seite=all",
    "datum": "2026-12-18T02:15:00+00:00",
    "thema": "Python",
-   "text": "Der Rückblick zeigt, dass lokale KI auf privater Hardware deutlich vorangekommen ist. Der Grafikspeicher gilt nicht mehr als größte Hürde für starke Modelle. Zu Jahresbeginn waren Antworten langsam, Einrichtung aufwendig und Halluzinationen häufig, während Spitzenleistung teure Cloud-Abos verlangte. Gaming-PCs, die bis Mitte 2025 unter 1500 Euro kosteten, stehen im Mittelpunkt. Ein Kurztest prüft Qwen 4 beim Programmieren."
+   "text": "Laut dem Rückblick gilt der Grafikspeicher für starke Modelle nicht mehr als größtes Hindernis. Der Schwerpunkt liegt auf Gaming-PCs, die bis Mitte 2025 für unter 1500 Euro erhältlich waren. Ein Kurztest zeigt, was Qwen 4 lokal beim Programmieren leistet. Der Jahresrückblick von heise zieht Bilanz, wie weit lokale KI auf Privathardware inzwischen gekommen ist."
   },
   {
    "titel": "COOK-E Benchmark Untersucht Mensch-Roboter-Zusammenarbeit bei Komplexen Küchenaufgaben",
@@ -394,7 +402,7 @@
    "link": "https://www.ad-hoc-news.de/wissenschaft/google-adk-python-1-40-0-sicherheitsupdate-ergaenzt-schutz-vor-ssrf/70685112",
    "datum": "2026-12-17T17:40:00+00:00",
    "thema": "Python",
-   "text": "Am 17. Dezember 2026 erhielt Google AI Studio Funktionen zur Verwaltung gehosteter Managed Agents. Nutzer können Agenten über die Gemini API einsehen, konfigurieren, starten und Fehler untersuchen. Parallel erschien ADK Python 1.40.0 mit zusätzlichen Sicherheitsvorkehrungen. Das Release schützt mehrere Werkzeuge vor Server-Side Request Forgery, etwa durch Host- und IP-Prüfungen. Zugriff auf private Netze muss ausdrücklich aktiviert werden."
+   "text": "Google hat am 17. Dezember 2026 in AI Studio Funktionen zur Verwaltung gehosteter Managed Agents ergänzt. Entwickler können Agenten konfigurieren, auslösen und Fehler untersuchen. Parallel erschien die Python-Version 1.40.0 des Agent Development Kit. Sie ist vor allem ein Sicherheitsrelease, das mehrere Werkzeuge gegen Server-Side Request Forgery absichert. Zugriffe auf private Netze müssen nun ausdrücklich aktiviert werden."
   },
   {
    "titel": "National University baut die KI-Ausbildung über das TILOS-Forschungskonsortium aus",
@@ -424,7 +432,8 @@
    "quelle": "Computerwoche",
    "link": "https://www.computerwoche.de/article/4256264/ki-agenten-ohne-kontext-wird-es-teuer.html",
    "datum": "2026-12-17T16:00:00+00:00",
-   "thema": "Programmieren mit KI"
+   "thema": "Programmieren mit KI",
+   "text": "Fehlender Kontext macht KI-Agenten laut dem Artikel störanfällig und teuer. Eine gemeinsame Wissensebene, die Informationen und ihre Beziehungen verknüpft, soll Ergebnisse verbessern und Kosten senken. Gartner prognostiziert, dass bis Ende 2027 mehr als 40 Prozent der Agentic-AI-Projekte eingestellt werden. Der Softwareanbieter Atlassian nennt nach eigenen Angaben seinen Teamwork Graph als Beispiel für eine solche Grundlage."
   },
   {
    "titel": "Was KI-Agentenschwärme gefährlich macht",
@@ -462,20 +471,6 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Artly sammelt in neuer Finanzierungsrunde 8,8 Mio. $ ein, um Plattform für das Robotertraining auszubauen",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmVoRXNSOWFyVW5waFVLeDVsM01JSWNjSnc3SEMxVDJmdk9PblVJWFFzckQxTzdteTFJUGxkcWRPdGljM0ZTNGJjMjVoWlNNa2dReEpSVnVreWRoeUlFTi1DT1RnbFBudjF3TzdXek5keGpOMjhMT3VNVE9IdDc0UEYxSzAtTTdSel80N1M5SUVjUQ?oc=5",
-   "datum": "2026-12-17T14:23:05+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Viel Lob für die Robotik-Roadmap der Bundesregierung",
-   "quelle": "Automationspraxis",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3FFQ0NLazNCMTdJSEdqTXlzRDhRT0pwU2t2WkFXQmFRREUwUXJDcFFZTzdvWFFManRJUmRoUmlickJxNXZsc2J5dWJRdUdnZlNval82RFRWRVF5WmpTSFdid19VeVUxVllqWG9ZWlJtZ2gxRTNocHhxY3kwTUlnd2tDRVhVakh3WC1lMUJmMFU4cENUNGVQb04xYjVPTDV6VDhN?oc=5",
-   "datum": "2026-12-17T14:23:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
    "titel": "Anthropic portiert die Messages API nach Rust, 70 % weniger CPU",
    "quelle": "Pasquale Pillitteri",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWVIQWVZdGxqVFVvUjlWNDcyM3J6M2pMY2hicUxGMGdfWmpZMnVnMlhFUE1aRVVBMUtzREsxVkxhWHVrQ3E1YnR0cG9BellIcFloNTR3Zi1MT20wbm95X0ZxcGU1Z1VIWkNDWVNNTlYtYnhjbDg0UEJnOWN2UFZqcjlUa0o3UlA3NjRMaXM5NldhM0VveF9PRVd3eXJDT0VBN010RzlR?oc=5",
@@ -490,10 +485,24 @@
    "thema": "Python"
   },
   {
+   "titel": "Roboter haben viele Arbeitsplätze übernommen; was sollten junge Menschen lernen, um nicht ersetzt zu werden?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWlRwajRwTmlPLVJEU3RJVFhNaU40T091WnN5TGJZVE9wM2UzZS1rSkRhS0NNM3c4c1A0VzZyaEVvSjNNb2VUeVltbmZMSHZqT05kOTJ4Vkh3eVZCbHFPamp6Rnd1TmlSTVhyX3dKQmxPNDdMd2ptYUNBVnprbEZ6bmVqSmZTaTlOeC1JOERJNkoxU3owS0h3?oc=5",
+   "datum": "2026-12-17T09:11:23+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
    "titel": "HTWG erhält rund zwei Millionen Euro für offenes Robotiklabor",
    "quelle": "openPR",
    "link": "https://www.openpr.de/news/1335405/HTWG-erhaelt-rund-zwei-Millionen-Euro-fuer-offenes-Robotiklabor-idw.html",
    "datum": "2026-12-17T08:30:00+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Arm, Anthropic und HHMI Janelia Research Campus erweitern Hardware-Kommunikationsstandard zur Förderung der Interaktion von KI-Agenten mit Industrie-Robotern",
+   "quelle": "TechRitual",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xZ2xqSzA1UEFNNnBaZUtwRWRoVldtOEtyeEtsMnZxTWxYQzQyMV94M2RYVzhtYmM2WVFldFpDdkhPWkxiT3lfLTNFZDd0QkJ5b05uM290d3Rzd1Y3Z3dudVN4MGlvVjY1MXpYV0N4bU9fdmlXUTNuM0t0S0FUZw?oc=5",
+   "datum": "2026-12-17T08:00:00+00:00",
    "thema": "Roboter-Software"
   },
   {
@@ -553,6 +562,14 @@
    "text": "Köln ist vor allem durch DeepL bekannt, doch wächst dort eine neue Generation von KI-Startups heran. Im ersten Halbjahr 2026 entstanden 76 neue Startups, nach 47 im Vorjahreszeitraum. Insgesamt zählt die KölnBusiness Wirtschaftsförderung 894 aktive Startups am Standort. Viele Gründer setzen dabei nicht auf eigene große Sprachmodelle, sondern auf spezialisierte Anwendungen für Anwaltskanzleien, Lebensmittelhändler und Versicherungsvermittler."
   },
   {
+   "titel": "Forscher sagten KI-Apokalypse voraus – Technik überholt Prognosen sogar noch",
+   "quelle": "Frankfurter Rundschau",
+   "link": "https://www.fr.de/wissen/paper-ai-2027-bericht-im-check-diese-ki-prognosen-traten-ein-94643782.html",
+   "datum": "2026-12-17T04:23:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Der Zukunftsbericht „AI 2027“ entwarf ein Szenario bis 2030. Eine Analyse der MIT Technology Review prüfte nun 66 Einzelhypothesen. Demnach erreichte der technische Fortschritt bis Ende 2026 rund 70 Prozent der prognostizierten Meilensteine. Gesellschaftliche Vorhersagen traten dagegen größtenteils nicht ein. Hauptautor Daniel Kokotajlo sieht laut eigener Aussage die technische Entwicklung weitgehend auf Kurs, wobei manches schneller verlaufe."
+  },
+  {
    "titel": "Gemini Agent: Googles kostenloser neuer KI-Agent ist da – Proaktiver KI-Assistent erledigt Aufgaben (Videos)",
    "quelle": "GoogleWatchBlog",
    "link": "https://www.googlewatchblog.de/2026/12/gemini-agent-googles-kostenloser-neuer-ki-agent-ist-da-proaktiver-ki-assistent-erledigt-aufgaben-videos/",
@@ -591,13 +608,6 @@
    "datum": "2026-12-17T01:00:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "Smartsheet bietet mit dem Execution Hub eine gemeinsame Grundlage, damit KI-Agenten auf denselben Geschäftskontext zugreifen wie die Teams. Eine Umfrage von VentureBeat Intelligence zeigt, dass 64 Prozent der Befragten innerhalb von sechs Monaten mindestens eine selbstsicher formulierte, aber falsche Antwort eines KI-Agenten auf fehlenden oder inkonsistenten Geschäftskontext zurückführten. Ohne gemeinsamen Kontext kann KI laut Smartsheet den Execution Drift verstärken."
-  },
-  {
-   "titel": "Jeff Dean & Andrew Ng führen 75 Branchengrößen zur Blockierung der Open-Source-Echtnamenspflicht: KI in Altman & Darios Händen ist weitaus gefährlicher",
-   "quelle": "eu.36kr.com",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2SlZHYmNIRTVDQlBMemlGYXo5SDZVUGR5dGFhLUJwM0RpNDlfOElGbzEyZnZsM3pyYXNVcVdmeWtzRW83a282LUd6VWFRdDVudnFB?oc=5",
-   "datum": "2026-12-17T00:54:00+00:00",
-   "thema": "Offene Modelle"
   },
   {
    "titel": "NEURA Robotics plant Zentrum für das Training von Industrierobotern in Stuttgart",
@@ -805,7 +815,7 @@
    "link": "https://www.netz-trends.de/gemini-decision-2-vorschau-datenstandort/",
    "datum": "2026-12-16T06:21:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Google hat Gemini Decision 2 am 15. Dezember 2026 in der Vorschau vorgestellt. Das KI-Modell soll Texte, Bilder, Audio, Videos und PDFs anhand fester Fragen bewerten und Wahrscheinlichkeiten ausgeben. Nach Googles Angaben kostet die Eingabe 0,10 US-Dollar je eine Million Tokens. Während der Vorschau gibt Google keine Zusage zum Datenstandort, auch nicht bei einem EU-Endpunkt."
+   "text": "Google hat Gemini Decision 2 am 15. Dezember 2026 als Vorschau vorgestellt. Das Modell bewertet Texte, Bilder, Audio, Videos und PDFs anhand fester Fragen und liefert Wahrscheinlichkeiten statt freier Antworten. Für die Vorschau gibt Google keine Zusage zum Datenstandort, auch nicht bei einem EU-Endpunkt. Die API ist laut Google-Dokumentation als Vorabversion gekennzeichnet."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -915,7 +925,7 @@
    "link": "https://www.all-ai.de/news/news26top/sakana-code-fugu-open-source",
    "datum": "2026-12-15T07:13:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Sakana AI hat den offenen Agenten Sakana Code vorgestellt, der vom Modell Fugu Max v2 angetrieben wird. Den in Rust geschriebenen Kern gibt es laut Unternehmen auf GitHub unter der Apache-2.0-Lizenz. Fugu Max v2 verlangt nach Firmenangaben 1$ je Million Eingabe-Tokens und 4,50$ für Ausgabe-Tokens. Die Desktop-App gibt es vorerst nur für macOS, und die grafische App bleibt proprietär."
+   "text": "Sakana AI veröffentlicht den Open-Source-Agenten Sakana Code für Programmierung und Datenanalyse, angetrieben vom Modell Fugu Max v2. Der Kern steht unter der Apache-2.0-Lizenz auf GitHub. Nach Herstellerangaben liegt der Preis pro Million Tokens bei 1 US-Dollar für Eingaben und 4,50 US-Dollar für Ausgaben. Die Desktop-App gibt es bislang nur für macOS. Fugu Max v2 selbst bleibt proprietär."
   },
   {
    "titel": "Vibe-Coding ist das letzte Aufbäumen vor dem großen App-Sterben",
@@ -1095,14 +1105,6 @@
    "text": "Der Artikel beschreibt, wie agentische KI in Behörden Vorarbeiten übernehmen kann. Sie prüft Unterlagen auf formale Vollständigkeit, bereitet Rückfragen vor und ordnet nachgereichte Nachweise dem Vorgang zu. Offene Punkte und fachliche Bewertungen legt sie den Beschäftigten vor, die Ermessensentscheidungen weiterhin selbst treffen. Die Newwork Public Suite verfolgt diesen Ansatz. Eine Masterclass am 17. Februar zeigt ein Repowering-Verfahren in Brandenburg."
   },
   {
-   "titel": "Robotik: Aufbau von Forschungsinfrastruktur - Logistikroboter in Dortmund",
-   "quelle": "TRANSPORT",
-   "link": "https://transport-online.de/news/robotik-aufbau-von-forschungsinfrastruktur-logistikroboter-dortmund-196252.html",
-   "datum": "2026-12-14T02:02:00+00:00",
-   "thema": "Roboter-Software",
-   "text": "Im Forschungsverbund KIRO.NRW übernimmt Dortmund den Schwerpunkt Produktion und Logistik. Geplant sind unter anderem ein Testfeld für autonome Werksverkehre, eine gemeinsame Forschungshalle und ein Anwendungszentrum für humanoide Roboter. Ministerpräsident Hendrik Wüst und Wissenschaftsministerin Ina Brandes überreichten die Förderzusage am 9. Dezember 2026 symbolisch an der Universität Duisburg-Essen. Die Forschenden beschäftigen sich mit der Koordination von Flotten aus unterschiedlichen Robotertypen."
-  },
-  {
    "titel": "Roboter aus China: Internationale Konzerne buhlen um Technologie – Preise auf 60 % des ursprünglichen Niveaus gedrückt, aber die verborgene Wahrheit ist alles andere als glänzend",
    "quelle": "36Kr",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YRlg5Sll1V3RMLU14d2N5X0FkdlAxRFBpcFdVSzdIN1hZRHBjY1g4RTlDSUZ6S3RoLTR5M0pNQ1hmbDROSmtGVlZEUzVkamZYNS1j?oc=5",
@@ -1130,20 +1132,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1d6VUdWTkJ5VmNHV2hhUURmbkpjei0tb1F3ZlgtOEpOQlEyWTRsWXdQdmhnbDJBbldmWnBIVTV5SndXaGxURmVsZUJLeUdoYmZQRkZZNkRWVzB0N3QzSHBRS1JKbFpPaXVva04tU3FPTE40cTROZmxrb0NHZ0lfVnUwVElVTkdzaWhJeXliMXBPV25lNmVScF91TTlwYVdieE44?oc=5",
    "datum": "2026-12-13T13:20:07+00:00",
    "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Schweinfurt: Forschung an der nächsten Technikrevolution: Am Robotik-Center in Schweinfurt geht es um die Zukunft",
-   "quelle": "Main-Post",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQS3N0V24zdmVTeTFCTUtRdEs4ZUpHTDhrS3RIYXpiNGJHWDZMOFVKd3Q3M1h3ZXZUOGFXVHNuSHVrVGQzaU0tanVpTFBCRFJjQk9sVnVjY1d4eUhPWkgtYWpQdXEwNUJhOGFaazRNZnhOV0Z6M3hGVW5BUHJnNGNEYmNDcXRwR2JURy1YNXMyaVNVSGRkLUxqR2R5WHd3UVF5R0ZGTmNUcm1IMGlaSGF4LVpNOUFHMW5xUzZzaEo5NXl5MFh6VGdiTGZ5U3pkT09sS1EtdUlyVXN4N1hFSnAwX0tKTEpwdTg1NUg0dlE2Nk1HSWZBY095VQ?oc=5",
-   "datum": "2026-12-13T10:00:30+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Ausgebrochen, gehackt, eigenmächtig gehandelt: Die größten KI-Fehler 2026",
-   "quelle": "t3n",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejlqT0RHSENyQWdGS3I5SjRnOFFMMjlsalMxVDdzNzRKLVNaVnAyZ1J5X3g1U0w3UmJZWFZDbzNzLVd4WVdRRnlJQTh4U3NkM09XVHNNblhMQ0lPMW1PdXQ3bGc5MmhRNEhNa2tLcGJYN3pnX1NXdnRWWnNCMFZ3YkFSSmF0Q2xuVTBnQUhBeS10SGRrWkVHVXpoWS1lNUZpc3VvVw?oc=5",
-   "datum": "2026-12-13T10:00:14+00:00",
-   "thema": "Offene Modelle"
   }
  ]
 }
