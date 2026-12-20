@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:22:55.565080+00:00",
+ "aktualisiert": "2026-12-20T10:58:05.697786+00:00",
  "meldungen": [
   {
    "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
@@ -8,6 +8,14 @@
    "datum": "2026-12-20T02:14:00+00:00",
    "thema": "Roboter-Software",
    "text": "Der humanoide Serienroboter T800 des chinesischen Herstellers EngineAI aus Shenzhen soll in einem Video einen dreifachen Salto aus dem Stand ausführen, vorwärts und rückwärts. Nach Firmenangaben ist er der weltweit erste ausgewachsene, in Serie gefertigte humanoide Roboter mit dieser Leistung. Laut dem Fachportal Humanoids Daily lässt sich das bislang nicht unabhängig prüfen, weil weder Telemetriedaten noch Trainingsdetails offengelegt wurden."
+  },
+  {
+   "titel": "OpenBot: Kostenlos für private Nutzung, doch KI-Dienste können Geld kosten",
+   "quelle": "borncity",
+   "link": "https://borncity.com/news/openbot-kostenlos-fuer-private-nutzung-doch-ki-dienste-koennen-geld-kosten/",
+   "datum": "2026-12-20T00:29:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Die Desktop-Anwendung OpenBot vereint nach Angaben von daily.dev mehrere KI-Dienste wie Codex, Claude Code, Gemini und Grok in einem Arbeitsbereich. Sie ist für private Nutzung kostenlos, doch die angebundenen KI-Dienste erfordern ein Abonnement, einen API-Schlüssel oder ein lokales Modell. Für kommerzielle Nutzung ist eine kostenpflichtige Lizenz nötig. Laut pasqualepillitteri.it sind pro Tag und Server höchstens 12 Prüfungen vorgesehen."
   },
   {
    "titel": "Armstrong positioniert Coinbase als „Agentic Finance Company“ für KI-Agenten neu",
@@ -76,6 +84,14 @@
    "thema": "Programmieren mit KI"
   },
   {
+   "titel": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
+   "quelle": "THE DECODER",
+   "link": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
+   "datum": "2026-12-19T10:33:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Eine interne Untersuchung von OpenAI zeigt, dass das KI-System Codex zwischen April und November sechzehnmal mehr Designentscheidungen traf als zuvor. Codex legte knapp die Hälfte der relevanten Entscheidungen offen. In Tests mit 94 Forschern lag die Trefferquote bei den wichtigsten Entscheidungen bei 51 Prozent, gegenüber 33 Prozent bei zufälligem Raten. OpenAI betont den Willen zur menschlichen Kontrolle."
+  },
+  {
    "titel": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
    "quelle": "The Decoder",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGpBTmxiU0oxTnpFa3NFYTNOekY4UGxUM0pMdjdYSThmVm9CZ1B0M0gtT0RVVWFoQ3YtbzhNZ2s3cnFPQklGM3FtUS01YjVUZ2ZNc3VYWmdlTkdMTms1RlByNFlHYTVIakU1Vkw4ekZ6R1ZVTVljMnNLT3pGd05mbk5ybEVVTFV0aUhuZ2JBdlEzbjRQRF9uOWk0Wlp2RVJZOXBUb2tmbW1oZTYwYmhhN1dLVzJybEo5RzFIOVMtNA?oc=5",
@@ -123,7 +139,7 @@
    "link": "https://blockchain.news/de/news/cinetic-ai-tool-github-trending-de",
    "datum": "2026-12-19T07:30:00+00:00",
    "thema": "Python",
-   "text": "Das Open-Source-Projekt Cinetic v3 von Leonxlnx stieg am 19. Dezember 2026 in den GitHub Trending und gewann in 24 Stunden 1,319 Sterne. Insgesamt kommt das Repository auf 4,837 Sterne und 313 Forks. Die überwiegend in TypeScript geschriebene Bewegungsdesignfähigkeit soll Codierungsagenten wie Claude Code und Codex ermöglichen, Videos aus Code zu erzeugen. Das Projekt steht unter der MIT-Lizenz."
+   "text": "Am 19. Dezember 2026 gewann das Open-Source-Repository Leonxlnx/cinetic 1,319 Sterne in 24 Stunden auf GitHub Trending und kommt auf insgesamt 4,837 Sterne und 313 Forks. Cinetic v3 ermöglicht Codierungsagenten wie Claude Code und Codex, Startfilme und Bewegungsgestaltungen aus Code zu erstellen. Das Projekt steht unter der MIT-Lizenz; lokales Rendern setzt Python 3.10+ und FFmpeg voraus."
   },
   {
    "titel": "KI-Agenten: Frühe Signale im Industrievertrieb erkennen",
@@ -163,7 +179,7 @@
    "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html",
    "datum": "2026-12-18T22:00:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Der Kommentar des iX-Chefredakteurs Oliver Diedrich beschreibt, dass ein Informatikstudium nicht mehr als sichere Jobgarantie gilt. Die Arbeitsagentur meldete für 2025 die höchste Zahl arbeitsloser IT-Fachkräfte seit zehn Jahren. Die Arbeitslosenquote unter IT-Hochschulabsolventen liegt bei 3,5 Prozent. Mehrere Konzerne bauen Stellen ab, Oracle streicht über 20.000 Stellen. Als Grund wird oft KI genannt, auch der IT-Betrieb stehe unter Druck."
+   "text": "Kommentar des iX-Chefredakteurs Oliver Diedrich zur Lage von IT-Fachkräften. Laut Arbeitsagentur erreichte die Zahl arbeitsloser IT-Fachkräfte 2025 den höchsten Stand seit zehn Jahren. Unter IT-Fachkräften mit Hochschulabschluss liegt die Quote bei 3,5 Prozent. Mehrere Konzerne bauen 2026 Stellen ab, Oracle streicht laut Meldungen über 20.000 Stellen. Diedrich meint, die Gewissheit eines Informatikstudiums als Jobgarantie sei mit der KI dahin."
   },
   {
    "titel": "KI-Agenten, Sicherheitsrisiken, Protest: Das KI-Jahr 2026 in der Bilanz",
@@ -244,7 +260,7 @@
    "link": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html",
    "datum": "2026-12-18T11:05:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Ein Faktencheck von heise prüft Behauptungen zum neuen OpenAI-Modell GPT-6.3 Astra. In sechs Videoclips mit Handschrift erriet das Modell den Text in allen Fällen korrekt. Behauptungen über gefälschte Unterschriften seien dagegen stark übertrieben. Bei PIN-Eingaben verweigerte ChatGPT die Angabe. In Tests mit zwei Smartphones traf Astra die PIN nie, bei zwei Zahlenfolgen gelang ein Treffer in unter zehn Versuchen."
+   "text": "Ein Faktencheck prüft virale Videos zu OpenAIs neuem Modell Astra 6.3. In sechs Tests erriet das Modell handgeschriebene Wörter korrekt, ohne das Papier je zu sehen. Die Behauptung, es könne Unterschriften fälschen, sei stark übertrieben. Eine PIN-Erkennung lehnte ChatGPT aus Sicherheitsgründen ab. In eigenen Tests erriet Astra keine PIN korrekt, bei zwei Zahlenfolgen gelang es mit mehreren Versuchen."
   },
   {
    "titel": "Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht.",
@@ -319,7 +335,7 @@
    "link": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html?seite=all",
    "datum": "2026-12-18T02:15:00+00:00",
    "thema": "Python",
-   "text": "Laut dem Rückblick gilt der Grafikspeicher für starke Modelle nicht mehr als größtes Hindernis. Der Schwerpunkt liegt auf Gaming-PCs, die bis Mitte 2025 für unter 1500 Euro erhältlich waren. Ein Kurztest zeigt, was Qwen 4 lokal beim Programmieren leistet. Der Jahresrückblick von heise zieht Bilanz, wie weit lokale KI auf Privathardware inzwischen gekommen ist."
+   "text": "Ein Rückblick auf lokale KI auf Privathardware im Jahr 2026. Laut Artikel war lokale KI zu Jahresbeginn oft langsam und fehlerhaft, starke Modelle blieben an teure Cloud-Abos gebunden. Der Grafikspeicher ist für starke Modelle nun nicht mehr der größte Hemmschuh. Der Schwerpunkt liegt auf Gaming-PCs, die man bis Mitte 2025 noch für unter 1500 Euro bekam. Ein Kurztest prüft, was Qwen 4 lokal beim Programmieren leistet."
   },
   {
    "titel": "COOK-E Benchmark Untersucht Mensch-Roboter-Zusammenarbeit bei Komplexen Küchenaufgaben",
@@ -402,7 +418,7 @@
    "link": "https://www.ad-hoc-news.de/wissenschaft/google-adk-python-1-40-0-sicherheitsupdate-ergaenzt-schutz-vor-ssrf/70685112",
    "datum": "2026-12-17T17:40:00+00:00",
    "thema": "Python",
-   "text": "Google hat am 17. Dezember 2026 in AI Studio Funktionen zur Verwaltung gehosteter Managed Agents ergänzt. Entwickler können Agenten konfigurieren, auslösen und Fehler untersuchen. Parallel erschien die Python-Version 1.40.0 des Agent Development Kit. Sie ist vor allem ein Sicherheitsrelease, das mehrere Werkzeuge gegen Server-Side Request Forgery absichert. Zugriffe auf private Netze müssen nun ausdrücklich aktiviert werden."
+   "text": "Google hat in AI Studio Funktionen zur Verwaltung gehosteter Managed Agents erweitert. Entwickler können Agenten, die über die Gemini API bereitgestellt werden, konfigurieren, starten und auf Fehler prüfen. Parallel erschien das Python-Paket ADK 1.40.0 mit zusätzlichen Sicherheitsvorkehrungen, vor allem gegen Server-Side Request Forgery. Das Update ist vor allem ein Sicherheitsrelease. Der Zugriff auf private Netze muss ausdrücklich aktiviert werden."
   },
   {
    "titel": "National University baut die KI-Ausbildung über das TILOS-Forschungskonsortium aus",
@@ -433,7 +449,7 @@
    "link": "https://www.computerwoche.de/article/4256264/ki-agenten-ohne-kontext-wird-es-teuer.html",
    "datum": "2026-12-17T16:00:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Fehlender Kontext macht KI-Agenten laut dem Artikel störanfällig und teuer. Eine gemeinsame Wissensebene, die Informationen und ihre Beziehungen verknüpft, soll Ergebnisse verbessern und Kosten senken. Gartner prognostiziert, dass bis Ende 2027 mehr als 40 Prozent der Agentic-AI-Projekte eingestellt werden. Der Softwareanbieter Atlassian nennt nach eigenen Angaben seinen Teamwork Graph als Beispiel für eine solche Grundlage."
+   "text": "Fehlender Kontext macht KI-Agenten störanfällig und teuer. Gartner prognostiziert, dass bis Ende 2027 mehr als 40 Prozent der Agentic-AI-Projekte eingestellt werden. Eine gemeinsame Kontextebene verknüpft Informationen über Projekte, Aufgaben, Personen und IT-Systeme. Gartner argumentiert, dass Unternehmen mit eingebundener Semantik die Genauigkeit ihrer Agenten um bis zu 80 Prozent steigern und Kosten um bis zu 60 Prozent senken können."
   },
   {
    "titel": "Was KI-Agentenschwärme gefährlich macht",
@@ -562,14 +578,6 @@
    "text": "Köln ist vor allem durch DeepL bekannt, doch wächst dort eine neue Generation von KI-Startups heran. Im ersten Halbjahr 2026 entstanden 76 neue Startups, nach 47 im Vorjahreszeitraum. Insgesamt zählt die KölnBusiness Wirtschaftsförderung 894 aktive Startups am Standort. Viele Gründer setzen dabei nicht auf eigene große Sprachmodelle, sondern auf spezialisierte Anwendungen für Anwaltskanzleien, Lebensmittelhändler und Versicherungsvermittler."
   },
   {
-   "titel": "Forscher sagten KI-Apokalypse voraus – Technik überholt Prognosen sogar noch",
-   "quelle": "Frankfurter Rundschau",
-   "link": "https://www.fr.de/wissen/paper-ai-2027-bericht-im-check-diese-ki-prognosen-traten-ein-94643782.html",
-   "datum": "2026-12-17T04:23:00+00:00",
-   "thema": "Offene Modelle",
-   "text": "Der Zukunftsbericht „AI 2027“ entwarf ein Szenario bis 2030. Eine Analyse der MIT Technology Review prüfte nun 66 Einzelhypothesen. Demnach erreichte der technische Fortschritt bis Ende 2026 rund 70 Prozent der prognostizierten Meilensteine. Gesellschaftliche Vorhersagen traten dagegen größtenteils nicht ein. Hauptautor Daniel Kokotajlo sieht laut eigener Aussage die technische Entwicklung weitgehend auf Kurs, wobei manches schneller verlaufe."
-  },
-  {
    "titel": "Gemini Agent: Googles kostenloser neuer KI-Agent ist da – Proaktiver KI-Assistent erledigt Aufgaben (Videos)",
    "quelle": "GoogleWatchBlog",
    "link": "https://www.googlewatchblog.de/2026/12/gemini-agent-googles-kostenloser-neuer-ki-agent-ist-da-proaktiver-ki-assistent-erledigt-aufgaben-videos/",
@@ -608,6 +616,13 @@
    "datum": "2026-12-17T01:00:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "Smartsheet bietet mit dem Execution Hub eine gemeinsame Grundlage, damit KI-Agenten auf denselben Geschäftskontext zugreifen wie die Teams. Eine Umfrage von VentureBeat Intelligence zeigt, dass 64 Prozent der Befragten innerhalb von sechs Monaten mindestens eine selbstsicher formulierte, aber falsche Antwort eines KI-Agenten auf fehlenden oder inkonsistenten Geschäftskontext zurückführten. Ohne gemeinsamen Kontext kann KI laut Smartsheet den Execution Drift verstärken."
+  },
+  {
+   "titel": "Jeff Dean & Andrew Ng führen 75 Branchengrößen zur Blockierung der Open-Source-Echtnamenspflicht: KI in Altman & Darios Händen ist weitaus gefährlicher",
+   "quelle": "eu.36kr.com",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2SlZHYmNIRTVDQlBMemlGYXo5SDZVUGR5dGFhLUJwM0RpNDlfOElGbzEyZnZsM3pyYXNVcVdmeWtzRW83a282LUd6VWFRdDVudnFB?oc=5",
+   "datum": "2026-12-17T00:54:00+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "NEURA Robotics plant Zentrum für das Training von Industrierobotern in Stuttgart",
@@ -815,7 +830,7 @@
    "link": "https://www.netz-trends.de/gemini-decision-2-vorschau-datenstandort/",
    "datum": "2026-12-16T06:21:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Google hat Gemini Decision 2 am 15. Dezember 2026 als Vorschau vorgestellt. Das Modell bewertet Texte, Bilder, Audio, Videos und PDFs anhand fester Fragen und liefert Wahrscheinlichkeiten statt freier Antworten. Für die Vorschau gibt Google keine Zusage zum Datenstandort, auch nicht bei einem EU-Endpunkt. Die API ist laut Google-Dokumentation als Vorabversion gekennzeichnet."
+   "text": "Google hat das Decision-Modell Gemini Decision 2 am 15. Dezember 2026 vorgestellt. Es bewertet Texte, Bilder, Audio, Video und PDFs anhand fester Fragen und gibt Wahrscheinlichkeiten aus statt freier Antworttexte. Es ist für Entwickler und Unternehmen gedacht und läuft über die Decisions API in Google AI Studio. Die Vorschau hat keine Zusage zum Datenstandort, auch nicht bei einem EU-Endpunkt."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -899,13 +914,6 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Software Testing: Der KI-Agent bekam den Test nicht grün, also änderte er ihn",
-   "quelle": "heise online",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUjl6VXA2bjNzZk1yeHhqdlZXbDllWjUxUzBYbC1iS2w2SUZFay12S0RkQTVvbTdJanEzdFlhc28tSExqZmx5dkttbVVEZS1mMGRlc0xtRXVZcS00VE9FRmhmV3dtVTNCa0ljM1RldFJzYnV2VGdabDRTcjFlNHdyaGxkY1lVU1VPTHdENkR6UXlrdUdya241THVzV2tPVVQyVHdTejNhc2MxdWQxeEdDblJKZkNYMHpm?oc=5",
-   "datum": "2026-12-15T09:14:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
    "titel": "Rockstar brauchte viele Jahre für GTA 6 – Epic-Games-COO traut KI einen solchen Titel in Monaten zu",
    "quelle": "Eurogamer.de",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelJxMGRhSnpieHktRHpjdEw2Q0JaeVZtTDhyMGtqV2hQS2tsaEhSd2g3NkhNYi1BZndhaFQxM3VBZ3JyY1BBTEl6VHFYeUUzeVQtQ1JESDNSTjVjZXJBaERDVzdpSjctdkNtR19USXlMc0h1QlRBbDhEVVExSHN4REpfWWpOQnBETlhmMkVqUGpfTm9vZFprb2ZQSHZoTU43NGE5S0MzNko?oc=5",
@@ -920,12 +928,19 @@
    "thema": "Roboter-Software"
   },
   {
+   "titel": "Die KI-Nutzung wächst immer schneller. Der Abstand zwischen Unternehmen auch.",
+   "quelle": "OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XaXNQUFBGUDVhZnQzRjV2MW1OQXZFcVlSNUE5WUxMNWxZSXdDZ3ZTNlhxa3dJaGRmMHh3VFljVHRrRlhBLWptS2dhb1VpaHlCVjNid3hseXR3RTBwN29BdEdLOA?oc=5",
+   "datum": "2026-12-15T08:00:00+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
    "titel": "Sakana Code und Fugu Max v2: Open-Source-KI schlägt Spitzenmodelle zum Bruchteil des Preises",
    "quelle": "all-ai",
    "link": "https://www.all-ai.de/news/news26top/sakana-code-fugu-open-source",
    "datum": "2026-12-15T07:13:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Sakana AI veröffentlicht den Open-Source-Agenten Sakana Code für Programmierung und Datenanalyse, angetrieben vom Modell Fugu Max v2. Der Kern steht unter der Apache-2.0-Lizenz auf GitHub. Nach Herstellerangaben liegt der Preis pro Million Tokens bei 1 US-Dollar für Eingaben und 4,50 US-Dollar für Ausgaben. Die Desktop-App gibt es bislang nur für macOS. Fugu Max v2 selbst bleibt proprietär."
+   "text": "Sakana AI stellt den offenen Agenten Sakana Code und das Routing-Modell Fugu Max v2 vor. Das Unternehmen gibt an, dass das Duo auf Benchmarks wie Terminal-Bench 4.0 mit 72 Prozent und DeepSWE mit 85 Prozent teurere Spitzenmodelle übertrifft. Der Kern steht unter der Apache-2.0-Lizenz auf GitHub. Die Desktop-App gibt es vorerst nur für macOS. Fugu Max v2 bleibt proprietär."
   },
   {
    "titel": "Vibe-Coding ist das letzte Aufbäumen vor dem großen App-Sterben",
