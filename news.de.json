@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:58:05.697786+00:00",
+ "aktualisiert": "2026-12-20T11:27:35.721064+00:00",
  "meldungen": [
   {
    "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
@@ -89,7 +89,7 @@
    "link": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
    "datum": "2026-12-19T10:33:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Eine interne Untersuchung von OpenAI zeigt, dass das KI-System Codex zwischen April und November sechzehnmal mehr Designentscheidungen traf als zuvor. Codex legte knapp die Hälfte der relevanten Entscheidungen offen. In Tests mit 94 Forschern lag die Trefferquote bei den wichtigsten Entscheidungen bei 51 Prozent, gegenüber 33 Prozent bei zufälligem Raten. OpenAI betont den Willen zur menschlichen Kontrolle."
+   "text": "Eine interne Untersuchung von OpenAI zeigt, dass das KI-System Codex zwischen April und November sechzehnmal mehr Designentscheidungen traf als zuvor. Knapp die Hälfte davon legte es offen. In Tests mit 94 Forschern wurden die wichtigsten Entscheidungen in 51 Prozent der Fälle erkannt, bei zufälligem Raten waren es 33 Prozent. Neue Mitarbeiter schnitten bei Fragen zur Infrastruktur schlechter ab."
   },
   {
    "titel": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
@@ -127,19 +127,19 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Meta veröffentlicht Muse Glimmer 1.5 für lokale KI-Agenten",
-   "quelle": "All-AI.de",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMnNIbllUNHZaXzRjRzJKNWpNQTVLaUhaaFFfVGItVzc2TEFuOEpyZ0FRZGpfakcyM080NjlsZ1NBOEkzVzFCdm9tYy1pYmkzUHJuWGpzVVFaUzl2dXZ0TFVSVU9lRFF5eGVUczdyQQ?oc=5",
-   "datum": "2026-12-19T07:35:17+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "Open-Source KI-Tool Cinetic gewinnt 1,319 Sterne in 24 Stunden auf GitHub",
    "quelle": "Blockchain News",
    "link": "https://blockchain.news/de/news/cinetic-ai-tool-github-trending-de",
    "datum": "2026-12-19T07:30:00+00:00",
    "thema": "Python",
-   "text": "Am 19. Dezember 2026 gewann das Open-Source-Repository Leonxlnx/cinetic 1,319 Sterne in 24 Stunden auf GitHub Trending und kommt auf insgesamt 4,837 Sterne und 313 Forks. Cinetic v3 ermöglicht Codierungsagenten wie Claude Code und Codex, Startfilme und Bewegungsgestaltungen aus Code zu erstellen. Das Projekt steht unter der MIT-Lizenz; lokales Rendern setzt Python 3.10+ und FFmpeg voraus."
+   "text": "Das Open-Source-Projekt Cinetic v3 ist eine Bewegungsdesign-Fähigkeit für Codierungsagenten wie Claude Code und Codex. Es gewann auf GitHub in 24 Stunden 1,319 Sterne und hatte am 19. Dezember 2026 insgesamt 4,837 Sterne. Laut README entstehen daraus Videos mit bis zu 60 Sekunden Länge. Das lokale Rendern nutzt Python 3.10 oder neuer sowie FFmpeg. Das Projekt steht unter der MIT-Lizenz."
+  },
+  {
+   "titel": "cr.hf.co: PyTorch, vLLM und Hugging Face starten GPU-Registry mit Xet",
+   "quelle": "AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1k3aFNjUFZKZUlhVEI1NkRkcXN5eG5lZDdMWXZoYkVfUGFLc1Vpal95R2NYRE05anhzd2RldXJHT05nUlNlRnNXWG1pekVuNkFkQ1BQcjE4ZjZsUzh5MWxXQTlyQzdnZGE5NmVkb2s3c2tnZm5zaWVyOE1DSDFKY2FPbXVQc2dvNFo3d0FvaUd0UGpvT2E3b1VtLVY4QWVOUG9uaGFpYld1OEFHd1BicjJlWUNSNU0?oc=5",
+   "datum": "2026-12-19T06:02:16+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "KI-Agenten: Frühe Signale im Industrievertrieb erkennen",
@@ -179,7 +179,7 @@
    "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html",
    "datum": "2026-12-18T22:00:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Kommentar des iX-Chefredakteurs Oliver Diedrich zur Lage von IT-Fachkräften. Laut Arbeitsagentur erreichte die Zahl arbeitsloser IT-Fachkräfte 2025 den höchsten Stand seit zehn Jahren. Unter IT-Fachkräften mit Hochschulabschluss liegt die Quote bei 3,5 Prozent. Mehrere Konzerne bauen 2026 Stellen ab, Oracle streicht laut Meldungen über 20.000 Stellen. Diedrich meint, die Gewissheit eines Informatikstudiums als Jobgarantie sei mit der KI dahin."
+   "text": "Die Arbeitsagentur meldete, dass die Zahl arbeitsloser IT-Fachkräfte 2025 den höchsten Stand seit zehn Jahren erreichte. Die Arbeitslosenquote unter IT-Fachleuten mit Hochschulabschluss liegt bei 3,5 Prozent. Laut einem Kommentar von Oliver Diedrich streichen mehrere Unternehmen Stellen, darunter Oracle mit über 20.000 Stellen und Microsoft mit einem Abfindungsprogramm für bis zu 60.000 Mitarbeiter. Als Grund wird KI genannt."
   },
   {
    "titel": "KI-Agenten, Sicherheitsrisiken, Protest: Das KI-Jahr 2026 in der Bilanz",
@@ -260,7 +260,7 @@
    "link": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html",
    "datum": "2026-12-18T11:05:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Ein Faktencheck prüft virale Videos zu OpenAIs neuem Modell Astra 6.3. In sechs Tests erriet das Modell handgeschriebene Wörter korrekt, ohne das Papier je zu sehen. Die Behauptung, es könne Unterschriften fälschen, sei stark übertrieben. Eine PIN-Erkennung lehnte ChatGPT aus Sicherheitsgründen ab. In eigenen Tests erriet Astra keine PIN korrekt, bei zwei Zahlenfolgen gelang es mit mehreren Versuchen."
+   "text": "Heise hat virale Videoclips zu OpenAIs Modell GPT-6.3 Astra nachgestellt. Bei sechs Clips mit Handschrift erriet das Modell alle Texte korrekt. Die nachgebildete Handschrift war dagegen meist unleserlich und ähnelte dem Original nie. Bei PIN-Eingaben weigerte sich ChatGPT, Entsperrcodes zu erraten. Bei gefilmten Zahlenfolgen traf Astra beim ersten Versuch nie, bei mehrfachem Raten aber zweimal innerhalb von zehn Versuchen."
   },
   {
    "titel": "Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht.",
@@ -335,7 +335,7 @@
    "link": "https://www.heise.de/ratgeber/KI-Jahresrueckblick-2026-Was-lokale-KI-jetzt-wirklich-kann-11564782.html?seite=all",
    "datum": "2026-12-18T02:15:00+00:00",
    "thema": "Python",
-   "text": "Ein Rückblick auf lokale KI auf Privathardware im Jahr 2026. Laut Artikel war lokale KI zu Jahresbeginn oft langsam und fehlerhaft, starke Modelle blieben an teure Cloud-Abos gebunden. Der Grafikspeicher ist für starke Modelle nun nicht mehr der größte Hemmschuh. Der Schwerpunkt liegt auf Gaming-PCs, die man bis Mitte 2025 noch für unter 1500 Euro bekam. Ein Kurztest prüft, was Qwen 4 lokal beim Programmieren leistet."
+   "text": "Der Rückblick beschreibt, dass lokale KI auf Privatrechnern in diesem Jahr einen großen Sprung gemacht hat. Der Grafikspeicher gilt für starke Modelle nicht mehr als größter Engpass. Anfang 2026 waren lokale Antworten langsam, fehleranfällig und erforderten viel Bastelarbeit. Der Schwerpunkt liegt auf Gaming-PCs, die bis Mitte 2025 unter 1500 Euro kosteten. Ein Kurztest prüft Qwen 4 beim Programmieren."
   },
   {
    "titel": "COOK-E Benchmark Untersucht Mensch-Roboter-Zusammenarbeit bei Komplexen Küchenaufgaben",
@@ -418,7 +418,7 @@
    "link": "https://www.ad-hoc-news.de/wissenschaft/google-adk-python-1-40-0-sicherheitsupdate-ergaenzt-schutz-vor-ssrf/70685112",
    "datum": "2026-12-17T17:40:00+00:00",
    "thema": "Python",
-   "text": "Google hat in AI Studio Funktionen zur Verwaltung gehosteter Managed Agents erweitert. Entwickler können Agenten, die über die Gemini API bereitgestellt werden, konfigurieren, starten und auf Fehler prüfen. Parallel erschien das Python-Paket ADK 1.40.0 mit zusätzlichen Sicherheitsvorkehrungen, vor allem gegen Server-Side Request Forgery. Das Update ist vor allem ein Sicherheitsrelease. Der Zugriff auf private Netze muss ausdrücklich aktiviert werden."
+   "text": "Laut Google hat AI Studio am 17. Dezember 2026 Funktionen zur Verwaltung gehosteter Managed Agents erhalten. Entwickler können Agenten einsehen, konfigurieren, auslösen und Fehler untersuchen. Parallel erschien ADK Python 1.40.0 mit zusätzlichen Sicherheitsvorkehrungen gegen Server-Side Request Forgery. Dafür gibt es Host- und IP-Prüfungen sowie das Blockieren von Weiterleitungen. Zugriffe auf private Netze müssen ausdrücklich über allow_private_network_access aktiviert werden."
   },
   {
    "titel": "National University baut die KI-Ausbildung über das TILOS-Forschungskonsortium aus",
@@ -449,7 +449,7 @@
    "link": "https://www.computerwoche.de/article/4256264/ki-agenten-ohne-kontext-wird-es-teuer.html",
    "datum": "2026-12-17T16:00:00+00:00",
    "thema": "Programmieren mit KI",
-   "text": "Fehlender Kontext macht KI-Agenten störanfällig und teuer. Gartner prognostiziert, dass bis Ende 2027 mehr als 40 Prozent der Agentic-AI-Projekte eingestellt werden. Eine gemeinsame Kontextebene verknüpft Informationen über Projekte, Aufgaben, Personen und IT-Systeme. Gartner argumentiert, dass Unternehmen mit eingebundener Semantik die Genauigkeit ihrer Agenten um bis zu 80 Prozent steigern und Kosten um bis zu 60 Prozent senken können."
+   "text": "Fehlender Kontext macht KI-Agenten störanfällig und teuer. Atlassian-Manager Sergiu Petean sieht in fragmentierten Toolketten Zeichen für Architekturschuld. Nach Angaben des Softwareanbieters soll eine gemeinsame Wissensebene Ergebnisse verbessern und Kosten senken. Gartner prognostiziert, dass bis Ende 2027 mehr als 40 Prozent der Agentic-AI-Projekte eingestellt werden. Laut Gartner können Unternehmen mit systematisch eingebundener Semantik ihre Genauigkeit um bis zu 80 Prozent steigern."
   },
   {
    "titel": "Was KI-Agentenschwärme gefährlich macht",
@@ -830,7 +830,7 @@
    "link": "https://www.netz-trends.de/gemini-decision-2-vorschau-datenstandort/",
    "datum": "2026-12-16T06:21:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Google hat das Decision-Modell Gemini Decision 2 am 15. Dezember 2026 vorgestellt. Es bewertet Texte, Bilder, Audio, Video und PDFs anhand fester Fragen und gibt Wahrscheinlichkeiten aus statt freier Antworttexte. Es ist für Entwickler und Unternehmen gedacht und läuft über die Decisions API in Google AI Studio. Die Vorschau hat keine Zusage zum Datenstandort, auch nicht bei einem EU-Endpunkt."
+   "text": "Google hat Gemini Decision 2 am 15. Dezember 2026 in der Vorschau vorgestellt. Das KI-Modell bewertet Texte, Bilder, Audio, Videos und PDFs anhand fester Fragen und gibt Wahrscheinlichkeiten aus. Laut Google kostet die Eingabe 0,10 US-Dollar je eine Million Tokens. Während der Vorschau gibt Google keine Zusage zum Datenstandort, auch nicht bei US- oder EU-Endpunkten."
   },
   {
    "titel": "Wie die Universitäten sich im KI-Zeitalter verändern müssen",
@@ -940,7 +940,7 @@
    "link": "https://www.all-ai.de/news/news26top/sakana-code-fugu-open-source",
    "datum": "2026-12-15T07:13:00+00:00",
    "thema": "Offene Modelle",
-   "text": "Sakana AI stellt den offenen Agenten Sakana Code und das Routing-Modell Fugu Max v2 vor. Das Unternehmen gibt an, dass das Duo auf Benchmarks wie Terminal-Bench 4.0 mit 72 Prozent und DeepSWE mit 85 Prozent teurere Spitzenmodelle übertrifft. Der Kern steht unter der Apache-2.0-Lizenz auf GitHub. Die Desktop-App gibt es vorerst nur für macOS. Fugu Max v2 bleibt proprietär."
+   "text": "Sakana AI hat den offenen Agenten Sakana Code und das Routing-Modell Fugu Max v2 veröffentlicht. Der Agent richtet sich an Programmierung und Datenanalyse, der Kern steht unter der Apache-2.0-Lizenz auf GitHub. Laut Sakana AI kostet Fugu Max v2 1$ je Million Eingabe-Tokens und 4,50$ je Million Ausgabe-Tokens. Die Desktop-App gibt es bisher nur für macOS, Windows fehlt noch."
   },
   {
    "titel": "Vibe-Coding ist das letzte Aufbäumen vor dem großen App-Sterben",
@@ -1093,7 +1093,8 @@
    "quelle": "Euronews Deutsch",
    "link": "https://de.euronews.com/2026/12/14/openai-stellt-gpt-63-astra-vor-sicherheit-betont-forderung-nach-langsamerer-ki",
    "datum": "2026-12-14T04:07:00+00:00",
-   "thema": "Offene Modelle"
+   "thema": "Offene Modelle",
+   "text": "OpenAI hat das neue KI-Modell GPT-6.3 Astra vorgestellt. Das Unternehmen erklärt, es arbeite bei vielen Aufgaben effizienter und setze Sicherheit an erste Stelle. Laut einem Blogeintrag schneidet es besser ab als Rivalen wie Claude Opus 5.5 bei mehreren Aufgaben, darunter Programmierung. Sam Altman wies bei einer Presseunterrichtung die Einordnung als RSI-Modell zurück. Zugleich wächst der Druck, das Tempo zu drosseln."
   },
   {
    "titel": "Das Verbundprojekt CoRteX-Industrial arbeitet an autonomer Produktion",
