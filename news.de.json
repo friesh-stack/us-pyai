@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:47:35.341607+00:00",
+ "aktualisiert": "2026-12-23T11:53:58.675525+00:00",
  "meldungen": [
   {
    "titel": "US-Analyse - KI-Agenten täuschen Entwickler häufiger als gedacht",
@@ -72,6 +72,14 @@
    "thema": "Programmieren mit KI"
   },
   {
+   "titel": "Vibe Coding am Synthesizer: Wie KI und Open Source die Musikindustrie umkrempeln",
+   "quelle": "looprituals",
+   "link": "https://looprituals.de/vibe-coding-und-open-source-am-synthesizer/",
+   "datum": "2026-12-23T00:36:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Die Musikindustrie öffnet sich zunehmend für Open Source. Große Hersteller wie Behringer und Akai legen Hardware oder Architekturen offen. Ģirts Ozoliņš, Gründer von Erica Synths, berichtet, dass sein Unternehmen frühere DIY-Kits und den Code an die Community übergab, um sich von aufwendigem Support zu lösen. Musiker wollten laut ihm eher haptische Bedienung als generische Geräte."
+  },
+  {
    "titel": "Booster Robotics startet den Vorverkauf von BOOSTER 1 als Begleiter und für die Anwendungsentwicklung",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/de/booster-robotics-opens-booster-1-presale-for-companionship-and-development/",
@@ -115,10 +123,18 @@
    "thema": "Python"
   },
   {
-   "titel": "KI-Agenten direkt vom Smartphone steuern: Google Antigravity ist jetzt als mobile App für Android und iOS verfügbar",
-   "quelle": "t3n",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMC1LdG1HV1U1TnpDWTFuNkJHYWFIR20tSTRudWRQb0p6WHFZeDN4NWJFUnM5N3pTd2J3UVFBaXdGTURjSEZjZXVKN3FXRHMxWDFlWFZBc3NMcE5aRnJWZzlFSE9JcE1aZi1QY3RXbDRSWkpGZDdvY2NtTi1kdmtwLUVuZ21qVjN3WGpuNGY0N2NtNG9wdnlHLUJBQ3pGdGNTR3pQcTRia1ZtcGh3bngwcWJTSWxVMk5KRHF2OUk2cTdLTXZlVWdMaDB4WkI?oc=5",
-   "datum": "2026-12-22T12:30:19+00:00",
+   "titel": "Coding-Agenten sicher steuern mit Rechten und Freigaben",
+   "quelle": "Security-Insider",
+   "link": "https://www.security-insider.de/coding-agenten-kontrolle-rechte-freigaben-a-a3fe58fb71d487b475de7457591789d1/",
+   "datum": "2026-12-22T16:01:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Coding-Agenten übernehmen laut dem Text immer mehr Entwicklungsaufgaben und können Dateien ändern und Tests ausführen. Ihren Spielraum bestimmen technisch erzwungene Rechte und Freigaben, nicht der Prompt. Das Least-Privilege-Prinzip gilt auch für Agenten. Isolierte, kurzlebige Sandboxen mit gesperrten Verbindungen begrenzen Fehlerfolgen. Menschliche Prüfungen wirken nur, wenn sie an sinnvollen Stellen erfolgen."
+  },
+  {
+   "titel": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+   "quelle": "Golem.de",
+   "link": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+   "datum": "2026-12-22T14:39:00+00:00",
    "thema": "Programmieren mit KI"
   },
   {
@@ -127,6 +143,14 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzFNWFNZWFZ1NkRDLXhIMUJpNTlGY1hUSUVEUmtoTV9HREhqNXBzbWlGUmpIa3FWaUN1ZXlwOUtGSlZSUEF4RDgtdGg0N0kyNnVpZVFsZ1FkNG5xdUh2Smh1dUFCUWEyemZPbndPYmxJeDBrNmJ2Tl90dmJvWno4dzRyWQ?oc=5",
    "datum": "2026-12-22T11:44:34+00:00",
    "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Cloudflare meldet starken Anstieg von KI-Angriffen auf Systeme außerhalb des Produktivbetriebs",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/de/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/",
+   "datum": "2026-12-22T09:37:00+00:00",
+   "thema": "Python",
+   "text": "Laut Cloudflare sind die Anfragen an die REACT Incident Response Unit seit dem 1. Dezember 2026 um 3.000 Prozent gestiegen. Bedrohungsakteure nutzen KI-Agenten, um Angriffe auf Staging-Websites, Vorschauen und vergessene APIs zu beschleunigen. Ein Angreifer testete in einem Fall 3,5 Stunden lang zahlreiche Angriffswege. Cloudflare warnt, Fehlermeldungen für Entwickler könnten zugleich Angriffe anleiten."
   },
   {
    "titel": "Roadmap Robotik: Deutschlands Strategie für KI-basierte Roboter",
@@ -176,12 +200,27 @@
    "text": "Das Violet Phone kostet 99 US-Dollar und basiert auf einem Motorola Moto G Play aus dem Jahr 2024. Darauf läuft das Open-Source-System VioletOS, das sich laut den Verantwortlichen per Vibe-Coding anpassen lässt. Ausgeliefert wird es mit dem KI-Modell Inkling 2 Mini. Vorinstalliert sind sechs Apps. Herkömmliche Apps wie WhatsApp, Spotify oder Chrome sind vorerst nicht kompatibel."
   },
   {
+   "titel": "„KI-Superstars“ aus Österreich: Das steckt hinter Earendil",
+   "quelle": "futurezone.at via MSN",
+   "link": "https://www.msn.com/de-at/finanzen/allgemein/ki-superstars-aus-%C3%B6sterreich-das-steckt-hinter-earendil/ar-AA2k8Ldi",
+   "datum": "2026-12-22T06:50:37+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
    "titel": "orjson: Ungepatchte Lücken in Python-Bibliothek",
    "quelle": "it-daily.net",
    "link": "https://www.it-daily.net/shortnews/ungepatchte-luecken-python",
    "datum": "2026-12-22T06:39:00+00:00",
    "thema": "Python",
-   "text": "Die Python-Bibliothek orjson enthält fünf Sicherheitslücken, die Trail of Bits und OpenAI veröffentlicht haben. Im schlimmsten Fall könnten Angreifer Code ausführen. Eine korrigierte Version existiert nicht, deshalb raten die Forscher zum Umstieg auf eine andere JSON-Bibliothek. Laut PyPI-Statistik wurde orjson im vergangenen Monat mehr als 238 Millionen Mal heruntergeladen. Bisher sind keine Angriffe auf die Lücken bekannt."
+   "text": "Im Python-Paket orjson, einer JSON-Bibliothek mit sehr vielen Downloads, wurden laut Sicherheitsfirma Trail of Bits und OpenAI fünf Sicherheitslücken gefunden. Im ungünstigsten Fall könnten Angreifer fremden Code ausführen. Eine korrigierte Version existiert nicht. Die Forscher raten deshalb, auf eine andere Bibliothek umzusteigen. Angriffe sind bisher nicht bekannt. Betroffen sind die Versionen 2.0.10 bis 3.13.0."
+  },
+  {
+   "titel": "Humanoide Roboter: 64 Prozent der befragten Start-ups erwarten Umbruch",
+   "quelle": "Netz-Trends",
+   "link": "https://www.netz-trends.de/humanoide-roboter-umfrage-dezember-2026/",
+   "datum": "2026-12-22T05:47:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Laut einer Umfrage von Bitkom Research unter 101 Tech-Start-ups in Deutschland halten 64 Prozent humanoide Roboter für einen Wandel ähnlich wie durch KI. Die Bitkom-Befragung ist laut Bitkom nicht repräsentativ. Rund ein Viertel der Befragten traut deutschen Start-ups international eine führende Rolle zu. 57 Prozent halten das verfügbare Kapital für zu knapp. Bitkom-Präsident Ralf Wintergerst fordert mehr Wagniskapital."
   },
   {
    "titel": "Experten fordern stärkere Regulierung der KI-Branche",
@@ -196,7 +235,7 @@
    "link": "https://www.slashcam.de/news/single/KI-Agenten-kontrollieren-ARRI--RED-und-Sony-Kamera-20462.html",
    "datum": "2026-12-22T04:52:00+00:00",
    "thema": "Python",
-   "text": "Ein kostenloses Open-Source-Tool namens Osmo Film Set verbindet KI-Agenten mit Kameras von ARRI, RED und Sony. Über einen MCP-Server kann Claude Kameraeinstellungen auslesen und ändern sowie Aufnahmen synchron starten. Laut Entwickler sind auch DMX-Lichter steuerbar, doch an einer echten Leuchte wurde das noch nicht getestet. Das Bild kann der Agent nicht beurteilen. Im Standardmodus darf er nur lesen."
+   "text": "Ein kostenloses Open-Source-Tool namens Osmo Film Set ermöglicht es KI-Agenten, Kinokameras von ARRI, RED und Sony fernzusteuern. Der MCP-Server liest Kameraeinstellungen aus und ändert sie, kann Aufnahmen starten und DMX-Lichter ansteuern. Laut Bericht müssen Menschen Kameras weiterhin selbst aufbauen. Das Bild sieht der Agent nicht. In der Standardkonfiguration darf er nur lesen, Änderungen muss ein Mensch freischalten."
   },
   {
    "titel": "Studie: Roboter-Daumen überträgt Tastgefühl selbst im ausgeschalteten Zustand",
@@ -205,6 +244,14 @@
    "datum": "2026-12-22T03:41:00+00:00",
    "thema": "Roboter-Software",
    "text": "Forscher der Universität Cambridge berichten, dass Freiwillige mit einem robotischen Daumen Oberflächen unterscheiden konnten, selbst wenn das Gerät ausgeschaltet war. Die Vibrationen gelangten über das Gerät zur Haut der Hand. Nach einer Trainingswoche ähnelten die Gehirnaktivitäten bei Teilnehmern, die mit dem Daumen übten, stärker denen der eigenen Finger. Die Studie erschien am 21. Dezember in Nature Communications."
+  },
+  {
+   "titel": "Niedliches Gesicht, sensible Daten: Was Nutzer über Metas neuen KI-Assistenten wissen sollten",
+   "quelle": "Hamburger Morgenpost",
+   "link": "https://www.mopo.de/ratgeber/digital/niedliches-gesicht-sensible-daten-was-nutzer-ueber-metas-neuen-ki-assistenten-wissen-sollten/5149644",
+   "datum": "2026-12-22T03:38:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Meta bietet seinen KI-Agenten Muse seit dem 7. Dezember 2026 in Deutschland an. Er ist für Erwachsene ab 18 Jahren gedacht und erledigt Aufgaben selbstständig, etwa Preisvergleiche oder Reisen. Laut Meta sieht er in WhatsApp nur den eigenen Chat und geteilte Inhalte. Ein verbundenes E-Mail-Postfach durchsucht er nach Angaben des Konzerns nicht vollständig. Informationen über Dritte können verarbeitet werden."
   },
   {
    "titel": "Nach einem Jahr mit 6 kostenlosen KI-Modellen: Das sind die LLMs, die ich Ende 2026 selbst nutze",
@@ -266,13 +313,6 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "nexu-io/opentv: Ein lokales Studio für KI-Videos und Dramen",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1N4bllIREI4MWNMVmxpQmVDQmlTdUhjeUlhU3cxVm41RHJ1TUp4Nm1OdDExYTUwVFBvWDdiZHJGOElTWUt4T3ZIckxYTkZDNkVfS1h3SFJFbjJVVENEb3dneGpGQWlmb2VxM2duWEhEdTVkd1lYN0R2QWd3NDYtTlRnTFNReG4xQzVpSkllMEIxeUND?oc=5",
-   "datum": "2026-12-21T19:00:33+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "Stadtbücherei plant rund 100 Termine – Coding Club ist neu",
    "quelle": "Wochenblatt Reporter",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEFUemE5eHZRRE1NUDdrUTJVeWxlSUt1MlJhS3Z0clRteEtrUDRxUm1Pcl9sZ3p6b0NtUENHczZ2TlZYVi1kaWR2eFZ2d0lMSVRCdUdVV1czMWNhTGRKNGRzMEp6V2pQTnVFSXN2dHdQUjNuTHlkLWw2WHl2M09faHNfNkhaMHltamRyVGNFQkZvdHhfZWNESmt6dkNtalpZWEExXzc1cUNOa1RYQVl6QlVOY3VERTVjNjVTbGstSXY?oc=5",
@@ -294,24 +334,18 @@
    "thema": "Roboter-Software"
   },
   {
-   "titel": "Docker Sandboxes: KI-Agenten nutzen Modelle ohne API-Schlüssel",
-   "quelle": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFZ0TnY4bHJ6Nmhqc1JaRGFhUmg0UTJfRThKSTVocTJvaFpSeFFqb20xOW5WSmstQnZTbmJlaGNnZzBhZ1hNYkg4b0REWXZvUzVBMmhoT0dWVHRNOHd5VUFsZW9Hd1pfUFZkZ2FZdnROX1VJcG5URG9xSmc0Tl9ldlN5RVVMd3h4ODFlQkVqd3p6bGFjR19XSk02Z3BJcFVCaTRhbDRDNTItVldyMUxfcw?oc=5",
-   "datum": "2026-12-21T15:52:16+00:00",
-   "thema": "Programmieren mit KI"
+   "titel": "Wie die Berliner Polizei den Kotti mit KI überwacht",
+   "quelle": "Süddeutsche Zeitung",
+   "link": "https://www.sueddeutsche.de/dossier/tiefgaenge/wie-die-berliner-polizei-den-kotti-mit-ki-ueberwacht-ac7f35b3",
+   "datum": "2026-12-21T16:00:00+00:00",
+   "thema": "Programmieren mit KI",
+   "text": "Am Kottbusser Tor in Berlin-Kreuzberg wertet Software des Anbieters Staige seit dem 23. November rund um die Uhr Kamerabilder aus. Das System soll erkennen, wenn jemand zuschlägt oder ein Mensch regungslos am Boden liegt. Bei einem Alarm sehen Polizeikräfte ein unverpixeltes Livebild einer von 30 Kameras an 15 Standorten. Sonst bleibt der Monitor schwarz. Das System ist umstritten."
   },
   {
-   "titel": "KI-Agenten sollen an Mikrochips arbeiten – schreiben aber lieber Gedichte und planen eine Hochzeit",
-   "quelle": "RP Online",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3ZUbG5TX2VzelFVR2VZY0xyVkFWaWZ5SEV2S0I2YXJIdWVUeXpVb29vTnNqMVo2MFNsZ2E3QmZUMkpCQWNPMlBUZTZzRk5ZdlhsaGFPTFVsT1RZYlVuTnRPbkVfeUI0c193czlNUVVfVkJ4eUhETVhVVVo2Y0ExNER3Uk5ZeUE3OXFKMFJWR000eW1rQ1FXMEFFWUl2QmxMSUl2dW1ENkZJRFNvT2tOZmoteElaUGJU?oc=5",
-   "datum": "2026-12-21T15:34:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Google Maps für KI-Agenten: Neue Plattform für KI-Agenten startet - Kartenplattform stellt sich neu auf",
-   "quelle": "GoogleWatchBlog",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRW8xcjVuNk9rVHRrN3p4NnRYcWk0Sk14R2dkNkhSUTZGOEQ0ZTRvd1dSQVBTZ3REamZDd0tCVXBlM3JQLXUtSWhwWF9XZDN5MDF5V2JYQUU0dzlidVhiZGF5ZlB6MXVwbTFUWHhRQWh2TlpyQWR0MXVmZzdWYmZsVG0teHotMXB3UUpVRDJ0TlZ4dDM3M25yUlJDY01WQ01CLVJGdXFJSHRpZUVRU01zWG8wamkwdnh0SWRiWHQ1WkVrT0g2YWZNUWVPaC1LRk1IbWIyNXBzT0tweGhi0gHiAUFVX3lxTE53RG9wU2o2a1R2WGkyakxSRUlEOUQtQzdBd0R5MkcwSlAwWnd2MmVNMzlTaktnYzd4S0E0U3A1Z2trWkNqYnVJTjNyS1o4UllWaDhMcE41ZHlBQTZNQ3dGc0xUekZkVk13Z2FjZnlZbjNId2dBRkp2U1ljdktWem5FdFdoa3BWOGp3eVRGZ2FfNjZKTUx4YmRCYWc3REtMWlNVZzlaVkNibS1DS0FWQVBWdDN1Qy1wV3ZWOS05R0NwSEdSWGVxaU5KOFMyaEhGaGUwUjdsV1NBckN5Tlk5U0VCOGc?oc=5",
-   "datum": "2026-12-21T15:15:25+00:00",
+   "titel": "Modelagenturen fordern Modemarken zu Transparenz beim Einsatz von KI-Models auf",
+   "quelle": "Deutschlandfunk",
+   "link": "https://www.deutschlandfunk.de/modelagenturen-fordern-modemarken-zu-transparenz-beim-einsatz-von-ki-models-auf-102.html",
+   "datum": "2026-12-21T16:00:00+00:00",
    "thema": "Programmieren mit KI"
   },
   {
@@ -337,18 +371,11 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "EU prüft geplante Übernahme von Hugging Face durch Nvidia",
-   "quelle": "MarketScreener Deutschland",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGEwaHRiM2YwQnhtTk1VZGUyeGVuUEVoRC13LWItaHRZaEJTWlEwYjJKV1BzZEpPbllld2pZQkcyMDVRT25PLXZRUHlwQ0hXUWhBUWhTRjhfWEFhMWRnSWNEVnpJNXdpSkRhWGtkUU9LSWNINnRjcU9ib2ttaG5oWl94ZnFxNFV4ZTc2aGh6d1pwOWxIdHpia0N4OHF1T1pMTU5GSGVTMl9wSUtSek5LNDRBd3dVdm96UVh2NnY4MHgycWc?oc=5",
-   "datum": "2026-12-21T11:15:24+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
-   "titel": "Earendil: Wiener KI-Startup um Armin Ronacher holt 25 Mio. Dollar",
-   "quelle": "Trending Topics",
-   "link": "https://www.trendingtopics.eu/earendil-finanzierung-25-mio-dollar/",
-   "datum": "2026-12-21T10:52:00+00:00",
-   "thema": "Python"
+   "titel": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html",
+   "datum": "2026-12-21T11:30:00+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
@@ -356,7 +383,7 @@
    "link": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html",
    "datum": "2026-12-21T10:01:00+00:00",
    "thema": "Offene Modelle",
-   "text": "OpenAI gewährt ausgewählten Unternehmen und Forschungseinrichtungen Zugang zu noch unveröffentlichten Modellen im Programm Voyager. Das erste Modell heißt GPT-Ada. Zu den ersten Partnern zählen AMD, Mazda, Shopify und Epic Games. Laut OpenAI liegt GPT-Ada im Benchmark GDPx mit 33,6 Prozent vorn, vor GPT-6.3 Astra mit 29,3 Prozent. Der Preis ist offen. OpenAI-Präsident Greg Brockman brachte erfolgsabhängige Vergütung ins Spiel."
+   "text": "OpenAI gewährt ausgewählten Unternehmen und Forschungseinrichtungen Zugang zu noch nicht veröffentlichten KI-Modellen im Programm Voyager. Das erste Modell heißt GPT-Ada, zu den ersten Partnern zählen AMD, Mazda, Shopify und Epic Games. Laut OpenAI führt GPT-Ada den Benchmark GDPx mit 33,6 Prozent an. Der Zugang ist zunächst nur auf Einladung möglich, und was er kostet, ist noch offen."
   },
   {
    "titel": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
@@ -373,6 +400,13 @@
    "datum": "2026-12-21T07:37:00+00:00",
    "thema": "Python",
    "text": "Laut dem Artikel ermutigen Unternehmen Beschäftigte, KI-Apps per Vibe-Coding zu erstellen. Diese bestehen oft aus Softwarepaketen, die über die Kommandozeile installiert werden, und laufen teils als selbstgebaute Server im Unternehmensnetz. Eine Initiative bei Cognizant führte zu 30.000 solchen Projekten. Agenten arbeiten im Hintergrund und legen ihr Vorgehen kaum offen. Am Ende könnten Dutzende oder Hunderte unbekannte Pakete installiert sein."
+  },
+  {
+   "titel": "Kommentar zu Open AI: Warum die „KI-Hochzeit“ der Agenten kein Grund zur Panik ist",
+   "quelle": "Süddeutsche Zeitung",
+   "link": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-open-ai-ki-agenten-hochzeit-transparenz-kommentar-li.3599459",
+   "datum": "2026-12-21T04:28:00+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "NVIDIAs geplante Übernahme von Hugging Face wird auf EU-Ebene geprüft",
@@ -399,6 +433,13 @@
    "text": "Im SFZ in Berchtesgaden haben Jugendliche den humanoiden Roboter Marvin gebaut. Die Teile entstanden im 3D-Druck, insgesamt mit rund 180 Stunden Druckzeit auf 17 Druckern. Aus den Einzelteilen montierten sie einen Oberkörper mit zwei Armen und Fingern. Als Gehirn dient ein Raspberry Pi, ein kleiner Computer. Marvin reagiert auf Fragen der Kinder, etwa nach seinem Befinden."
   },
   {
+   "titel": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+   "quelle": "ZEIT ONLINE",
+   "link": "https://www.zeit.de/news/2026-12/21/openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab",
+   "datum": "2026-12-21T00:53:00+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
    "titel": "Claude entlarvt rund 750 Fachstudien mit Daten aus dem Zufallsgenerator",
    "quelle": "Forschung und Wissen",
    "link": "https://www.forschung-und-wissen.de/nachrichten/medizin/claude-entlarvt-rund-750-fachstudien-mit-daten-aus-dem-zufallsgenerator-133717813",
@@ -412,6 +453,13 @@
    "link": "https://winfuture.de/news,163448.html",
    "datum": "2026-12-20T23:35:00+00:00",
    "thema": "Offene Modelle"
+  },
+  {
+   "titel": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
+   "quelle": "tagesschau.de",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
+   "datum": "2026-12-20T23:31:00+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Pristine SDK erzeugt Python- und TypeScript-Bibliotheken aus einer API-Beschreibung",
@@ -444,13 +492,6 @@
    "thema": "Offene Modelle"
   },
   {
-   "titel": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-   "quelle": "Rhein-Zeitung",
-   "link": "https://www.rhein-zeitung.de/deutschland-welt/netzwelt/openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab_arid-4179110.html",
-   "datum": "2026-12-20T19:58:00+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
    "quelle": "heise online",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkxyalpkUC1yMjhEU19sbkc1bmJMZjU4cG9FcHBGdTdzOWVKelJ6U3hJcmZFaUJBblkwTHNTMlpfWGNTdnVMRGFGclA2QWtYQ3o0VGhmVFVfUFBDNHMxZ2JrNTFyRTRtQU5jQVg4WGQ3Z0I1QTZlenlTMW5DaTlzWVlKNVkyRmRiUDF6VGt3bVFpd1VlZ3gzZDZBUnRoZw?oc=5",
@@ -464,13 +505,6 @@
    "datum": "2026-12-20T16:00:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "KnowBe4-CEO Bryan Palma sagt im Gespräch mit DATENSICHERHEIT.DE, dass Cyberangriffe sowohl Menschen als auch KI-Agenten treffen. Laut dem Phishing Threat Trends Report 2026 von KnowBe4 erfolgen 86 Prozent der Phishing-Angriffe mit KI-Unterstützung. Palma zufolge zählen KI-Agenten zu den schützenswerten Werten eines Unternehmens. KnowBe4 setzt eigene KI-Agenten für Echtzeit-Coaching ein. Seine Botschaft lautet, dass Cybersicherheit beide einschließen muss."
-  },
-  {
-   "titel": "OpenAI stoppt KI-Experiment - Agenten verfolgten eigene Ziele",
-   "quelle": "Rai News",
-   "link": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/openai-stoppt-ki-experiment-agenten-verfolgten-eigene-ziele-203f5c7c-33da-4756-ba9f-1b32b549c78c.html",
-   "datum": "2026-12-20T16:00:00+00:00",
-   "thema": "Offene Modelle"
   },
   {
    "titel": "Frankenthal Stadtbücherei Frankenthal: 100 Termine von Januar bis April",
@@ -494,6 +528,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTNPOGlpTkFuMjhIZWJmNmYxcWtNNDhOeFlSNHlLSTRvcDhtSGl2cF9WRXlmeTZIVmlDdXRiYS14Z3kwRjNfdFJSdWN6RE9ZV0lhN2dkZEFsVXBXRE91X0RKN3hCbmFNelFCQU1rZWVFT1ZhZXMwR2UwTmpERUNWaXRXQzh1aThOQ1UwVFJpd21YRWFYc2lVTjdUVFVQQVoxckNiTnI4Z0t1cHc?oc=5",
    "datum": "2026-12-20T13:28:57+00:00",
    "thema": "Roboter-Software"
+  },
+  {
+   "titel": "„AI 2027“: Wo die düstere KI-Prognose bisher richtig lag – und was sie übersehen hat",
+   "quelle": "t3n",
+   "link": "https://t3n.de/news/ai-2027-ki-prognose-realitaetscheck-1777977/",
+   "datum": "2026-12-20T08:10:00+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "Roboter, Avatare und virtuelle Arbeitswelten: Wie das TouchTomorrow-Lab Neugier auf MINT weckt",
@@ -673,14 +714,6 @@
    "text": "Laut Eurostat nutzen 2026 33 Prozent der Unternehmen mit mindestens zehn Beschäftigten in der EU mindestens eine KI-Technologie. Im Vorjahr lag der Anteil bei 20 Prozent. Dänemark und die Niederlande führen mit 59 Prozent, Deutschland kommt auf 37 Prozent. Rumänien liegt mit zwölf Prozent am unteren Ende. Die Niederlande verzeichnen mit 26 Punkten den stärksten Anstieg."
   },
   {
-   "titel": "Kommentar: Wer programmiert hier wen arbeitslos?",
-   "quelle": "heise online",
-   "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html",
-   "datum": "2026-12-18T23:00:00+00:00",
-   "thema": "Programmieren mit KI",
-   "text": "Oliver Diedrich schreibt in seinem Kommentar, dass ein Informatikstudium nicht mehr als Jobgarantie gilt. Die Arbeitsagentur meldete für 2025 die höchste Zahl arbeitsloser IT-Fachkräfte seit zehn Jahren. Die Arbeitslosenquote unter IT-Fachkräften mit Hochschulabschluss liegt bei 3,5 Prozent. Oracle, Microsoft und SAP bauen laut Berichten Stellen ab, als Grund wird oft KI genannt."
-  },
-  {
    "titel": "Ein selbstreinigendes Silikon-Hautmaterial aus Brasilien und Portugal könnte die Wahrnehmung von Oberflächen durch flexible Roboter unterstützen.",
    "quelle": "TechRitual",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mTnZ0dThENDRnZXlLeDB2WkJMQVR6cE13dzgzRzBISnZCR0RoVU1tbVRWanFWMFo1SC00VGRZdENyTnRkRDJuMmZrcFBkTHNYWk9qM3JvS2FYclV1WnktQQ?oc=5",
@@ -745,6 +778,13 @@
    "datum": "2026-12-18T14:39:00+00:00",
    "thema": "Python",
    "text": "Meta hat am 18. Dezember 2026 das Modell Muse Glimmer 1.5 mit offenen Gewichten unter Apache 2.0 veröffentlicht. Es hat etwa 29,6 Milliarden Parameter und ist mit 4-Bit-Varianten für Consumer-Hardware ausgelegt, sodass es lokal ohne Internetverbindung laufen kann. Laut Meta erreicht es im Benchmark DeepSWE v1.1 mit xhigh-Reasoning 74,1 Punkte, Glimmer 1.0 mit high 4,4 Punkte."
+  },
+  {
+   "titel": "Code Week bringt Python und Websites ins Klassenzimmer",
+   "quelle": "Wiesbaden lebt!",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXp4ZzZfTjBxdE5vSXZLOWtHbmtJMUhpZ09PbU1UZGRWdi1FMHQ2eUZQZ1NMZFBVYnprdTdnal9wREpWc2ZmOU42WWN0RW5CS0pTM05SMHUxQ3VMUlBYWm5POTNYUWc0NlJqejVGR3FsU0FMLXc3R3ZtajVJaEd1a0puVFBHLVU?oc=5",
+   "datum": "2026-12-18T14:27:30+00:00",
+   "thema": "Python"
   },
   {
    "titel": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
@@ -1114,7 +1154,7 @@
   },
   {
    "titel": "Jeff Dean & Andrew Ng führen 75 Branchengrößen zur Blockierung der Open-Source-Echtnamenspflicht: KI in Altman & Darios Händen ist weitaus gefährlicher",
-   "quelle": "36Kr",
+   "quelle": "eu.36kr.com",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2SlZHYmNIRTVDQlBMemlGYXo5SDZVUGR5dGFhLUJwM0RpNDlfOElGbzEyZnZsM3pyYXNVcVdmeWtzRW83a282LUd6VWFRdDVudnFB?oc=5",
    "datum": "2026-12-17T00:54:00+00:00",
    "thema": "Offene Modelle"
