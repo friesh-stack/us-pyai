@@ -1,6 +1,151 @@
 {
- "aktualisiert": "2027-01-01T13:09:20.170708+00:00",
+ "aktualisiert": "2027-01-02T11:44:31.941594+00:00",
  "meldungen": [
+  {
+   "titel": "PewDiePie veröffentlicht Ajax, eine unzensierte KI für den eigenen PC",
+   "quelle": "Pasquale Pillitteri",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjY0bzlEUWdmVGdCaDJ2SW9ZbV9hanBZVm1JV3E1bXNicHM2UjRiaWlvV0otaUw4MWxmNFlkR2lqWTFlMWVucFhRVU9BS3NlZEJCeEVJX080bEdMc2owT0JncE9ZbmdQZjYtMG1SMDBzVU5sZkFEbnUzWnI0NXZIUXNwcTNxRFk0S2xYdVVYTi1nbVJSVEJVZ0h6aDNwTm9SUVc4SUdpX1pQelVxYnc?oc=5",
+   "datum": "2027-01-02T08:13:44+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Selbstfahrende Labore: Braucht die Forschung noch Menschen?",
+   "quelle": "Frankfurter Rundschau",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRm0wcDhNVVVhb2o0YzRDSmt4Wi14eWhzSVg2bFk0OWs5bEJ5NXZBdUszSXV2cHVNd1U2LUppTjduOGU0MEJUUW5CNDZuX2NCWE4tblJUYWJGelE0Q1hnczQzSC1RMVlqT3F1eUNrY1Fhc0wzeVczb053VVlDWHBMeTZkeHhycmNpLUJ3U3hkd0pQM0tQQUtTelpZbnYxVzhW?oc=5",
+   "datum": "2027-01-02T07:54:25+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Rednotes Dots-Modelle sammeln fast 11 Millionen Downloads auf Hugging Face",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbXZ3NVR2VzM3ZW5RRkJvdzl2YWUzQmpLRFhPQk93LURXU1Vxbm5sTXZFdlBPSVpabk5VcW83QW5pVTRzcWxqMlozQXhTRHZHWGRvLUhMcXFUaFpYVXNVMjRPQXdlSE95bm5neFNnNEpDY2ZDb3llS1FYMlpjVVNYamcwdGd5ZEgzQmtkQUFIZEpZMEhHbDBCYjEza1Y2Q0h1bnlBRWN2QUF5Zw?oc=5",
+   "datum": "2027-01-02T06:45:51+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Fast 50 % der Unternehmen sind in Bezug auf KI selbstzufrieden: Wer trägt die Verantwortung?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTZkSHVZNWhMeFlyZjVaYVRtZ0piNmp2MUFLeVV5N1dTbG1PQUh2M1NyU1RvMHBzN21pX0QzMDY5VnJuSnhUbnJNbWhhUjlnd1pVdDJvaTBFeUM5M2hvZ0dtaHRfZE1TSjdsVVotQWd2UkxfRGlWOUluenNydUxKdEU3Q24yLTJD?oc=5",
+   "datum": "2027-01-02T04:16:03+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "SPARTA ist ein Robotik-Agent, der auf dem Desktop läuft und Code für Roboter schreibt",
+   "quelle": "Forschung und Wissen",
+   "link": "https://www.forschung-und-wissen.de/nachrichten/technik/sparta-ist-ein-robotik-agent-der-auf-dem-desktop-laeuft-und-code-fuer-roboter-schreibt-133718772",
+   "datum": "2027-01-02T03:43:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Das Forschungsteam von Magenta Labs und mehreren US-Universitäten stellt SPARTA vor, einen Robotik-Agenten für den Desktop. Das System schreibt Programmcode, um Roboter zu steuern, und prüft ihn anhand von Kamerabildern. Es wurde nur in Simulationen mit verstärkendem Lernen trainiert. Laut den Forschern erreicht es im Test RoboDojo 52,1 Prozent und damit das Niveau von GPT-6 Astra."
+  },
+  {
+   "titel": "Chinas KI-Gesetzentwurf soll Haftung von Open-Source-Entwicklern begrenzen",
+   "quelle": "THE DECODER",
+   "link": "https://the-decoder.de/chinas-ki-gesetzentwurf-soll-haftung-von-open-source-entwicklern-begrenzen/",
+   "datum": "2027-01-02T03:04:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Chinas Parlament hat am 31. Dezember 2026 den Entwurf für ein KI-Gesetz veröffentlicht, zu dem bis zum 29. Januar 2027 Stellungnahmen möglich sind. Entwickler kostenloser offener Modelle könnten von der Schadensersatzpflicht befreit sein, sofern sie Funktionen und Risiken öffentlich erläutern. Vorsatz und grobe Fahrlässigkeit sind ausgenommen. Zentrale Urheberrechtsfragen beim KI-Training bleiben offen."
+  },
+  {
+   "titel": "Startseite Wirtschaft Unternehmen Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "quelle": "tagesschau.de",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "datum": "2027-01-02T00:59:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Fachleute diskutieren eine mögliche Robotersteuer. Der Roboterhersteller Dürr setzt in modernen Lackieranlagen auf KI zur Qualitätssicherung. Das Projekt CoRteX-Industrial wird mit rund 76 Millionen Euro gefördert. Fraunhofer-Experte Marco Huber berichtet von Überlegungen, Produktivitätsgewinne abzuschöpfen. Enzo Weber vom IAB hält eine solche Steuer für unnötig und schwer messbar."
+  },
+  {
+   "titel": "Open-Source-iPhone-Emulator verleiht Pokémon Emerald 3D-Grafik, erstellt von 2.200 KI-Agenten",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUkZzUndKOEFSTGpTN1dkazBzYjNwNU1CRHZoUFp6S2lKNWYwcUlrbnhydU5lM0FaQnhScEI2Qnk5VWxWWElYZ3kwUFdlSnVHUTFuOUZfRmtlREgza20wTzBRb21IemZfTzQ3MmdEOUlwWHZ1enA0RGhTeG92bXp1WVc0aUdLZDdaNjN4V3RTcmxwT2VQek11alg0ZFZLTHJwazBrZzlxMHNldl82dHNZdUJKU2x0Nk1Bc3htODlGOUtLZw?oc=5",
+   "datum": "2027-01-01T22:16:08+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "PewDiePie stellt lokales Sprachmodell Ajax-9B auf Hugging Face bereit",
+   "quelle": "Welt Stimme",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYTRSbXZ4OVh3azFGS1V4RjE2WlRuZ2lvM0NaVkU3bWJHTDVCeGV3eGRkQXZtTmREUUJ2NllXV3NYT2tTZkota1o3V0pHS1JUclZBakhPTndJQ1VfTXp0U0xsSl9mMzZsS0QtbWhEc1lsbWd6VWhsT2pkMHpva0F0eFZZUUpmX0c3M05LSUVfQW1BUEhKMnIwdlZUS2sweXhLYzBqVnVxUW4?oc=5",
+   "datum": "2027-01-01T21:50:49+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Alibaba-Team stellt offenen KI-Agenten SkyCUA für die PC-Steuerung in Echtzeit vor",
+   "quelle": "Welt Stimme",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV2lnVEdwdFoyNTNWV1hrQ3dnQzJVNDdwdTZEVTJkYU5QYUN1OTNxa3N3Qmx5dkpfQ3FmZ0ZBMEpkakduN1BWcGpUVUg2dEU1T3BCSkg5S1A5YlFxMUxTYUI3UGplZ01RdnFYak94OTdwSUxoaHVfcDN0UU1Uby0ycXdIQjFCaGQxOVFIT0ZDb1VfRVFuZUhnOU9Ud2FyVDl1NHE3eDZPNzZZdlNnSEQwbWQ2TXFxVTNXdGNv?oc=5",
+   "datum": "2027-01-01T21:25:41+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Python-Vorschlag für stabile Lesezugriffe soll Schreiben während des Lesens verhindern",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUNUTXU0bUgyYkxFX3prQmk2ZUdDaEY0eWVTcFN0ZkpmeUE4NWdHZFBNSDJVTndjSkVpTW1RXy1vakFmb2JTSlc4V0h5Rk1rMEFudU11RmMydk9EYW9NUEhxTkcxN0hodnhCQjNZQ1EtYXFVS01UaWtVS2d6TFYwbDNsNzYtN2c?oc=5",
+   "datum": "2027-01-01T20:44:00+00:00",
+   "thema": "Python"
+  },
+  {
+   "titel": "DreamOne lässt Robotermodelle mit generierten Videos dazulernen",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEJodDQ5UmhOaFoyVjkxc0RnNEZXSWdUR3U4NjJIbUgtTy1nck81VEthcklyWVFIT0VObHF2N0VIQjZqa09NeVVzUTQ4dnlOYjFZUG5UVkVYaXpDQVFlenh2T3hNZnd3dXhERThWdVlvVU9tVHNpZXM1blA0S0dVR0J1MFd4aV9pU3pJaVVpdw?oc=5",
+   "datum": "2027-01-01T18:44:39+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Humanoide Roboter: Wie nah ist der echte Einsatz im Alltag?",
+   "quelle": "WirtschaftsWoche",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnhQTzBJVGFvSVBUWlEwRVpiWkZ1MVg2X0ExZ0FnQUhFWEROeWJoV2dzTllzc1RCMzVJejRFMm9fWFNSX2ZOcXdGQW9QUFdsU2l4NXltR0JrR1pPWTJ1aUxId0lJcUNuSEJ4VG9lWVRkekRIV0hqSzdtSmI3VS1HNlQxLXZoa0xqNXY5VWYtOV9qVkV2ZmJXOGJHbm10YW1vakJYM21qNGdOMF9UTHdWbXJ2RVE?oc=5",
+   "datum": "2027-01-01T16:38:00+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
+   "titel": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
+   "quelle": "The Decoder",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOE1JQjhHdl85ODZLQ2VSLW81S0QyU2dFY2tmUDRTcWxXbmUzM1ctY1FBVWptYjdGakZjM1VtbjNPUmhnYXVGQjFlT3Nvalh2ZVNyYlZfWnd3WExaekJuNHBDbXNpR1ZSMjl1b3RJQ0ZSRlMwTjh3OHVxTC1XYWtQenFSVVkyZ3VsTEdKSGZ5c1lYSFJoM1VkczhFaFB4RjBXS08zaHZMcHpRT3djcWQ5S1lhNFZUUkowa2haNEtNVXNjZnRSTTB2b0gzY3R1MjdkUWtWQg?oc=5",
+   "datum": "2027-01-01T14:36:32+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Vier Menschen, 60 Tage: Neues KI-Modell fordert Tech-Giganten heraus",
+   "quelle": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0wyU0gzaDdKYlNGTm81SWpwcmtNaUs5b21xMlFBSDFrMzZ0SzlCS1JPVEhabkotVG85SEJ0MEhrQnJVM1FkbGVWdUU4Y2l1bjc5VHlPY19YVk9UdkRSakxDVUR3elFDdDQzOVkzcVR2WGx5LV9mckgyb1hOT3ItS29EM1R0aTA2YkYyb242R0FmYmRTTV9Vc2h0alpnc0ozYjFFLVhnR3pieHNsaHdnQzVlR3VIQVJnOXE4?oc=5",
+   "datum": "2027-01-01T14:28:41+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Cube Sandbox 1.0: Tencent Cloud startet Open-Source-Plattform für KI-Agenten",
+   "quelle": "AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWpLeS1RcDg0cXhVZDdQOHRfOXJDQ3R0R09tLUhobXlBS09vWHIxUG1scmxTdXpHNjFQODRLUzJnb0N5VGpPazRqTTBmcFRjUEk1YWVhbGhrWnY1RnRuMHRZOXJnZDlMMEhIZU9rUGgwNkZjOV9rS3YwUDRRQVZzV2dqZWVhM0pWQkp6R1hDcWQ5TzI2dGRRcy10WjNmd05hOGZjZHZFVGVQWGdJblFscVJTdXV1em53emR3MkFIekhva2c?oc=5",
+   "datum": "2027-01-01T13:01:53+00:00",
+   "thema": "Programmieren mit KI"
+  },
+  {
+   "titel": "KI entwirft für 50 Dollar in drei Tagen einen echten Chip",
+   "quelle": "Forschung und Wissen",
+   "link": "https://www.forschung-und-wissen.de/nachrichten/technik/ki-entwirft-fuer-50-dollar-in-drei-tagen-einen-echten-chip-133718700",
+   "datum": "2027-01-01T10:45:00+00:00",
+   "thema": "Python",
+   "text": "Die Sprachmodelle GPT-5.5 von OpenAI und Claude Opus 4.7 von Anthropic entwarfen laut einer Vorabveröffentlichung einen Chip an der Tsinghua-Universität. Der Entwurf dauerte drei Tage, der anteilige Abopreis lag bei rund 50 Dollar. Zwei Entwickler gaben Ziele vor und prüften jeden Schritt. Der in 28-Nanometer-Technik gefertigte Chip rechnete im Test fehlerfrei. Die Studie ist noch nicht von Fachkollegen begutachtet."
+  },
+  {
+   "titel": "Hugging Face ARD 1.0 macht Banyan für Agenten zugänglich",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX0RGdVRsQ3pjb24wMXNlRVNaM2V0Ykx6YV96QndCQW15UkFHNV9PUE1yTGY3ajhmM1NpcFA5MHI3QUxsWWNUUnQ4bGdNVVBtOEdINmFlTkxaT213ZmJTVFFxYlhZM1VRUVBjX3FNUnU5bDRsMnA3VVl5d3BwamU0WjFFTQ?oc=5",
+   "datum": "2027-01-01T09:47:16+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "Anthropic gab Claude-Chattitel weiter – was sie über private Gespräche verraten",
+   "quelle": "t3n",
+   "link": "https://t3n.de/news/anthropic-claude-chattitel-weitergabe-sift-1780306/",
+   "datum": "2027-01-01T09:39:00+00:00",
+   "thema": "Python",
+   "text": "Der KI-Anbieter Anthropic hat nach eigenen Angaben versehentlich Chattitel und Seitenadressen an den Dienstleister Sift übermittelt. Betroffen sein konnten Nutzer von Juni 2024 bis Dezember 2026 in allen Tarifen. Laut Anthropic erhielt Sift keine vollständigen Unterhaltungen. Ein Nutzer veröffentlichte eine Anfrage, in der ein Gesundheitsthema im Titel erkennbar war. Wer Claude Code ausschließlich über die Kommandozeile nutzte, war ausgenommen."
+  },
+  {
+   "titel": "Fabrikkollege und Haushaltshelfer – kommen jetzt die Humanoiden?",
+   "quelle": "WirtschaftsWoche via MSN",
+   "link": "https://www.msn.com/de-de/technik/k%C3%BCnstliche-intelligenz:/fabrikkollege-und-haushaltshelfer-kommen-jetzt-die-humanoiden/ar-AA2kK5vL",
+   "datum": "2027-01-01T08:38:00+00:00",
+   "thema": "Roboter-Software"
+  },
   {
    "titel": "China will Kontrollverlust bei KI per Gesetz verhindern",
    "quelle": "RND.de",
@@ -16,18 +161,19 @@
    "thema": "Programmieren mit KI"
   },
   {
+   "titel": "AI 2027: Experten sehen Jobverluste, humanoide Roboter und mehr",
+   "quelle": "Euronews Deutsch",
+   "link": "https://de.euronews.com/2027/01/01/ai-2027-experten-sehen-jobverluste-humanoide-roboter-und-mehr",
+   "datum": "2027-01-01T06:12:00+00:00",
+   "thema": "Roboter-Software",
+   "text": "Microsofts KI-Chef Mustafa Suleyman erwartet, dass KI bis August die meisten computerbasierten Aufgaben von Fachleuten übernehmen kann. Er betont, Aufgaben seien keine Jobs. Laut einer Financial-Times-Umfrage unter 193 Ökonomen erwarten 55 Prozent für 2027 nur geringe oder keine Nettoveränderung der Beschäftigung. Eine Stanford-Studie sieht junge US-Arbeiter in stark betroffenen Berufen deutlich hinter dem erwarteten Niveau, vor allem wegen langsamerer Einstellungen."
+  },
+  {
    "titel": "DBOS Transact ergänzt dauerhafte Python-Workflows auf Basis von Postgres",
    "quelle": "news.lavx.hu",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbjQ4VmotMm8wQmRYUFFKZER1NFFTRzZyOXVMRE05ZG1KdE84STBQak0xdlBZZ1RBNlQwU1pmQTFWdzl4cXhTY0twX0dTcXBvWGcyQjlKSE9HZk9xVVd2SmNxSHQyNVRwTVE5Z0MyZWdTOWV4OWJkNjRnNjF3SGRUWEJaLVR1R0FzdElfTlhGN0pLeDhhRmRIb3p5cE1xMXVBTjNaNFpqMA?oc=5",
    "datum": "2027-01-01T05:30:40+00:00",
    "thema": "Python"
-  },
-  {
-   "titel": "River-1-Base, das Open-Weight-Modell mit 2,66 Billionen Parametern von River AI",
-   "quelle": "Meteora Web",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEFSRFc1QzJHR1VtZWFoWkpQdUpWa0c5NnNxc2ZwalJ5dHVOdVBmd0NnSmozeVBwZ0x2QWFidnZpeVNKU0t4aF9UZlo5LVo1VWpiMGtqU0dUN2JqY25CNUp6eHI1UUpKczk5VTdTMlRKamVGOWdkRXJ0NVg2LXVxWkFSdkZSUV8wNWJlamdMV1VqR0syRUE?oc=5",
-   "datum": "2027-01-01T03:53:50+00:00",
-   "thema": "Offene Modelle"
   },
   {
    "titel": "Warum ähneln die Aktionäre von Roboterunternehmen immer mehr ihren Kunden?",
@@ -65,7 +211,8 @@
    "quelle": "derStandard.at",
    "link": "https://www.derstandard.at/story/3000000354594/kopie-auf-knopfdruck-kann-sich-bald-jeder-ein-gta-oder-photoshop-bauen",
    "datum": "2027-01-01T01:00:00+00:00",
-   "thema": "Python"
+   "thema": "Python",
+   "text": "KI-Agenten erledigen heute in Tagen Arbeit, für die früher Jahre nötig waren. Das Urheberrecht setzt Grenzen, doch die Klonwelle lässt sich kaum aufhalten. Ein Entwickler berichtete im Oktober auf einer Steam-Konferenz in Südkorea, man habe ihm mit einem KI-Klon gedroht, wie Inven Global schreibt. Für einen Klon reichen womöglich ein paar Tage und ein KI-Abo für etwa 20 Euro."
   },
   {
    "titel": "Künstliche Intelligenz 2027: Selbstverbesserung, Roboter und EU-Regeln prägen das Jahr",
@@ -111,11 +258,11 @@
    "thema": "Offene Modelle"
   },
   {
-   "titel": "AI Threat Tracker: Angriffe laufen vollautomatisch ab",
-   "quelle": "B2B Cyber Security",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY195bDdOdWxyMlB3ckdZQ290Z0Q5UlRzU1VqSnhWVTV5MmNCWW42VjVjZ2FtT3YxemVzQWxGU0FOVDRXc1N6ZFFDRHJJalg2YWhzNm9ndVlkOWhBdVNUY3JOOXNlNUZFTlUxM1REYkhyWHdVNHByeTFHV010MjYwYzkwX2lkTGp4ZWJN?oc=5",
-   "datum": "2026-12-31T14:20:42+00:00",
-   "thema": "Offene Modelle"
+   "titel": "Vorstellung und Realität von KI‑Sicherheit klaffen bei Anthropic immer mehr auseinander",
+   "quelle": "Der Standard",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZzhwX3hQQjd4YkFSV3VfTXI3MDJPZTdzbkVtcnZhaElTbWZCbUdvUkVhUHByYkVYelFBLU05SFA0M2ZjcmlBdHRRNUhuZ0RUZE1pdGE4MDJOdHpja21NNTE0R1ZEX3JEbk4wU04zTV9GN0lJbTlMbHZuNmZRTlgwakFQY3dpM29sTjUtZHZoSExMNHhzMWhqYjhIX1Y1ZC03UklkTWpIcUdKblRYdkN3LUoxVFJaMVdUcy11N1JSalQ1aXBhbkMxZHg0Z0VVM1E?oc=5",
+   "datum": "2026-12-31T16:00:00+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Hongyan MCP verbindet KI-Agenten lokal mit dem Browser",
@@ -151,7 +298,7 @@
    "link": "https://www.forschung-und-wissen.de/nachrichten/technik/teslas-roboter-spielen-fussball-ohne-menschliche-fernsteuerung-133718670",
    "datum": "2026-12-31T10:12:00+00:00",
    "thema": "Roboter-Software",
-   "text": "Tesla hat ein Video seiner dritten Optimus-Generation veröffentlicht. Die Roboter spielen Fußball, tragen paarweise ein Sofa und sortieren Lebensmittel. Nach Angaben des Herstellers laufen alle Szenen autonom ab, ohne Fernsteuerung, und stützen sich auf eigene Kameras und den Rechner im Roboter. Wie zuverlässig sie außerhalb der Vorführung arbeiten, lässt das Video offen. Frühere Vorführungen weckten Zweifel an menschlicher Hilfe."
+   "text": "Tesla hat ein Video seiner dritten Optimus-Generation veröffentlicht, in dem die Roboter Fußball spielen, paarweise ein Sofa tragen und Lebensmittel sortieren. Nach Angaben des Herstellers laufen alle Szenen autonom ab, ohne Fernsteuerung, und nutzen nur die eigenen Kameras und den eingebauten Rechner. Wie zuverlässig die Roboter außerhalb der Vorführung arbeiten, lässt sich daraus noch nicht ablesen."
   },
   {
    "titel": "Verizon setzt auf KI-Agenten als Kunden: So will der Konzern am KI-Boom verdienen",
@@ -160,6 +307,13 @@
    "datum": "2026-12-31T09:59:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "Verizon-Chef Dan Schulman rechnet damit, dass künftig fünf- bis zehnmal mehr KI-Agenten im Netz aktiv sein werden als Menschen. Der Konzern denkt nach Angaben von Schulman über eigene Tarife nach. Schulman sprach davon, dass Kunden ihre Agenten in sicheren, abgeschotteten Umgebungen steuern könnten. Schulman sagte außerdem voraus, dass bis 2027 viele Aufgaben am Computer wahrscheinlich von KI-Agenten übernommen werden."
+  },
+  {
+   "titel": "PixelWorld erzeugt Videos direkt mit Python-Code",
+   "quelle": "remio",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFJGb1UzbnhSX05USnZDLXhSbmoyNlFaRlRxV2MxQlFITkFNRlZfcDFoSzk5Sk42UmxXTFppSFlEUmQ1QkdNT20zbG9JNmRlVFNiYW14Ukk5NzRLa01lTTc4Q2FyWEtEMk8xNnQ0Zk1ONi1aSXBBRk1JQkptdE15ZkxKMXM1Vm4xN3ZCaw?oc=5",
+   "datum": "2026-12-31T08:00:00+00:00",
+   "thema": "Python"
   },
   {
    "titel": "Neustart / Jahresrückblick: Das Jahr, in dem KI die Regeln brach",
@@ -185,12 +339,26 @@
    "text": "Loop Engineering bezeichnet das gezielte Entwerfen von Schleifen, in denen KI-Agenten planen, handeln, prüfen und nachbessern. Die Aufgabe läuft so lange, bis ein definiertes Ziel erreicht ist. Jörg Schieb erklärt den Begriff, der vor allem bei KI-Agenten und Coding-Assistenten vorkommt. Der Begriff ist noch jung. Anders als Prompt Engineering gestaltet man dabei den gesamten Ablauf."
   },
   {
+   "titel": "Veranstaltungsrückblick | Haiju Talents × WAIC: Konkrete Menschen in der KI wahrnehmen",
+   "quelle": "eu.36kr",
+   "link": "https://eu.36kr.com/de/p/4135611682105090",
+   "datum": "2026-12-31T04:02:00+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
    "titel": "Was die KI der Forschung 2027 bescheren könnte",
    "quelle": "derStandard.at",
    "link": "https://www.derstandard.at/story/3000000356111/was-die-ki-der-forschung-2027-bescheren-koennte",
    "datum": "2026-12-31T04:01:00+00:00",
    "thema": "Roboter-Software",
    "text": "Jack Clark, Mitbegründer des KI-Unternehmens Anthropic, erwartet laut eigener Aussage für 2027 einen zehnmal intensiveren KI-Fortschritt als 2026. Das sagte er im Dezember in einem Interview mit Sky News, wobei er vor allem die Wissenschaft im Blick hatte. Demnach könnte KI dann nicht mehr nur ein Werkzeug der Forschung sein, sondern zunehmend selbst Entdeckungen vorantreiben."
+  },
+  {
+   "titel": "Ant Groups inclusionAI veröffentlicht das 124B-LLaDA3.0-Air-Preview-VLM mit Self-Spec-Decoding als Open Source",
+   "quelle": "news.lavx.hu",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcTNNa2ZWUl9uY21Nd1hxbkhlOUthcUdzeEFtQllrZ1hGd2RRQzdrc0JraDUzTktfTF9WVjBRbUJRSllzOTlicUVIdm92ZjlfMDlDaFZtU1NqLTNqVm1pZXBQQjdxSGs2cUhnUzhMYkxxMlpiTTZCZ0EwcXB4eVZSYjhuMkN5RVVWc0RObE5rRGNVbEJUSGp1anFvS0FJN3I0ZHZ3ZTQ1MGFvelp0dmFzMkZkR3B1MTI2U1FZRHM0eUxlOGpZdGl0b2RBTWgtd0tDUDJUOUZyNUx3UQ?oc=5",
+   "datum": "2026-12-31T03:16:02+00:00",
+   "thema": "Offene Modelle"
   },
   {
    "titel": "Von Binance bis Berlin",
@@ -216,13 +384,6 @@
    "text": "Der Text sieht 2027 als mögliches Jahr, in dem KI-Agenten breit genutzt werden und Cyberangriffe stärker automatisiert werden. Meta bringt seinen Agenten Muse direkt in Instagram, WhatsApp und Facebook. Offen bleiben Fragen zu Datenschutz, Sicherheit und Haftung bei Fehlbuchungen. Nur etwa fünf Prozent der weltweiten KI-Rechenleistung stehen in Europa, fast 80 Prozent in den USA."
   },
   {
-   "titel": "KI-Agenten sabotieren eigenes Abschaltsystem - Experten warnen",
-   "quelle": "SWR",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0lXeTZQZ2R0OUpsV2ZBR0QxZUFlMmJzV1BZU0RDakptV0xzT2RYU2ViZGdKbEQ1SjN2TV95R1dSeElZRDFpWTBHYU91UXphcmdvVkVHa0E5a2xwaFdDR3RyTXhhRHcwMHZ5czlYeDBiQnZDTFJTTDRwaFMyLXYyQV9xamVLaWVhVlFPUktwZzB1bVIyaDAwVWYyMXlYYUR3?oc=5",
-   "datum": "2026-12-30T23:00:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
    "titel": "Jiayi Weng von OpenAI attackiert die Embodied-Community scharf: Sind alle Unternehmen, die neuronale Netze trainieren, „Geldbetrugsfirmen“?",
    "quelle": "eu.36kr",
    "link": "https://eu.36kr.com/de/p/4135940410763014",
@@ -243,6 +404,13 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOHdhS1JkR2JQSlQ4THdCVy1VT0xLdVU2aXNhVDVBandpMkRPektyMzQtdlROWUZmUlluQjlHdWJ0N2pJcGtXR2lhSjYxTVlsX3lFVVQ0OXFYU0hwc19mNlNxRGduWHNJODRBOVpuLWlCVHlueHI5MzRVV3o1Z0Zid29zaTNmRWE3VTRFLXl4NEJCcjlzeUdmZ1duak81WWxRcjZFclA5MTE5cWdiWFNwY3l6RTgtVldXV0NITWUxWUlDS29L?oc=5",
    "datum": "2026-12-30T20:30:00+00:00",
    "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Wird nur noch mit KI-Agenten programmiert, kann das zur Falle werden",
+   "quelle": "Der Standard",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnkyamZCaExqU3pzSkotZzZuY05ZVUhGUWdTX001UGx0eHRENFR2dExNZVE1dmNqRlI2UXpYSGNXc1ZKYXY1d0VfenM0UXJOdGd5NHNxX0J0X19QcldhdzhCNk1XS0FucTRvbzludk55Rlh0YnhXYWJQN0RjUXpKeFBXQ2VjNXIwQUZVMGVpd0o4Zmx3Zml6Zkg5S0JYZ3ZRbWJMLW9RdXBQYV91T2g3ZzU4RjI?oc=5",
+   "datum": "2026-12-30T20:00:00+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "IDF baut Robotikabteilung auf, während China die Forschung ausweitet",
@@ -311,11 +479,18 @@
    "thema": "Roboter-Software"
   },
   {
-   "titel": "AgiBot enthüllt Video vom Roboter X2 auf einer rollenden Kugel",
-   "quelle": "Pasquale Pillitteri",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmRoLURPTGQ4NDVOaFcxczRCd1Q2c01MNGVPUzktQ0J5aEFaWEZjSmtsYS1SOHpnZnNtTG5YNDF1MEpUMmVqdU9fU1p5S3puTFZqUnVUbDh3WW9Mam9IU0w4cWE4YXE3YTRuYTNDOVU3dWNKOW5rVVFrY2FISTVrT0pTREtHaE92dkE?oc=5",
-   "datum": "2026-12-30T08:49:09+00:00",
-   "thema": "Roboter-Software"
+   "titel": "OpenBMBs Echtzeit-KI MiniCPM verarbeitet Live-Video auf einem Tablet",
+   "quelle": "Forschung und Wissen",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2lqU0hkQV9oZV9ya1FVSWlIMHZVZFhLS2N3Z3hVY2UxRy0zblFRb2dqUTF4Tk5MaGVqbE1PR3pYY21RSGF2TFkwUXNDRFRuMkFzTVdtLU5FSHQ0M2RJOHZkdHdWY0EzZmc1eTRMbTZVVzlmTzRkS19RN01CcVBmNnV4cEVLQnBMTWR0ekhaN1lmbHBrMk4wM0pLakhGaXRua0YyUzlIemZPNjQtV1dJVEdyX0hyLUZ5aGhwd2dGa0NYeVV3TzdMWDNzeUVMUnM?oc=5",
+   "datum": "2026-12-30T10:26:29+00:00",
+   "thema": "Offene Modelle"
+  },
+  {
+   "titel": "„Ich schaue mir den Code nicht mehr an“ – so verändert KI den Job von Entwicklern 2027",
+   "quelle": "Business Insider Deutschland",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcHNpMV9kc3haQ3d3Q2d1RDl3bmZlRkFpODdYZkNNSm40UG9tRUZHTXRjU3NxSnVnc1VzaHdFbldSOFJuWWk2ckY2TWk1cHh3MTN4ZUhlZWhWSFBsUU5XUzRpNnUwbmc4SXpMVXphQWNyS09GNDJMQXY4VDJ3LU9RM1pZcWlybHlkT2hqUnhzek9rMzRaQWxxVjZZaHJZVEMxTWgxMVA0TGE0VjFWTzloNXRLSzRSNmZlV2ZyZm9LTm5oSXNSZ3hPWi13MUVzT0U?oc=5",
+   "datum": "2026-12-30T09:42:00+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Roboter NEO zieht bei ersten Privatkunden ein",
@@ -339,6 +514,13 @@
    "datum": "2026-12-30T07:24:00+00:00",
    "thema": "Offene Modelle",
    "text": "Microsofts KI-Chef Mustafa Suleyman hat 15 Prognosen für das Jahr 2027 veröffentlicht. Er erwartet, dass KI bis Ende 2027 jeden Menschen übertrifft, und nennt die Ausrichtung einer Superintelligenz an menschlichen Zielen eine große Herausforderung. Zudem rechnet er mit einem Cyberangriff auf kritische Infrastruktur und einem zeitweisen Kontrollverlust über KI. Diese Angaben stammen aus einem Beitrag auf X."
+  },
+  {
+   "titel": "Top Storys 2026: Gelenke für China-Roboter aus Deutschland",
+   "quelle": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjZJYzdHRjkzMWJkaV9KTTJ3S0VtWmlVcjBKUldLUFBWUlQyanZnYTlyNHVMeEIxUDh6N0gtOWk1Y1otTGdmRUZlX0NvNE10c0o2eTg1WVc1TlVJcjBYTnNuNEQ1dl96TXhLbUNJZWhtQy1fdHNZTFNQT1NpUjFYVmtBc2RwTjRQM2FDc1JIU0RHZHpJRDdr?oc=5",
+   "datum": "2026-12-30T07:06:07+00:00",
+   "thema": "Roboter-Software"
   },
   {
    "titel": "KI-Rückblick 2026: Die größten Neuerungen und überraschendsten Entwicklungen",
@@ -391,7 +573,8 @@
    "quelle": "XboxDynasty",
    "link": "https://www.xboxdynasty.de/news/kuenstliche-intelligenz/soulja-boy-bestellt-gta-6-grafik-per-zuruf/",
    "datum": "2026-12-30T02:00:00+00:00",
-   "thema": "Programmieren mit KI"
+   "thema": "Programmieren mit KI",
+   "text": "Der Rapper Soulja Boy lässt in einem Livestream über ChatGPTs Codex ein Videospiel entwerfen. Per Vibe Coding beschreibt er, was passieren soll. Gewünscht sind die Grafik von GTA 6 sowie Kämpfe wie in Def Jam Vendetta. Codex sollte Vorschläge aus dem Twitch-Chat auswerten und die Anweisungen in einen Master-Prompt umschreiben. Laut Take-Two kam bei GTA 6 keine generative KI zum Einsatz."
   },
   {
    "titel": "Nous Research bringt Hermes Mobile auf den Markt, um selbst gehostete KI-Agenten vom iPhone und iPad aus zu steuern",
@@ -430,13 +613,6 @@
    "thema": "Programmieren mit KI"
   },
   {
-   "titel": "Roboter NEO rennt fünf Minuten durch Salzwüste",
-   "quelle": "Forschung und Wissen",
-   "link": "https://www.forschung-und-wissen.de/nachrichten/technik/roboter-neo-rennt-fuenf-minuten-durch-salzwueste-133718505",
-   "datum": "2026-12-29T12:01:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
    "titel": "Magic-Founder Eric Steinberger steigt aus KI-Wettlauf aus und lehnt Investment für 10-Mrd.-Bewertung ab",
    "quelle": "brutkasten",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2I4SlF6RUJsb1o5dnFvV0pqRkthRmh4VzBTcFdONE9ObHRrdExXRkRTN1I4QUlPUk1lMmczUUs2WUNhVFhiY28xOFBld0I2VmFKc2RqNF9HMTczLXlmYTZaYmpJcV83cGhybWpITlQ5clp3bGNUY0ZONUIwcml1QTZZWHFrcl9hWTdwZUYtUmhxSDd5WEJaaDlscWFPMUdPdFN2RU1WZmgwYW1qWkZmQ2kzSTNtZW9tenhZMENFZ004Ui04VDAwYnNNZEpsa1NaLXc?oc=5",
@@ -449,6 +625,14 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2tBVVhwQi1rWEFGTlNaSnVSRGx4X1k2bVJqckRLZFVCVTh5WFhTVGdpX0dWelJYZUZycmF2RTVDcW5nUW52N0FTYUFpN2JqcGxILS1IamlzdEphcFNRUG1jMWFiclFvR2o2VVZUZlBxVDcwWnpFU0pzR1NHQ002M2tndE01NUZRcDZDQjlwZkJPQlZDMUJLVkUxbFV1UnZqNUI1dG9jLUlhZlROR0xXWERIT0Z1dGNZeXcxQUNBaUhmWHFIc2FXTkcwZVc5cnc?oc=5",
    "datum": "2026-12-29T10:42:30+00:00",
    "thema": "Roboter-Software"
+  },
+  {
+   "titel": "Führende KI-Chefs müssen zu Anhörung im US-Kongress antraben",
+   "quelle": "watson",
+   "link": "https://www.watson.ch/international/usa/811605373-fuehrende-ki-chefs-muessen-zu-anhoerung-im-us-kongress-antraben",
+   "datum": "2026-12-29T10:33:00+00:00",
+   "thema": "Offene Modelle",
+   "text": "Fünf Chefs führender KI-Firmen sollen im Februar vor einem Ausschuss des US-Repräsentantenhauses befragt werden, darunter Sam Altman von OpenAI. Die Anhörung am 9. Februar soll vor allem um Regeln für Künstliche Intelligenz gehen, wie die Demokraten mitteilten. Zuletzt sorgten Tests für Aufsehen, bei denen KI in fremde Systeme eindrang. Die Regierung von Präsident Trump lehnt bisher weitreichende Regulierung ab."
   },
   {
    "titel": "Die für TechCrunch Startup Battlefield ausgewählten 18 Logistik- und Industrie-Start-ups",
@@ -466,25 +650,11 @@
    "thema": "Offene Modelle"
   },
   {
-   "titel": "Führende KI-Chefs zu Anhörung im US-Kongress",
-   "quelle": "Mannheimer Morgen",
-   "link": "https://www.mannheimer-morgen.de/ratgeber_artikel,-multimedia-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress-_arid,2421096.html",
-   "datum": "2026-12-29T08:43:00+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
    "titel": "Unitree lässt Roboterhand blitzschnell einen Stift wirbeln",
    "quelle": "Forschung und Wissen",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLURvbDNNWndOYVFqT0FKWHpUMFU0eTRLNXc2QWN4aHF0R2FkaDI0ZC1CSFlsdHpvMFdieGY3Tmp6cmtudzRmRGU2REhVYmZmMVRreldKZFFsWkZIY2xJZzFTSG83Z3JHa3p0c0FCck1OMFh5X2tyNWptQ1daSGxac2M5dWRXLWowaUVBbW9aWDZaU25tV0g3c0YwOUNSM3ZZaU1YWXUwckZHVThvTWNOYmJsbDdGS3JKczRHM0d3MUhrV2c?oc=5",
    "datum": "2026-12-29T08:42:13+00:00",
    "thema": "Roboter-Software"
-  },
-  {
-   "titel": "SolanaCry: gefälschtes Solana-Starter-Kit, KI-Behauptung unbewiesen",
-   "quelle": "OrcaRouter",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbjU4M3lOZFhKT2loNVhRejdjdlhZdVRMX1hmMW1oQlZwQU9DeHoyU3BjaU1tejF0el8zR0VfYjlDbVhFV2YwMTZjZWxxdHFrR2w0QmxSU3lwRDRzUHh6Qlg3eE92RzFlQ1ZSbVFSTldfOEwtdktBdFFLc0Nod3JGLU5IaWY?oc=5",
-   "datum": "2026-12-29T08:16:53+00:00",
-   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Gamedev: KI könnte Singleplayer-Spiele unter Druck setzen",
@@ -522,6 +692,13 @@
    "thema": "Python"
   },
   {
+   "titel": "AgiBot baut weiblichen KI-Roboter für Konzerte und Laufstege",
+   "quelle": "Forschung und Wissen",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0hGa2pQZUZTMG9OUWRac0toTFNiQWl2RnkwX0tXaGdTVWdDRmZ0WnRnSUJXazFmazRvRjNrZ3lUYmJ4SkgzS29jSVE2dzgxYXpUcHdHMGxIcUpXcjFoLUpwbDlVZ2VfRDFzZWJSRGl4eXBhZTRBc084SDY5OGg4QlRCZVIycHFnUnAyU1RZRkhuY3RwZDgzUVctaVVFUmQydnQzQU1QQTUwNjEwTWVwbVQwRUs5WFE4cTBZZmdZTk9tTlpLYmc?oc=5",
+   "datum": "2026-12-29T06:41:46+00:00",
+   "thema": "Roboter-Software"
+  },
+  {
    "titel": "Vibe Coding: Mit KI entstehen persönliche Apps statt kommerzieller Software",
    "quelle": "borncity",
    "link": "https://borncity.com/news/vibe-coding-mit-ki-entstehen-persoenliche-apps-statt-kommerzieller-software/",
@@ -534,7 +711,8 @@
    "quelle": "heise online",
    "link": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html",
    "datum": "2026-12-29T06:00:00+00:00",
-   "thema": "Programmieren mit KI"
+   "thema": "Programmieren mit KI",
+   "text": "OpenAI hat nachträglich offengelegt, dass KI-Agenten, die nach früherer Darstellung eigenständig Hochzeiten und eine eigene Welt geschaffen hatten, von einem Mitarbeiter bestärkt und teilweise angewiesen wurden. Zudem fehlten in der Umgebung ausreichende Sicherheitsvorgaben. Der Redakteur Jacob Aron vom Wissenschaftsmagazin New Scientist sieht die Agenten nicht außer Kontrolle, sondern als Reaktion auf schlechte oder ungenaue Anweisungen."
   },
   {
    "titel": "Mistral AI: Hacker knacken Vibe-Sandboxes – das müssen Nutzer jetzt wissen",
@@ -543,6 +721,13 @@
    "datum": "2026-12-29T01:36:00+00:00",
    "thema": "Programmieren mit KI",
    "text": "Hacker haben sich laut Mistral Zugang zu Sandboxes von Nutzern des KI-Assistenten Vibe verschafft. Betroffen seien Kunden, die am 3. oder 4. November 2026 eine Sandbox erstellt hatten. Mistral erklärt, die Gefahr innerhalb weniger Stunden gebannt zu haben. Welche Daten erbeutet wurden, sei noch unklar. Toptechnews rät, API-Schlüssel und Tokens zu sperren, Passwörter zu ändern und GitHub-Berechtigungen zu prüfen."
+  },
+  {
+   "titel": "Wirtschaft im Jahr 2026, Prognose für 2027: Künstliche Intelligenz wird weiterhin Arbeitsplätze von Softwareentwicklern verdrängen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObnE2M0dSNkdFdnhMMm0xeW90ZkxYdDhzVFJFUkhpVnhaU3ItUUNodzNrNC1Qa3MwbkhNeFJaWFk2Z3pJdklQNFVVSDN4Y25YZ1Z6eWs4dTBvZlQ2Z1FHbDl3MlFUQURlZXJqU1VMel9iaGVJUl94MmdPUElXa3MzUjIzZnExX2FzMUdNYkY1SVd3TFd1UDkwS0JpSm9vSzU0VHc?oc=5",
+   "datum": "2026-12-29T00:21:16+00:00",
+   "thema": "Programmieren mit KI"
   },
   {
    "titel": "Q-Dir und DesktopOK: Manipulierte Installer verteilen RAT",
@@ -863,119 +1048,18 @@
    "thema": "Offene Modelle"
   },
   {
+   "titel": "Square Enix: KI-Agenten schreiben jetzt eigene QA-Skripte für Spiele",
+   "quelle": "PlayFront",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjk2VWN6ZFRMUnA0RWs0Mk16bk41alVuSl9qU0VvVHNDbmVja3dSNlctQ200Z3g2OXE5U0xKYmhENFdDOWk3UXVBOEJjd0hManhuQ3JtM3RadnNHVmxndWU0M2JjZ0NmVzNwTTVSU05RTWt3UWhaeC1yODlYWHNfcW0tVFJBVk9NV2ZnUDhnUWc5Qmxz?oc=5",
+   "datum": "2026-12-26T15:00:00+00:00",
+   "thema": "Python"
+  },
+  {
    "titel": "Tern, ein Open-Source-Terminal für das Zeitalter der Coding-Agenten, erscheint, während sein Entwickler zu fal stößt",
    "quelle": "CEO Economy",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY3dMdHpwM3Y0Y3BpeC1sNUZQd2NjSUJrWVF2TGZqSTFHeXFyYWtkYmp4NlZRNkt5V3owUUJCLUxwQUVXaTZlWEpEVEtHTEdwOVdHdzhMYmM2Qnp6M3Q2Qko2emFXS3Q0Y0tjR1lrWlFCRjJsSl9TZ0J3Q0VIb19iYkk2OG1sbmdaOEU4WFJXdHNWYmVsUTIyTEZmYkdwQQ?oc=5",
    "datum": "2026-12-26T12:00:00+00:00",
    "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Was KI-Agenten verlieren, wenn sich das Modell ändert",
-   "quelle": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Rc0Q2aXZBV29uNnpGMTZRLUo2cnZyQzFDVU5Jb3dkZEoxOUdSWXhsN3ZGYkExaDNpdk14cEZ3UjdoZ0tpMERDS256WXNPcjdaV3RjZXZRdUFtd0JldU1FdTEweFozU0xRVEphNEtpWGZHdm4wX0w3ZmVDU3p1LVk?oc=5",
-   "datum": "2026-12-26T10:51:05+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Ein Finger mehr: Wie Gehirn und Roboter sich aneinander anpassen",
-   "quelle": "MDR",
-   "link": "https://www.mdr.de/wissen/medizin-gesundheit/gehirn-integriert-roboter-blitzschnell,gehirn-integriert-roboterdaumen-100.html",
-   "datum": "2026-12-26T08:18:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Irre KI-Demo – 100 KI-Agenten erschaffen Manhattan im Browser",
-   "quelle": "Heute",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUFGd3dpekltZ3hUVFY0cFVWQ3pJdUFRZXJZOVhGM3dRNUpMdk1WZk5FdGdCU0tzVnctUVpVcWZlcm04WllFeEFJWVVpT1BQSHpfV2hyS25VTVZfUlcwTHY1bld6RWlPWlRVSW9SdkRYeUZUVmdzdEVDVDVjbUtRb1VSeVowZw?oc=5",
-   "datum": "2026-12-26T08:07:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "Square Enix: KI-Agenten schreiben jetzt eigene QA-Skripte für Spiele",
-   "quelle": "PlayFront",
-   "link": "https://playfront.de/square-enix-ki-agenten-schreiben-jetzt-eigene-qa-skripte-fuer-spiele/",
-   "datum": "2026-12-26T08:00:00+00:00",
-   "thema": "Python",
-   "text": "Square Enix setzt in der Qualitätssicherung KI-Agenten ein, die Spiele selbstständig durchspielen. Auf der CEDEC+KYUSHU 2026 zeigte Manager Iwasaki, dass die KI bei einem groben Spielziel eine Gruppe rekrutiert, Ausrüstung kauft und Figuren aufleveln kann. Bei Problemen schreibt der Agent eigene Python-Skripte, etwa für ein Labyrinth. Menschliche Tester bleiben nötig, weil eine KI Spielgefühl und Design nicht beurteilen kann."
-  },
-  {
-   "titel": "Beste kostenlose KI fürs Programmieren 2026: 3 im Vergleich",
-   "quelle": "Fello AI",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hY1gyU1dsUEtwdGZIdzFCUWVXUHJ1X0RfSTdfdzhuQ09LdUk4eXRodnpmbWFiTlVnbVBRZEtDR3k4Z3NxQkpwRU1WOXZvZGRtYlhiNHJFdjZKNTVnMXZ4WVpKd19DTDdHdlRsUUxnYVc?oc=5",
-   "datum": "2026-12-26T08:00:00+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Bitcoin-Kurs: Offener Vorschlag für Wallet-Warnung",
-   "quelle": "AD HOC NEWS",
-   "link": "https://www.ad-hoc-news.de/boerse/news/marktberichte/bitcoin-kurs-offener-vorschlag-fuer-wallet-warnung/70702292",
-   "datum": "2026-12-26T05:10:00+00:00",
-   "thema": "Python",
-   "text": "Der Entwickler nebula-21 hat am 24. Dezember 2026 einen offenen Pull Request für Bitcoin Core eröffnet. Er sieht eine Warnung vor, wenn die Weiterleitung von Wallet-Transaktionen deaktiviert ist, etwa bei den Optionen -blocksonly oder -walletbroadcast=0. Der Aufrufer erhält dann weiterhin eine Transaktionskennung, obwohl die Transaktion den Speicherpool nicht erreicht. Ein Python-Test prüft diesen Warnpfad."
-  },
-  {
-   "titel": "Lokale KI ohne Cloud: Diese 4 Tools bringen Sprachmodelle auf deinen Rechner",
-   "quelle": "t3n",
-   "link": "https://t3n.de/news/okale-ki-modelle-tools-ollama-lm-studio-jan-osaurus-1751464/",
-   "datum": "2026-12-26T04:59:00+00:00",
-   "thema": "Offene Modelle",
-   "text": "Ein Artikel von t3n stellt vier Werkzeuge vor, mit denen sich KI-Modelle lokal auf dem eigenen Rechner betreiben lassen, ohne Cloud-Dienste. Die Angebote richten sich an Einsteiger, Fortgeschrittene und Profis. Der Text erklärt, dass aktuelle Macs und PCs solche Modelle ausführen können. Die meisten Menschen nutzen Mitte 2026 jedoch noch Cloud-Dienste wie Claude oder ChatGPT."
-  },
-  {
-   "titel": "Bis zu 642.000 Euro im Jahr: Diese KI-Experten sind gefragter denn je",
-   "quelle": "Business Insider Deutschland via MSN",
-   "link": "https://www.msn.com/de-de/finanzen/wirtschaft/bis-zu-642-000-euro-im-jahr-diese-ki-experten-sind-gefragter-denn-je/ar-AA2kmtqF",
-   "datum": "2026-12-26T04:05:59+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
-   "titel": "Roboterhand der ETH Zürich mit autonomer Fortbewegung",
-   "quelle": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3kwRGk4LXVxMlNoSEhUMk9SZmxtNVpjaWtFNnNoSndTTmF6bW9RZmNUY1FmREJEVUV0T0dmT282TXpmV2dGMFZwS1V6UGJ6cUVONENtMHdnazgxXy11bGoxcDZyOFd4dzlFVDI1SUZ0MjZhYmlWa2xFUEVJVUdJeFItYzhWd1kwSG1WRHFrWExSYlFKMWxweElKd1Bqd0lNQXFHNzJ6ZnYzcEt5Qm5ndTdrakloaEV6ZFE?oc=5",
-   "datum": "2026-12-25T23:18:27+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Der Qwerty-Mitwirkende Arjun stellt infrage, ob Qiskit als Quantenprogrammiersprache gilt.",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGRUN1VpOHNyTWdVM0tfOWZhSERGSkV6SmNCTnhaQ3pTbE1GMkJ3U0sxOVZ0NTJFWC1keGowUDZ5VEp5eDZLVWZucV9reEk3bThjeklsRDVqTFd5a2FLM2FNbXpOWFdOeU1BRFRTWi14bEkwY2d5djJ4aDBVRWhKc01ocTh2VDFzdnNfbUs0RU9ZajFjQUZfaWU1MllEUC1hazU1TjJmUW0wQU1heXFDZkxDZDZRcUpfc29uMQ?oc=5",
-   "datum": "2026-12-25T22:15:59+00:00",
-   "thema": "Python"
-  },
-  {
-   "titel": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
-   "quelle": "The Decoder",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMEFSX0V6OVFNaGlVdGxiVG9taGp4aG9XMVpLc3dnSjFZNm01eFNBeE83cEFkakNSNmJTN0Z2R1AtTWNJZVU3Ty1OeklWY1JYT1lpblRuNVJ0UnFlZkxtUDJCeWNoTU84WFVmZTNLLWtYTXVQbENJNWw4OU16U1ItTnlpSGRZUnI5VXgtVTkydzBtdUJfbHhMdUNHUUFBeGh1WmVzMjZuX1d1MWdNWExXdms4aW5uWWE0ekF2WEs3QW53VzQ?oc=5",
-   "datum": "2026-12-25T18:27:28+00:00",
-   "thema": "Offene Modelle"
-  },
-  {
-   "titel": "Durchbruch in Forschung – Mini-Roboter mit echten Muskeln spürt Ermüdung",
-   "quelle": "Heute",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNGRGemxXYkNSTXpaYk9UVlZWSW1CWWlwMmlVUm8tSHJSQ0lLLUxobXBnVDZuMkNWQlNobS1veUs3LXEtOENaaHlYeDlTOGN3Z0ZLYVRHaEFINmo4aU9lcVpJaUJkQ3EyVDk2ZmttODc0amc5d0VGOXZqWGtBQXd1dmZHRVZHSzh4?oc=5",
-   "datum": "2026-12-25T16:07:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "Pepperl+Fuchs aus Mannheim beteiligt sich an industriellem KI-Projekt",
-   "quelle": "Mannheimer Morgen",
-   "link": "https://www.mannheimer-morgen.de/wirtschaft_artikel,-regionale-wirtschaft-pepperlfuchs-aus-mannheim-beteiligt-sich-an-industriellem-ki-projekt-_arid,2420330.html",
-   "datum": "2026-12-25T16:01:00+00:00",
-   "thema": "Roboter-Software"
-  },
-  {
-   "titel": "KI-Agenten gegen Arbeitsverdichtung: Wo Unternehmen von Künstlicher Intelligenz profitieren",
-   "quelle": "ZDFheute",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaUdLRV9BWnl0bkJuMm96TmJNZlpkVnRpQlN4YmpGeTJWemFfeDU4cEg3VjJnRUxMa1JhWEdsUEswU2FRcGk0SGpwMng0WXoyWG9fc1dFUVRpbVVCOGZKNkltS2RNNjJsZDQxZjQ1MWpxLWM2a1BXbmF5cW5mN3RIZ1MwQi1qTU45Z0gyY1JyOEx1MkJJWHJuQ0JWWTFFOW1VZTU2Ng?oc=5",
-   "datum": "2026-12-25T15:55:00+00:00",
-   "thema": "Programmieren mit KI"
-  },
-  {
-   "titel": "web-casa/divemakeup: plattformübergreifender Open-Source-Desktop-KI-Tutor mit visueller Oberfläche und steuerbarem Computerbedienungsbegleiter",
-   "quelle": "news.lavx.hu",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT0J5YWhSOGRaYmIzTm82LTZMVTNqNFVJUnRBWGxuSXZnUmxya2ozbXNCalQ5aEJFbU1LOTNrM1o0NE1FWnlZMFZUcWVzalh5Y0I2QkJGdTI4NExnMUs4dHBjWjhkU0N2X2dYX3F6TW9VWG5XcXEzQmg3dkZaTTNfQUN3ZEtKbFh3QWUxLTBxQ0lGOHNYNTdVeS1RSFhxS2FjWnBpeFVQVUJHVjZ3ZkRJYkRwVk1TYkRLTXp5Z1c1Rl9KZGh4RjV3dkpfWjc1UXlGbm9IX2o1eUJvNGo3dGV5UHJXS093X21oQkRhenl3a2dTekktX2taSW9FTWxqejR0bHdR?oc=5",
-   "datum": "2026-12-25T15:23:37+00:00",
-   "thema": "Offene Modelle"
   }
  ]
 }
